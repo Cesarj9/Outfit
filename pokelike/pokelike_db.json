@@ -33586,6 +33586,26 @@
    "nivel_final": 103,
    "causa_derrota_si_confirmada": "Blue (Nv135-140): cayeron Aerodactyl y Gyarados; quedaban Charizard (231/360), Tyranitar, Zapdos y Mewtwo.",
    "aprendizaje": "Alto Mando de Kanto ganado (Lance sin bajas) con Nv84-95. El Campeón sigue necesitando Nv105+ y dos legendarios."
+  },
+  {
+   "run_id": "Fantasma-49",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Fantasma (diario 2026-11-27)",
+   "inicial": "Gastly (aurora)",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-28",
+   "mapa_actual": "Liga de Johto: Campeón Lance (5/5)",
+   "resultado": "DERROTA",
+   "objetivos": "Auroras Fantasma nuevas (Misdreavus)",
+   "capturas_pendientes": "Misdreavus AURORA (primer nodo; Mismagius Nv93) perdido",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Rotom 93, Mismagius 93 (aurora), Mega Gengar 91 (aurora), Giratina 89, Chandelure 89, Hoopa 85",
+   "reliquias_finales": "Cazador Shiny, Tela Terrible, Polvo Brillo, Espectrostal Z, Cinta Fuerte, Piedra Dura",
+   "nivel_final": 93,
+   "causa_derrota_si_confirmada": "Lance (Dragón Nv135-140 con Kyurem, Zekrom, Rayquaza) tras Will, Koga, Bruno y Karen seguidos.",
+   "aprendizaje": "Por primera vez se ganó a Karen (Chandelure delante contra Weavile). Equipo Nv81-85 al entrar: insuficiente para el campeón."
   }
  ],
  "observaciones": [
