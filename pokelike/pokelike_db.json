@@ -33566,6 +33566,26 @@
    "nivel_final": 90,
    "causa_derrota_si_confirmada": "Cynthia (Nv135-140): cayeron Garchomp, Milotic y Cresselia; quedaban Darkrai, Palkia y Giratina.",
    "aprendizaje": "Mapas 2-3 malos (debilitados ante entrenadores de fuego) retrasaron el ritmo: Nv76-82 al entrar al Alto Mando y aun así se ganó a los 4 (Mega Gengar decisivo). Con Nv100+ Cynthia es ganable."
+  },
+  {
+   "run_id": "Fantasma-48",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Fantasma (diario 2026-11-27)",
+   "inicial": "Gastly (aurora)",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-28",
+   "mapa_actual": "Liga de Kanto: Campeón Blue (5/5)",
+   "resultado": "DERROTA",
+   "objetivos": "Auroras Fantasma nuevas (Misdreavus)",
+   "capturas_pendientes": "Misdreavus AURORA (primer nodo; Mismagius Nv103) perdido",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Mega Gengar 103 (aurora), Mismagius 103 (aurora), Golurk 102, Hoopa 100, Aegislash 97, Sableye 90",
+   "reliquias_finales": "Cazador Shiny, Gafas Especiales, Brazal Recio, Polvo Estelar, Polvo Brillo, Raíz Grande",
+   "nivel_final": 103,
+   "causa_derrota_si_confirmada": "Blue (Nv135-140): cayeron Aerodactyl y Gyarados; quedaban Charizard (231/360), Tyranitar, Zapdos y Mewtwo.",
+   "aprendizaje": "Alto Mando de Kanto ganado (Lance sin bajas) con Nv84-95. El Campeón sigue necesitando Nv105+ y dos legendarios."
   }
  ],
  "observaciones": [
