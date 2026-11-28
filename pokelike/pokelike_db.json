@@ -33526,6 +33526,26 @@
    "nivel_final": 117,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Ruta de 6 entrenadores en mapa 5 y 4 en mapas 6-8 + Hoopa (mapa 7) y Giratina (mapa 9): equipo Nv100-106 al entrar al Alto Mando de Kalos; los 5 combates ganados casi sin bajas. Huevo Suerte + Botón Escape en Rotom."
+  },
+  {
+   "run_id": "Fantasma-46",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Fantasma (diario 2026-11-27)",
+   "inicial": "Gastly (aurora)",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-28",
+   "mapa_actual": "Liga de Hoenn: Campeón Steven (5/5)",
+   "resultado": "DERROTA",
+   "objetivos": "Auroras Fantasma nuevas (Misdreavus)",
+   "capturas_pendientes": "Misdreavus AURORA (primer nodo; Mismagius Nv111) perdido",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Mismagius 111 (aurora), Hoopa 109, Giratina 108, Mega Gengar 107 (aurora), Chandelure 106, Spiritomb 101",
+   "reliquias_finales": "Cazador Shiny, Tela Terrible, Disco Fantasma, Espectrostal Z, Baya Aranja, Polvo Estelar",
+   "nivel_final": 111,
+   "causa_derrota_si_confirmada": "Steven (Acero/Psíquico Nv135-140) contra Mega Gengar solo tras Sidney, Phoebe, Glacia y Drake (cayeron Spiritomb, Chandelure, Giratina, Hoopa, Mismagius).",
+   "aprendizaje": "Equipo Nv99-102 al entrar, pero el Alto Mando de Hoenn (Glacia Hielo y Drake Dragón/Tierra) castiga a los Fantasma; hace falta Aegislash (Acero) contra Hielo/Dragón y más bulk. No liberar Aegislash."
   }
  ],
  "observaciones": [
