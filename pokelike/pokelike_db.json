@@ -33606,6 +33606,26 @@
    "nivel_final": 93,
    "causa_derrota_si_confirmada": "Lance (Dragón Nv135-140 con Kyurem, Zekrom, Rayquaza) tras Will, Koga, Bruno y Karen seguidos.",
    "aprendizaje": "Por primera vez se ganó a Karen (Chandelure delante contra Weavile). Equipo Nv81-85 al entrar: insuficiente para el campeón."
+  },
+  {
+   "run_id": "Fantasma-50",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Fantasma (diario 2026-11-27)",
+   "inicial": "Gastly (aurora)",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-28",
+   "mapa_actual": "Mapa 7: Cheren",
+   "resultado": "DERROTA",
+   "objetivos": "Auroras Fantasma nuevas (Misdreavus)",
+   "capturas_pendientes": "Misdreavus AURORA (primer nodo; Mismagius Nv62) perdido",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Mismagius 62 (aurora), Mega Gengar 59 (aurora), Hoopa 59, Aegislash 58, Giratina 57, Dusknoir 56",
+   "reliquias_finales": "Cazador Shiny, Gema Fantasma, ...",
+   "nivel_final": 62,
+   "causa_derrota_si_confirmada": "Cheren (Nv86-90) contra equipo Nv56-62: rutas con pocos entrenadores por jugar con prisa antes del reinicio diario de las 23:00.",
+   "aprendizaje": "No acortar rutas por prisa: con menos de ~4 entrenadores por mapa el equipo llega 25-30 niveles por debajo al jefe del mapa 7."
   }
  ],
  "observaciones": [
