@@ -33846,6 +33846,26 @@
    "nivel_final": 94,
    "causa_derrota_si_confirmada": null,
    "notas": "Garchomp 64 KO. +500₽. Dratini aurora salvaje (línea ya aurora)."
+  },
+  {
+   "run_id": "Dragon-12",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Gimnasio 5 (Giovanni Nv55-58)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 31, Zekrom 31, Gabite 31, Shelgon 31 (shiny), Deino 31 (shiny), Tyrunt 31",
+   "reliquias_finales": "Cazador Shiny, Gema Dragón, Baya Aranja, Más PS, Piedra Hoja, Poder Legendario",
+   "nivel_final": 31,
+   "causa_derrota_si_confirmada": "Nivel 31 vs Giovanni Nv55-58: demasiados nodos sin combate (capturas/objetos) y equipo debilitado tras gym 3",
+   "notas": "Lección: priorizar entrenadores en mapas 1-4 para llegar al gym 5 con Nv45+."
   }
  ],
  "observaciones": [
