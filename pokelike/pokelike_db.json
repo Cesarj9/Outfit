@@ -33626,6 +33626,26 @@
    "nivel_final": 62,
    "causa_derrota_si_confirmada": "Cheren (Nv86-90) contra equipo Nv56-62: rutas con pocos entrenadores por jugar con prisa antes del reinicio diario de las 23:00.",
    "aprendizaje": "No acortar rutas por prisa: con menos de ~4 entrenadores por mapa el equipo llega 25-30 niveles por debajo al jefe del mapa 7."
+  },
+  {
+   "run_id": "Dragon-1",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Sinnoh: Campeona Cynthia",
+   "resultado": "DERROTA",
+   "objetivos": "Ganar con Latias; aurora/variocolor nuevo en primer nodo",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 520,
+   "intentos_inciertos": 0,
+   "equipo_final": "Dragonite 98, Zygarde 90, Latias 90, Zekrom 90, Rayquaza 89, Kyurem 85",
+   "reliquias_finales": "Cazador Shiny, Cebo Legendario, Égida Legendaria, Lente Recia, Dracostal Z, Repartir Exp, Globo Helio",
+   "nivel_final": 98,
+   "causa_derrota_si_confirmada": "Cynthia Nv135-140 contra equipo Nv85-98; pocos entrenadores en mapas 7-9",
+   "notas": "Primer nodo: todas las líneas Dragón no legendarias ya son aurora en PC; búsqueda imposible (520 intentos sin hit). Ganados 8 gimnasios y 4 del Alto Mando."
   }
  ],
  "observaciones": [
