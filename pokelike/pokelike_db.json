@@ -34046,6 +34046,26 @@
    "nivel_final": 99,
    "causa_derrota_si_confirmada": "Lance Nv135-140 con solo Latias sana tras Karen (Johto no cura del todo)",
    "notas": "Latias barrió a Koga y Bruno. Repartir Exp útil para que Latias recupere nivel tras debilitarse."
+  },
+  {
+   "run_id": "Dragon-22",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Johto: Campeón Lance",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 92, Garchomp 92, Zygarde 92, Zekrom 92, Reshiram 92, Hydreigon 92 (shiny)",
+   "reliquias_finales": "Cazador Shiny, Escama Bella, Lazo Destino, Brazal Recio, Égida Legendaria, Cinta Fuerte",
+   "nivel_final": 92,
+   "causa_derrota_si_confirmada": "Lance Nv135-140: el equipo entero no llegó a debilitar a su primer Dragonite (Égida −40% no bastó)",
+   "notas": "Latias barrió a Koga y Bruno. Contra Lance hacen falta Nv100+ y más daño (Poder Legendario)."
   }
  ],
  "observaciones": [
