@@ -34066,6 +34066,26 @@
    "nivel_final": 92,
    "causa_derrota_si_confirmada": "Lance Nv135-140: el equipo entero no llegó a debilitar a su primer Dragonite (Égida −40% no bastó)",
    "notas": "Latias barrió a Koga y Bruno. Contra Lance hacen falta Nv100+ y más daño (Poder Legendario)."
+  },
+  {
+   "run_id": "Dragon-23",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Kalos: Campeona Diantha",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna nueva (Salamence aurora ya en PC)",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Hydreigon 97, Latias 97, Tyrantrum 97 (shiny), Garchomp 97, Salamence 97 (aurora), Noivern 97 (shiny)",
+   "reliquias_finales": "Cazador Shiny, Teralito Dragón, Raíz Grande, Lente Recia, Nerviosfera, Blanco",
+   "nivel_final": 97,
+   "causa_derrota_si_confirmada": "Mega-Gardevoir de Diantha barre al equipo Dragón (4.ª vez)",
+   "notas": "Latias (Gafas Elección + Raíz Grande + Blanco) barrió SOLA los 4 del Alto Mando de Kalos a vida completa."
   }
  ],
  "observaciones": [
