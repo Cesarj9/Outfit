@@ -34306,6 +34306,26 @@
    "nivel_final": 22,
    "causa_derrota_si_confirmada": "Tras el gimnasio 2 no comprobé PS; Latias cayó contra un Escupefuego y el equipo bajo perdió con un Cazabichos Nv28",
    "notas": "Regla: tras cada gimnasio, hacer SOLO el primer nodo y mirar PS antes de encadenar."
+  },
+  {
+   "run_id": "Dragon-35",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Mapa 5: nodo ? (Entrenador Guay Nv56)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Gabite 40, Fraxure 40 (shiny), Latias 40, Tyrantrum 40, Dragonair 40 (shiny), Noibat 40",
+   "reliquias_finales": "Cazador Shiny, Teralito Dragón, Blanco, Incienso Roca, Cinta Fuerte, Garra Afilada",
+   "nivel_final": 40,
+   "causa_derrota_si_confirmada": "Nodo ? = Entrenador Guay Nv56 con el equipo a Nv40 y Latias al 28%",
+   "notas": "En mapas 5+ los nodos ? pueden ser entrenadores muy fuertes: evitarlos si el equipo va tocado."
   }
  ],
  "observaciones": [
