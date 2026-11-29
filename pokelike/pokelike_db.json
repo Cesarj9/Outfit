@@ -33826,6 +33826,26 @@
    "nivel_final": 21,
    "causa_derrota_si_confirmada": "Seguí la ruta con el aviso LOW HP (2 sanos) y perdí contra un Pescador Nv30",
    "notas": "Lección: respetar el aviso LOW HP de route.sh antes de entrenadores."
+  },
+  {
+   "run_id": "Dragon-11",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latios",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Sinnoh: Campeona Cynthia",
+   "resultado": "VICTORIA",
+   "objetivos": "Ganar con Latios",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna nueva (PC 356 tarjetas, sin cambios)",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latios ~91, Garchomp 94, Dragonite 88, Haxorus 84, Rayquaza 85, Dragonite 80 (aurora)",
+   "reliquias_finales": "Cazador Shiny, Polvo Estelar, Poder Legendario, Baya Jaboca, Égida Legendaria, Baya Chilan",
+   "nivel_final": 94,
+   "causa_derrota_si_confirmada": null,
+   "notas": "Garchomp 64 KO. +500₽. Dratini aurora salvaje (línea ya aurora)."
   }
  ],
  "observaciones": [
