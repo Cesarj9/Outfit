@@ -34166,6 +34166,26 @@
    "nivel_final": 86,
    "causa_derrota_si_confirmada": "Latias delante contra Aaron (Bicho resiste Psíquico) se debilitó; Sinnoh no cura entre combates y el equipo llegó a Cynthia con 2 Pokémon",
    "notas": "Sinnoh y Hoenn NO curan entre miembros del Alto Mando: Latias solo delante contra tipos a los que pega bien."
+  },
+  {
+   "run_id": "Dragon-28",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Hoenn: Campeón Steven",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Garchomp 83, Zygarde 83, Hydreigon 83, Latias 81, Palkia 83, Dialga 81",
+   "reliquias_finales": "Cazador Shiny, Cebo Legendario, Escama Bella, Poder Legendario, Lazo Destino, Égida Legendaria, Brazal Recio",
+   "nivel_final": 83,
+   "causa_derrota_si_confirmada": "Steven (3 Metagross Nv135-137) con equipo Nv81-83",
+   "notas": "Égida+Poder Legendario con 4 legendarios: Alto Mando de Hoenn sin bajas casi (Garchomp barrió a Sidney, Latias a Drake). Cebo Legendario no cambió los nodos de captura ya generados."
   }
  ],
  "observaciones": [
