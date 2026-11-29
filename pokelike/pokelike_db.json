@@ -34226,6 +34226,26 @@
    "nivel_final": 97,
    "causa_derrota_si_confirmada": "Lorelei debilitó a 5; Latias sola barrió a Bruno, Agatha y Lance pero no pudo con Blue Nv135-140",
    "notas": "Build de Latias imparable en el Alto Mando: Cuchara Torcida + Gafas Especiales + Zumo de Baya + Incienso Roca + Nerviosfera (se cura cada turno). Contra el Campeón no hace daño suficiente sola."
+  },
+  {
+   "run_id": "Dragon-31",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Kanto: Lance (4/5)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 82, Garchomp 84 (shiny), Goodra 79 (shiny), Garchomp 81, Zekrom 80, Giratina 84",
+   "reliquias_finales": "Cazador Shiny, Roca Suave, Égida Legendaria, Tubérculo, Raíz Grande, Baya Zidra",
+   "nivel_final": 84,
+   "causa_derrota_si_confirmada": "Lorelei (Hielo) debilitó a Latias, Zekrom y Goodra; Kanto no cura y Lance (E4) remató",
+   "notas": "Liga de Kanto: Lorelei es letal para Mono-Dragón (Hielo ×2/×4). Latias NO delante contra Lorelei; poner a quien resista (Dialga/Palkia) o sacrificar relleno."
   }
  ],
  "observaciones": [
