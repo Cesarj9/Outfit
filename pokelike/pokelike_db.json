@@ -34446,6 +34446,26 @@
    "nivel_final": 32,
    "causa_derrota_si_confirmada": "Montañero Nv36 (Machoke, Sandslash) en el 2º nodo del mapa 4 tras encadenar grass + hiker",
    "notas": "Latias sin Mist Ball (no hubo 2º tutor) y equipo de 3 → demasiado débil. Encadenar nodos al inicio del mapa 4 sin mirar PS."
+  },
+  {
+   "run_id": "Dragon-42",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Mapa 5",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 37, Gabite 35, Shelgon 35 x2 (uno shiny), Axew 35, Druddigon 34 (shiny)",
+   "reliquias_finales": "Cazador Shiny, Teralito Dragón, Zumo de Baya, Piedra Hoja, Incienso Roca, Baya Aslac",
+   "nivel_final": 37,
+   "causa_derrota_si_confirmada": "Mapa 5: un salvaje en hierba tumbó a Latias y Druddigon; luego un ? = Entrenador Guay Nv56",
+   "notas": "Receta tanque completa pero nivel bajo (Nv37 en mapa 5, rivales Nv56). Mapa 5 es el muro: la hierba y los ? de ese mapa son peligrosos."
   }
  ],
  "observaciones": [

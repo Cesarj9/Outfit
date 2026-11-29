@@ -162,3 +162,4 @@ Verificar todo en el PC real antes de usarlo.
 - Dragon-38: en mapa 5 los Cazabichos (Nv56, Forretress/Illumise/Volbeat) barren a Latias. Evitar nodos bug-catcher en mapa 5+.
 - Dragon-39: Liga de Sinnoh: Aaron (Bicho, Nv106-110) mata a Latias aunque gane; abrir con Garchomp y guardar a Latias. Rayquaza solo vence a Bertha (Tierra) y Garchomp a Flint (Fuego). Lucian (Psíquico) desgasta mucho.
 - Dragon-40: Cebo Legendario + Poder Legendario = equipo de 5 legendarios; perdió con Karen por 23 PS. En Liga de Johto Latias cae ante Koga; Karen (Siniestro) es el muro.
+- Dragon-41/42: el mapa 5 es un muro de nivel (salvajes y ? con Nv56 contra Latias ~Nv37). Llegar con más nivel: priorizar entrenadores en mapas 2-4 y Caramelos Raros; en el mapa 5, ir nodo a nodo y elegir ítems/entrenadores normales.
