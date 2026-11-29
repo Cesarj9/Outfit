@@ -33766,6 +33766,26 @@
    "nivel_final": 85,
    "causa_derrota_si_confirmada": "Lance (E4 4/5): 4/5 KO, quedó Hydreigon",
    "notas": "Mapas 6-8 con pocos entrenadores; llegada Nv79."
+  },
+  {
+   "run_id": "Dragon-8",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Teselia: Campeón Alder",
+   "resultado": "DERROTA",
+   "objetivos": "Ganar con Latias",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 115, Dragonite 99, Haxorus 98, Tyrantrum 97 (aurora), Garchomp 96, Haxorus 96 (shiny)",
+   "reliquias_finales": "Cazador Shiny, Guardia Shiny, Baya Chilan, Brazal Recio, Tabla Draco, Piedra Dura",
+   "nivel_final": 115,
+   "causa_derrota_si_confirmada": "Alder Nv135-140; solo 1 KO",
+   "notas": "Bagon shiny y Tyrantrum aurora salvaje (líneas ya aurora en PC)."
   }
  ],
  "observaciones": [
