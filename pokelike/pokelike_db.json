@@ -34466,6 +34466,26 @@
    "nivel_final": 37,
    "causa_derrota_si_confirmada": "Mapa 5: un salvaje en hierba tumbó a Latias y Druddigon; luego un ? = Entrenador Guay Nv56",
    "notas": "Receta tanque completa pero nivel bajo (Nv37 en mapa 5, rivales Nv56). Mapa 5 es el muro: la hierba y los ? de ese mapa son peligrosos."
+  },
+  {
+   "run_id": "Dragon-43",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Kalos: Alto Mando Drasna (4/5)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 79, Garchomp 76, Salamence 76, Goodra 76 (aurora), Reshiram 76 (shiny), Dragalge 76",
+   "reliquias_finales": "Cazador Shiny, Baya Aranja, Garra Afilada, Baya Zidra, Baya Arabol, Égida Legendaria",
+   "nivel_final": 79,
+   "causa_derrota_si_confirmada": "Wikstrom (Acero Nv118-122) se llevó a Latias, Garchomp, Salamence y Goodra; Drasna barrió a Reshiram y Dragalge",
+   "notas": "Combo curativo Baya Aranja + Garra Afilada + Baya Zidra + Cascabel Concha: Latias barrió sola y sin perder PS a Malva y Siebold. Error: abrir con Latias contra Wikstrom (Acero resiste Psíquico). Abrir con Garchomp/Reshiram ante Acero."
   }
  ],
  "observaciones": [
