@@ -156,3 +156,4 @@ Verificar todo en el PC real antes de usarlo.
 - Campeones Nv135-140: sin Égida Legendaria + varios legendarios no se ganan (Lance y Diantha nunca; Cynthia y Steven sí con Égida). Plan: Latias delante en mapas, gimnasios y Alto Mando (acumula daño) y legendarios para el Campeón.
 - Huevo Suerte en Latias pronto = Latias 6-7 niveles por delante y barre los mapas.
 - Diantha: Giratina (Golpe Umbrío, Fantasma ×2 contra Gardevoir) delante + Banda Focus casi gana (Dragon-26: solo quedó Xerneas).
+- Ligas sin curación entre combates (Sinnoh, Hoenn, Johto parcial): Latias delante solo contra tipos a los que pega neutro/eficaz (no Bicho, Acero, Siniestro, Fantasma, Psíquico).

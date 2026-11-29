@@ -34146,6 +34146,26 @@
    "nivel_final": 93,
    "causa_derrota_si_confirmada": "Diantha: cayeron 5 de 6 (solo quedó Xerneas Nv140)",
    "notas": "Giratina (Fantasma) primero contra Mega-Gardevoir funciona; Banda Focus ayuda mucho. Latias barrió el Alto Mando de Kalos sola."
+  },
+  {
+   "run_id": "Dragon-27",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Sinnoh: Campeona Cynthia",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Zekrom 86, Garchomp 86, Reshiram 84, Hydreigon 82, Giratina 82, Latias 80",
+   "reliquias_finales": "Cazador Shiny, Escama Bella, Banda Focus, Blanco, Égida Legendaria, Poder Legendario",
+   "nivel_final": 86,
+   "causa_derrota_si_confirmada": "Latias delante contra Aaron (Bicho resiste Psíquico) se debilitó; Sinnoh no cura entre combates y el equipo llegó a Cynthia con 2 Pokémon",
+   "notas": "Sinnoh y Hoenn NO curan entre miembros del Alto Mando: Latias solo delante contra tipos a los que pega bien."
   }
  ],
  "observaciones": [
