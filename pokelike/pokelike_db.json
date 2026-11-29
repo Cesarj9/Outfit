@@ -34566,6 +34566,26 @@
    "nivel_final": 76,
    "causa_derrota_si_confirmada": "Phoebe (Fantasma Nv112-116) se llevó a 5; Latias sola tumbó 3 de Glacia (Hielo)",
    "notas": "Verdugo Latias 25,193 daño/87 KO. Restos + Piedra Hoja en Latias = se cura y sube estadísticas cada ronda. Lucario barrió a Sidney. Sin legendarios ni Égida, la Liga de Hoenn es demasiado."
+  },
+  {
+   "run_id": "Gym-L5",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío de Gimnasios (Medalla Cascada: entrenadores con rasgos)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-30",
+   "mapa_actual": "Gimnasio 6 (Fantina)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 48, Zekrom 48 (shiny), Relicanth 48 (shiny), Typhlosion 48, Togekiss 48, Starmie 48",
+   "reliquias_finales": "Cazador Shiny, Nerviosfera, Piedra Dura, Banda Focus, Garra Afilada, Baya Zonlan",
+   "nivel_final": 48,
+   "causa_derrota_si_confirmada": "Fantina (Fantasma T2, Nv70-73): Gengar quedó a 43 PS",
+   "notas": "Segunda vez que Fantina para la partida con el equipo a Nv48. Hay que llegar al gimnasio 6 por encima de Nv52 (más entrenadores en mapas 4-6 y Caramelos Raros)."
   }
  ],
  "observaciones": [
