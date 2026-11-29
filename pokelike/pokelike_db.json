@@ -34266,6 +34266,26 @@
    "nivel_final": 88,
    "causa_derrota_si_confirmada": "Alder Nv135-140: cayeron 3 de 6 (Volcarona, Hydreigon, Haxorus)",
    "notas": "Égida con 4 legendarios. Latias barrió a Marshal. Teselia cura parcialmente entre combates."
+  },
+  {
+   "run_id": "Dragon-33",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Kalos: Campeona Diantha",
+   "resultado": "VICTORIA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna nueva",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 99, Hydreigon 95, Tyrantrum 95, Garchomp 95, Goodra 95, Salamence 95",
+   "reliquias_finales": "Cazador Shiny, Gafas Especiales, Incienso Roca, Baya Aranja, Zumo de Baya, Piedra Hoja",
+   "nivel_final": 99,
+   "causa_derrota_si_confirmada": "",
+   "notas": "+500₽. VERDUGO = LATIAS (85.784 daño, 133 KO). Mega-Latias 12/50. Latias barrió sola el Alto Mando de Kalos y a Diantha a vida completa. Receta: Cuchara Torcida + Gafas Especiales + Incienso Roca + Zumo de Baya + Piedra Hoja + Baya Aranja; Huevo Suerte al principio."
   }
  ],
  "observaciones": [
