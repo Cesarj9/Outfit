@@ -33966,6 +33966,26 @@
    "nivel_final": 28,
    "causa_derrota_si_confirmada": "Tras el gym 3 sin curar, encadené hierba + 2 Montañeros Nv37 con equipo Nv26-28 de relleno débil",
    "notas": "Lección: tras cada gimnasio el equipo NO se cura; revisar PS antes de encadenar. Compañeros demasiado débiles + pocos entrenadores = poco nivel."
+  },
+  {
+   "run_id": "Dragon-18",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Kalos: Campeona Diantha",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Garchomp 100, Tyrantrum 100, Hydreigon 100, Haxorus 100, Druddigon 100 (shiny), Latias 100",
+   "reliquias_finales": "Cazador Shiny, Incienso Puro, Baya Arabol, Lazo Destino, Roca Lluvia, Garra Afilada",
+   "nivel_final": 100,
+   "causa_derrota_si_confirmada": "Mega-Gardevoir de Diantha (Psíquico/Hada) barre sola al equipo Dragón: los ataques Dragón no le hacen nada",
+   "notas": "Latias barrió las 4 del Alto Mando. 3.ª derrota con Diantha: hace falta un anti-Hada (Dragalge Veneno/Dragón o Dialga Acero) o Égida+legendarios."
   }
  ],
  "observaciones": [

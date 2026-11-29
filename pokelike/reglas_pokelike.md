@@ -152,3 +152,4 @@ Verificar todo en el PC real antes de usarlo.
 - El MVP es el «Verdugo» del resumen final (más daño total de la partida). Dragon-16 ganada con Verdugo Zygarde → no cuenta.
 - Latias delante en todos los combates; objetos (Huevo Suerte, Gafas Elección) para ella; NO meter legendarios atacantes (Zygarde, Rayquaza…) que le roben el daño. Compañeros = relleno para rasgos.
 - Receta que funciona en ella: Gafas Elección + Brazal Firme + Baya Aranja + Garra Afilada + Gafas Especiales (barrió sola el Alto Mando de Kalos en Dragon-15). Corona Antigua ayuda.
+- Diantha (Kalos): su Mega-Gardevoir Nv135 (Psíquico/Hada) barre equipos Dragón (Dragón no afecta a Hada; Psíquico resistido). Capturar Skrelp/Dragalge (Veneno) o Dialga (Acero) para ella.
