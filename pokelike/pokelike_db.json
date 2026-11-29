@@ -33726,6 +33726,26 @@
    "nivel_final": 100,
    "causa_derrota_si_confirmada": "Diantha Nv135-140 (Hada); solo media vida a Mega Gardevoir",
    "notas": "Sin Égida/Poder Legendario."
+  },
+  {
+   "run_id": "Dragon-6",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Sinnoh: Campeona Cynthia",
+   "resultado": "DERROTA",
+   "objetivos": "Ganar con Latias",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Mega Garchomp 87, Zygarde 87, Dialga 87, Latias 86, Palkia 83, Dragonite 82",
+   "reliquias_finales": "Cazador Shiny, Brazal Recio, Égida Legendaria, Raíz Grande, Porcehelado, Blanco",
+   "nivel_final": 87,
+   "causa_derrota_si_confirmada": "Cynthia: 4/6 KO (quedaban Palkia 325/399 y Giratina)",
+   "notas": "Égida + 4 legendarios + Mega Garchomp, lo más cerca hasta ahora."
   }
  ],
  "observaciones": [
