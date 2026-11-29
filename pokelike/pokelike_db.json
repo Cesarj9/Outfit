@@ -34186,6 +34186,26 @@
    "nivel_final": 83,
    "causa_derrota_si_confirmada": "Steven (3 Metagross Nv135-137) con equipo Nv81-83",
    "notas": "Égida+Poder Legendario con 4 legendarios: Alto Mando de Hoenn sin bajas casi (Garchomp barrió a Sidney, Latias a Drake). Cebo Legendario no cambió los nodos de captura ya generados."
+  },
+  {
+   "run_id": "Dragon-29",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Kanto: Campeón Blue",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 88, Garchomp 89 (shiny), Giratina 88, Palkia 89, Dialga 82, Garchomp 87 (shiny)",
+   "reliquias_finales": "Cazador Shiny, Cebo Legendario, Égida Legendaria, Incienso Puro, Gafas Especiales, Disco Tierra, Polvo Estelar",
+   "nivel_final": 89,
+   "causa_derrota_si_confirmada": "Blue Nv135-140: solo cayó Aerodactyl",
+   "notas": "Latias barrió sola a Bruno y Lance (E4) a vida completa. Kanto no cura: Dialga cayó contra Lorelei."
   }
  ],
  "observaciones": [
