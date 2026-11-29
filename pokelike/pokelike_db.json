@@ -34526,6 +34526,26 @@
    "nivel_final": 35,
    "causa_derrota_si_confirmada": "Escupefuego del mapa 4 tumbó a Latias; encadené el siguiente nodo y un Científico Nv40 (Eléctrico T1) remató",
    "notas": "Sin tutores en mapas 1-4 (Psíquico por MT, sin Mist Ball). En el Desafío de Gimnasios los entrenadores tienen rasgos: más duros. Error: route.sh con varios nodos sigue aunque Latias caiga (solo mira cuántos sanos quedan)."
+  },
+  {
+   "run_id": "Gym-L3",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío de Gimnasios (Medalla Cascada: entrenadores con rasgos)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Gimnasio 6 (Fantina)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 51, Scrafty 48, Forretress 48, Rampardos 48 (shiny), Arbok 48, Xatu 48",
+   "reliquias_finales": "Cazador Shiny, Cráneo Dragón, Zumo de Baya, Baya Zidra, Baya Aranja, Nerviosfera",
+   "nivel_final": 51,
+   "causa_derrota_si_confirmada": "Fantina (Fantasma T2, Nv70-73): Dusknoir a 15 PS, Gengar a 132",
+   "notas": "Gimnasio 6 a ~Nv70 contra equipo Nv48-51: muro de nivel. En el Desafío de Gimnasios el relleno sin evolucionar/fuerte no aguanta; faltan legendarios o mejores capturas."
   }
  ],
  "observaciones": [
