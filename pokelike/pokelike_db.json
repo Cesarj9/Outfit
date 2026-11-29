@@ -34026,6 +34026,26 @@
    "nivel_final": 90,
    "causa_derrota_si_confirmada": "Phoebe (Fantasma Nv112-116) debilitó a 5 de 6; la Liga de Hoenn no cura entre combates",
    "notas": "Latias (Psíquico) no sirve contra Sidney (Siniestro) ni Phoebe (Fantasma). Hoenn no cura entre miembros del Alto Mando."
+  },
+  {
+   "run_id": "Dragon-21",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Johto: Campeón Lance",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 99, Hydreigon 98, Giratina 98, Goodra 98 (shiny), Dragonite 99, Haxorus 98 (aurora)",
+   "reliquias_finales": "Cazador Shiny, Égida Legendaria, Baya Arabol, Repartir Exp, Brazal Recio, Garra Afilada",
+   "nivel_final": 99,
+   "causa_derrota_si_confirmada": "Lance Nv135-140 con solo Latias sana tras Karen (Johto no cura del todo)",
+   "notas": "Latias barrió a Koga y Bruno. Repartir Exp útil para que Latias recupere nivel tras debilitarse."
   }
  ],
  "observaciones": [
