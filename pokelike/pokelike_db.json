@@ -33946,6 +33946,26 @@
    "nivel_final": 97,
    "causa_derrota_si_confirmada": "",
    "notas": "+500₽. Verdugo (MVP) = Zygarde (28.592 daño, 20 KO): Mega-Latias se queda en 11/50. CONFIRMADO: el MVP es el Pokémon con más daño de la partida (pantalla «Verdugo»)."
+  },
+  {
+   "run_id": "Dragon-17",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Mapa 4: Montañero",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 28, Druddigon 28 (shiny), Tyrunt 28, Deino 28, Goomy 28, Noibat 28",
+   "reliquias_finales": "Cazador Shiny, Hierba Mental, Baya Aranja, Roca Suave, Brazal Firme",
+   "nivel_final": 28,
+   "causa_derrota_si_confirmada": "Tras el gym 3 sin curar, encadené hierba + 2 Montañeros Nv37 con equipo Nv26-28 de relleno débil",
+   "notas": "Lección: tras cada gimnasio el equipo NO se cura; revisar PS antes de encadenar. Compañeros demasiado débiles + pocos entrenadores = poco nivel."
   }
  ],
  "observaciones": [
