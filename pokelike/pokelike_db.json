@@ -34086,6 +34086,26 @@
    "nivel_final": 97,
    "causa_derrota_si_confirmada": "Mega-Gardevoir de Diantha barre al equipo Dragón (4.ª vez)",
    "notas": "Latias (Gafas Elección + Raíz Grande + Blanco) barrió SOLA los 4 del Alto Mando de Kalos a vida completa."
+  },
+  {
+   "run_id": "Dragon-24",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Gimnasio 8 (Cyrus, Siniestro/Hielo Nv102-106)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 77, Hydreigon 74, Salamence 74, Goodra 74, Noivern 74, Garchomp 68",
+   "reliquias_finales": "Cazador Shiny, Flecha Venenosa, Porcehelado, Escama Bella, Hierba Única, Baya Aranja",
+   "nivel_final": 77,
+   "causa_derrota_si_confirmada": "Nivel 74-77 contra Cyrus Nv102-106 (quedaron 1,5 rivales)",
+   "notas": "Error: cnode.js huyó automáticamente de un nodo con Dragalge (equipo lleno). Usar CATCH=1 para mirar los nodos de captura."
   }
  ],
  "observaciones": [
