@@ -34286,6 +34286,26 @@
    "nivel_final": 99,
    "causa_derrota_si_confirmada": "",
    "notas": "+500₽. VERDUGO = LATIAS (85.784 daño, 133 KO). Mega-Latias 12/50. Latias barrió sola el Alto Mando de Kalos y a Diantha a vida completa. Receta: Cuchara Torcida + Gafas Especiales + Incienso Roca + Zumo de Baya + Piedra Hoja + Baya Aranja; Huevo Suerte al principio."
+  },
+  {
+   "run_id": "Dragon-34",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Mapa 3: Cazabichos",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 22, Gible 22, Druddigon 22 (shiny), Deino 22, Noibat 22",
+   "reliquias_finales": "Cazador Shiny, Teralito Dragón, Égida Legendaria, Brazal Firme",
+   "nivel_final": 22,
+   "causa_derrota_si_confirmada": "Tras el gimnasio 2 no comprobé PS; Latias cayó contra un Escupefuego y el equipo bajo perdió con un Cazabichos Nv28",
+   "notas": "Regla: tras cada gimnasio, hacer SOLO el primer nodo y mirar PS antes de encadenar."
   }
  ],
  "observaciones": [
