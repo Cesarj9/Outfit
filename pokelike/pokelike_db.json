@@ -34006,6 +34006,26 @@
    "nivel_final": 9,
    "causa_derrota_si_confirmada": "Mapa 1 con 1 solo entrenador (Nv9 tras gym 1); Zorua salvaje Nv16 barrió",
    "notas": "Lección: en el mapa 1 elegir siempre la ruta con más entrenadores aunque haya menos capturas."
+  },
+  {
+   "run_id": "Dragon-20",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Hoenn: Glacia (3/5)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Garchomp 90, Latias 88, Druddigon 90 (shiny), Tyrantrum 90, Dragalge 90, Hydreigon 88",
+   "reliquias_finales": "Cazador Shiny, Hierba Única, Garra Afilada, Raíz Grande, Porcehelado, Escama Bella",
+   "nivel_final": 90,
+   "causa_derrota_si_confirmada": "Phoebe (Fantasma Nv112-116) debilitó a 5 de 6; la Liga de Hoenn no cura entre combates",
+   "notas": "Latias (Psíquico) no sirve contra Sidney (Siniestro) ni Phoebe (Fantasma). Hoenn no cura entre miembros del Alto Mando."
   }
  ],
  "observaciones": [
