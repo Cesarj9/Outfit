@@ -157,3 +157,4 @@ Verificar todo en el PC real antes de usarlo.
 - Huevo Suerte en Latias pronto = Latias 6-7 niveles por delante y barre los mapas.
 - Diantha: Giratina (Golpe Umbrío, Fantasma ×2 contra Gardevoir) delante + Banda Focus casi gana (Dragon-26: solo quedó Xerneas).
 - Ligas sin curación entre combates (Sinnoh, Hoenn, Johto parcial): Latias delante solo contra tipos a los que pega neutro/eficaz (no Bicho, Acero, Siniestro, Fantasma, Psíquico).
+- Build Latias tanque (Dragon-30): Cuchara Torcida + Gafas Especiales + Zumo de Baya + Incienso Roca + Nerviosfera → barre SOLA el Alto Mando a vida completa (Bruno, Agatha, Lance). El Campeón sigue necesitando legendarios + Égida.

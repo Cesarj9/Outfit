@@ -34206,6 +34206,26 @@
    "nivel_final": 89,
    "causa_derrota_si_confirmada": "Blue Nv135-140: solo cayó Aerodactyl",
    "notas": "Latias barrió sola a Bruno y Lance (E4) a vida completa. Kanto no cura: Dialga cayó contra Lorelei."
+  },
+  {
+   "run_id": "Dragon-30",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Kanto: Campeón Blue",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 97, Goodra 88 (shiny), Dragalge 89 (shiny), Garchomp 88, Hydreigon 88, Tyrantrum 88",
+   "reliquias_finales": "Cazador Shiny, Gafas Especiales, Zumo de Baya, Nerviosfera, Incienso Puro, Incienso Roca",
+   "nivel_final": 97,
+   "causa_derrota_si_confirmada": "Lorelei debilitó a 5; Latias sola barrió a Bruno, Agatha y Lance pero no pudo con Blue Nv135-140",
+   "notas": "Build de Latias imparable en el Alto Mando: Cuchara Torcida + Gafas Especiales + Zumo de Baya + Incienso Roca + Nerviosfera (se cura cada turno). Contra el Campeón no hace daño suficiente sola."
   }
  ],
  "observaciones": [
