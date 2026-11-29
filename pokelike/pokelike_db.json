@@ -34386,6 +34386,26 @@
    "nivel_final": 46,
    "causa_derrota_si_confirmada": "Cazabichos Nv56 en mapa 5 (dos seguidos): Bicho anula a Latias",
    "notas": "En mapa 5 los Cazabichos son Nv56 y peligrosísimos para Psíquico/Dragón: evitarlos o ir con Centro antes."
+  },
+  {
+   "run_id": "Dragon-39",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Sinnoh: Campeona Cynthia",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Garchomp 76 (shiny), Dragalge 75, Zekrom 76, Rayquaza 76, Latios 76 (shiny), Latias 66",
+   "reliquias_finales": "Cazador Shiny, Incienso Roca, Gafas Especiales, Brazal Recio, Baya Enigma, Baya Zidra",
+   "nivel_final": 76,
+   "causa_derrota_si_confirmada": "Latias cayó ante Aaron (Bicho) en el 1er Alto Mando; Lucian (Psíquico) dejó a todos menos Latios y Cynthia Nv135-140 barrió",
+   "notas": "Verdugo Latias 20,024 daño/68 KO pese a caer pronto. Latias también cayó ante un Viejo en el mapa 9 → quedó Nv66 vs Nv76 del resto. Lección: en Liga de Sinnoh no abrir con Latias contra Aaron (Bicho) — abrir con Garchomp/Dragalge y guardarla para Cynthia."
   }
  ],
  "observaciones": [
