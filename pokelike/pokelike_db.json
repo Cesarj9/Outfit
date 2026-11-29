@@ -33786,6 +33786,26 @@
    "nivel_final": 115,
    "causa_derrota_si_confirmada": "Alder Nv135-140; solo 1 KO",
    "notas": "Bagon shiny y Tyrantrum aurora salvaje (líneas ya aurora en PC)."
+  },
+  {
+   "run_id": "Dragon-9",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Hoenn: Campeón Steven",
+   "resultado": "VICTORIA",
+   "objetivos": "Ganar con Latias",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna nueva (Latias, Latios, Zygarde, Zekrom, Palkia, Kyurem, Rayquaza ya en PC)",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 86, Zygarde 84, Palkia 83, Kyurem 82, Rayquaza 82, Zekrom 81",
+   "reliquias_finales": "Cazador Shiny, Lazo Destino, Gafas Especiales, Baya Arabol, Brazal Firme, Égida Legendaria",
+   "nivel_final": 86,
+   "causa_derrota_si_confirmada": null,
+   "notas": "6 legendarios + Égida Legendaria (−60%). Zygarde 45 KO. +500₽. PC verificado: 356 tarjetas."
   }
  ],
  "observaciones": [
