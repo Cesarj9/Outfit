@@ -34246,6 +34246,26 @@
    "nivel_final": 84,
    "causa_derrota_si_confirmada": "Lorelei (Hielo) debilitó a Latias, Zekrom y Goodra; Kanto no cura y Lance (E4) remató",
    "notas": "Liga de Kanto: Lorelei es letal para Mono-Dragón (Hielo ×2/×4). Latias NO delante contra Lorelei; poner a quien resista (Dialga/Palkia) o sacrificar relleno."
+  },
+  {
+   "run_id": "Dragon-32",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Teselia: Campeón Alder",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 88, Kyurem 88, Giratina 88, Reshiram 88, Garchomp 88, Hydreigon 88",
+   "reliquias_finales": "Cazador Shiny, Égida Legendaria, Flecha Venenosa, Banda Focus, Incienso Puro, Baya Aranja",
+   "nivel_final": 88,
+   "causa_derrota_si_confirmada": "Alder Nv135-140: cayeron 3 de 6 (Volcarona, Hydreigon, Haxorus)",
+   "notas": "Égida con 4 legendarios. Latias barrió a Marshal. Teselia cura parcialmente entre combates."
   }
  ],
  "observaciones": [
