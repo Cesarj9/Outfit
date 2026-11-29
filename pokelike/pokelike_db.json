@@ -33806,6 +33806,26 @@
    "nivel_final": 86,
    "causa_derrota_si_confirmada": null,
    "notas": "6 legendarios + Égida Legendaria (−60%). Zygarde 45 KO. +500₽. PC verificado: 356 tarjetas."
+  },
+  {
+   "run_id": "Dragon-10",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latios",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Mapa 3: Pescador",
+   "resultado": "DERROTA",
+   "objetivos": "Ganar con Latios",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latios 21, Gible 21, Bagon 21, Dratini 21, Tyrunt 21, Axew 21",
+   "reliquias_finales": "Cazador Shiny, Teralito Dragón, Zumo de Baya, Baya Chilan",
+   "nivel_final": 21,
+   "causa_derrota_si_confirmada": "Seguí la ruta con el aviso LOW HP (2 sanos) y perdí contra un Pescador Nv30",
+   "notas": "Lección: respetar el aviso LOW HP de route.sh antes de entrenadores."
   }
  ],
  "observaciones": [
