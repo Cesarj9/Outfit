@@ -34546,6 +34546,26 @@
    "nivel_final": 51,
    "causa_derrota_si_confirmada": "Fantina (Fantasma T2, Nv70-73): Dusknoir a 15 PS, Gengar a 132",
    "notas": "Gimnasio 6 a ~Nv70 contra equipo Nv48-51: muro de nivel. En el Desafío de Gimnasios el relleno sin evolucionar/fuerte no aguanta; faltan legendarios o mejores capturas."
+  },
+  {
+   "run_id": "Gym-L4",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío de Gimnasios (Medalla Cascada: entrenadores con rasgos)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Hoenn: Alto Mando Glacia (3/5)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 76, Lucario 75, Klefki 75, Nidoqueen 75, Pangoro 75 (shiny), Togekiss 75",
+   "reliquias_finales": "Cazador Shiny, Banda Focus, Piedra Hoja, Brazal Recio, Nerviosfera, Baya Aranja",
+   "nivel_final": 76,
+   "causa_derrota_si_confirmada": "Phoebe (Fantasma Nv112-116) se llevó a 5; Latias sola tumbó 3 de Glacia (Hielo)",
+   "notas": "Verdugo Latias 25,193 daño/87 KO. Restos + Piedra Hoja en Latias = se cura y sube estadísticas cada ronda. Lucario barrió a Sidney. Sin legendarios ni Égida, la Liga de Hoenn es demasiado."
   }
  ],
  "observaciones": [
