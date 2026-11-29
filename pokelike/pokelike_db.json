@@ -34426,6 +34426,26 @@
    "nivel_final": 72,
    "causa_derrota_si_confirmada": "Latias cayó ante Koga; Karen (Siniestro Nv124-128) barrió al resto: Tyranitar quedó a 23 PS",
    "notas": "Verdugo Latias 40,986 daño/83 KO. Cebo Legendario convierte nodos en encuentros legendarios en mapas posteriores (Reshiram, Rayquaza, Latios, Dialga, Zygarde) + Poder Legendario. Fallo: sin curación en Liga; Latias con Restos no basta. Faltó reliquia de escalado (Gafas Especiales/Incienso Roca)."
+  },
+  {
+   "run_id": "Dragon-41",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Mapa 4",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 32, Gabite 29, Bagon 29",
+   "reliquias_finales": "Cazador Shiny, Teralito Dragón, Gafas Especiales, Égida Legendaria, Baya Zidra",
+   "nivel_final": 32,
+   "causa_derrota_si_confirmada": "Montañero Nv36 (Machoke, Sandslash) en el 2º nodo del mapa 4 tras encadenar grass + hiker",
+   "notas": "Latias sin Mist Ball (no hubo 2º tutor) y equipo de 3 → demasiado débil. Encadenar nodos al inicio del mapa 4 sin mirar PS."
   }
  ],
  "observaciones": [
