@@ -33666,6 +33666,26 @@
    "nivel_final": 97,
    "causa_derrota_si_confirmada": "Blue Nv135-140 contra equipo Nv91-97",
    "notas": "Primer nodo Druddigon aurora (ya en PC). 8 gimnasios + 4 Alto Mando ganados."
+  },
+  {
+   "run_id": "Dragon-3",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Sinnoh: Campeona Cynthia",
+   "resultado": "DERROTA",
+   "objetivos": "Ganar con Latias",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Kyurem 98, Rayquaza 97, Latios 98, Latias 97, Reshiram 98, Giratina 98",
+   "reliquias_finales": "Cazador Shiny, Repartir Exp, Égida Legendaria, Gafas Especiales, Poder Legendario, Nerviosfera",
+   "nivel_final": 98,
+   "causa_derrota_si_confirmada": "Cynthia Nv135-140; se tumbaron Garchomp, Milotic y Cresselia",
+   "notas": "6 legendarios con Égida+Poder Legendario: lo más cerca hasta ahora."
   }
  ],
  "observaciones": [
