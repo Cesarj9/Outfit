@@ -34506,6 +34506,26 @@
    "nivel_final": 41,
    "causa_derrota_si_confirmada": "Norman (Normal T2, Slaking Nv55-56) en el gimnasio 5",
    "notas": "Primera partida tras cambiar el diario a Mono-Siniestro. Ruta del mapa 5 por 3 legendarios (1 solo combate) → equipo Nv38-41, insuficiente para el gimnasio 5 Nv55+. Con Cebo Legendario los legendarios entran al nivel del equipo: no compensan la falta de nivel."
+  },
+  {
+   "run_id": "Gym-L2",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío de Gimnasios (Medalla Cascada: entrenadores con rasgos)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Mapa 4",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 33, Gligar 35, Gogoat 35 (aurora), Palpitoad 35",
+   "reliquias_finales": "Cazador Shiny, Gema Dragón, Hierba Única, Lente Recia, Teralito Dragón",
+   "nivel_final": 35,
+   "causa_derrota_si_confirmada": "Escupefuego del mapa 4 tumbó a Latias; encadené el siguiente nodo y un Científico Nv40 (Eléctrico T1) remató",
+   "notas": "Sin tutores en mapas 1-4 (Psíquico por MT, sin Mist Ball). En el Desafío de Gimnasios los entrenadores tienen rasgos: más duros. Error: route.sh con varios nodos sigue aunque Latias caiga (solo mira cuántos sanos quedan)."
   }
  ],
  "observaciones": [
