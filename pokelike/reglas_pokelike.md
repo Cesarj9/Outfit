@@ -147,3 +147,8 @@ Verificar todo en el PC real antes de usarlo.
 - Cenizas Sagradas: usarlas también contra jefes de mapa igualados, no solo en la Liga (Roca-45 perdió con ellas en la bolsa).
 - Tras reiniciar el servidor a mitad de partida: botón REANUDAR DESAFÍO en el menú.
 - Si la reliquia inicial no trae Corona Antigua: herramientas/rerollrelic.js.
+
+## Mega-Latias (César 2026-11-29): 50 victorias con Latias MVP
+- El MVP es el «Verdugo» del resumen final (más daño total de la partida). Dragon-16 ganada con Verdugo Zygarde → no cuenta.
+- Latias delante en todos los combates; objetos (Huevo Suerte, Gafas Elección) para ella; NO meter legendarios atacantes (Zygarde, Rayquaza…) que le roben el daño. Compañeros = relleno para rasgos.
+- Receta que funciona en ella: Gafas Elección + Brazal Firme + Baya Aranja + Garra Afilada + Gafas Especiales (barrió sola el Alto Mando de Kalos en Dragon-15). Corona Antigua ayuda.

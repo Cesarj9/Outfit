@@ -33926,6 +33926,26 @@
    "nivel_final": 85,
    "causa_derrota_si_confirmada": "Diantha Nv135-140: Mega-Gardevoir (Hada) barrió al equipo Dragón",
    "notas": "Latias (Gafas Elección + Brazal Firme + Baya Aranja + Garra Afilada + Gafas Especiales) barrió SOLA los 4 del Alto Mando a vida completa. Contra Diantha hace falta anti-Hada (Dragalge Veneno/Dragón, Dialga Acero) o más nivel."
+  },
+  {
+   "run_id": "Dragon-16",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Sinnoh: Campeona Cynthia",
+   "resultado": "VICTORIA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "no comprobado (sin capturas nuevas)",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Zygarde 84, Garchomp 84, Haxorus 86, Noivern 86, Latias 97, Rayquaza 85",
+   "reliquias_finales": "Cazador Shiny, Gafas Especiales, Corona Antigua, Incienso Puro, Poder Legendario, Égida Legendaria",
+   "nivel_final": 97,
+   "causa_derrota_si_confirmada": "",
+   "notas": "+500₽. Verdugo (MVP) = Zygarde (28.592 daño, 20 KO): Mega-Latias se queda en 11/50. CONFIRMADO: el MVP es el Pokémon con más daño de la partida (pantalla «Verdugo»)."
   }
  ],
  "observaciones": [
