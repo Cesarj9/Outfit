@@ -33986,6 +33986,26 @@
    "nivel_final": 100,
    "causa_derrota_si_confirmada": "Mega-Gardevoir de Diantha (Psíquico/Hada) barre sola al equipo Dragón: los ataques Dragón no le hacen nada",
    "notas": "Latias barrió las 4 del Alto Mando. 3.ª derrota con Diantha: hace falta un anti-Hada (Dragalge Veneno/Dragón o Dialga Acero) o Égida+legendarios."
+  },
+  {
+   "run_id": "Dragon-19",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Mapa 2: hierba (Zorua Nv16)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 9, Gible 9, Bagon 9, Axew 9, Tyrunt 9",
+   "reliquias_finales": "Cazador Shiny, Teralito Dragón, Teralito Psíquico",
+   "nivel_final": 9,
+   "causa_derrota_si_confirmada": "Mapa 1 con 1 solo entrenador (Nv9 tras gym 1); Zorua salvaje Nv16 barrió",
+   "notas": "Lección: en el mapa 1 elegir siempre la ruta con más entrenadores aunque haya menos capturas."
   }
  ],
  "observaciones": [
