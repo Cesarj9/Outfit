@@ -33866,6 +33866,26 @@
    "nivel_final": 31,
    "causa_derrota_si_confirmada": "Nivel 31 vs Giovanni Nv55-58: demasiados nodos sin combate (capturas/objetos) y equipo debilitado tras gym 3",
    "notas": "Lección: priorizar entrenadores en mapas 1-4 para llegar al gym 5 con Nv45+."
+  },
+  {
+   "run_id": "Dragon-13",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Hoenn: Campeón Steven",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Garchomp 86, Salamence 86, Noivern 88 (shiny), Latias 86, Palkia 84, Reshiram 79",
+   "reliquias_finales": "Cazador Shiny, Lazo Destino, Dracostal Z, Garra Afilada, Hierba Blanca, Raíz Grande",
+   "nivel_final": 88,
+   "causa_derrota_si_confirmada": "Steven Nv135-140 con equipo Nv86; sin Égida Legendaria",
+   "notas": "Ganó 8 gimnasios y 4 del Alto Mando. Ruta con muchos entrenadores dio buen nivel."
   }
  ],
  "observaciones": [
