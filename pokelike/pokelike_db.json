@@ -34366,6 +34366,26 @@
    "nivel_final": 88,
    "causa_derrota_si_confirmada": "Blue Nv135-140: solo cayó Aerodactyl (Gyarados a 10 PS)",
    "notas": "Contra Lorelei: relleno delante (Noivern, Salamence) y Latias guardada → solo 2 bajas. Latias barrió a Bruno y Lance; Giratina a Agatha."
+  },
+  {
+   "run_id": "Dragon-38",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Mapa 5",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 43, Shelgon 43, Gabite 46, Vibrava 44",
+   "reliquias_finales": "Cazador Shiny, Teralito Dragón, Repartir Exp, Blanco, Gafas Especiales, Piedra Dura",
+   "nivel_final": 46,
+   "causa_derrota_si_confirmada": "Cazabichos Nv56 en mapa 5 (dos seguidos): Bicho anula a Latias",
+   "notas": "En mapa 5 los Cazabichos son Nv56 y peligrosísimos para Psíquico/Dragón: evitarlos o ir con Centro antes."
   }
  ],
  "observaciones": [
