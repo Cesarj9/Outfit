@@ -34346,6 +34346,26 @@
    "nivel_final": 53,
    "causa_derrota_si_confirmada": "Byron (Acero) Nv70-73 contra equipo Nv50: quedó Metagross a 50 PS",
    "notas": "Sin reliquias de curación/escalado para Latias en esta partida."
+  },
+  {
+   "run_id": "Dragon-37",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Kanto: Campeón Blue",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 88, Garchomp 85, Giratina 86, Latios 85, Salamence 79 (aurora), Noivern 79 (shiny)",
+   "reliquias_finales": "Cazador Shiny, Égida Legendaria, Poder Legendario, Raíz Grande, Baya Aranja, Baya Zidra",
+   "nivel_final": 88,
+   "causa_derrota_si_confirmada": "Blue Nv135-140: solo cayó Aerodactyl (Gyarados a 10 PS)",
+   "notas": "Contra Lorelei: relleno delante (Noivern, Salamence) y Latias guardada → solo 2 bajas. Latias barrió a Bruno y Lance; Giratina a Agatha."
   }
  ],
  "observaciones": [
