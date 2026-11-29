@@ -33686,6 +33686,26 @@
    "nivel_final": 98,
    "causa_derrota_si_confirmada": "Cynthia Nv135-140; se tumbaron Garchomp, Milotic y Cresselia",
    "notas": "6 legendarios con Égida+Poder Legendario: lo más cerca hasta ahora."
+  },
+  {
+   "run_id": "Dragon-4",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Johto: Campeón Lance",
+   "resultado": "DERROTA",
+   "objetivos": "Ganar con Latias",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Garchomp 114, Dragonite 113, Latias 113, Salamence 112, Tyrantrum 112, Druddigon 112 (aurora)",
+   "reliquias_finales": "Cazador Shiny, Polvo Estelar, Repartir Exp, Poder Legendario, Seguro Debilidad, Tabla Draco",
+   "nivel_final": 114,
+   "causa_derrota_si_confirmada": "Lance (todo Dragón/legendarios Nv135-140); solo 1 KO",
+   "notas": "Sin legendarios extra: peor que Dragon-3 pese a más nivel."
   }
  ],
  "observaciones": [
