@@ -164,3 +164,4 @@ Verificar todo en el PC real antes de usarlo.
 - Dragon-40: Cebo Legendario + Poder Legendario = equipo de 5 legendarios; perdió con Karen por 23 PS. En Liga de Johto Latias cae ante Koga; Karen (Siniestro) es el muro.
 - Dragon-41/42: el mapa 5 es un muro de nivel (salvajes y ? con Nv56 contra Latias ~Nv37). Llegar con más nivel: priorizar entrenadores en mapas 2-4 y Caramelos Raros; en el mapa 5, ir nodo a nodo y elegir ítems/entrenadores normales.
 - ★ Dragon-43: Baya Aranja + Garra Afilada (+35% crít) + Baya Zidra + Cascabel Concha en Latias = barre Malva y Siebold sola al 100%. En Kalos: contra Wikstrom (Acero) NO abrir con Latias (Psíquico resistido); abrir con Garchomp (Tierra) o Reshiram (Fuego) y guardarla para Drasna/Diantha.
+- Gym-L1: en el mapa 5 no saltarse todos los combates; los legendarios del Cebo entran a nivel bajo y el gimnasio 5 es Nv55+. Hace falta llegar a Nv50+.

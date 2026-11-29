@@ -34486,6 +34486,26 @@
    "nivel_final": 79,
    "causa_derrota_si_confirmada": "Wikstrom (Acero Nv118-122) se llevó a Latias, Garchomp, Salamence y Goodra; Drasna barrió a Reshiram y Dragalge",
    "notas": "Combo curativo Baya Aranja + Garra Afilada + Baya Zidra + Cascabel Concha: Latias barrió sola y sin perder PS a Malva y Siebold. Error: abrir con Latias contra Wikstrom (Acero resiste Psíquico). Abrir con Garchomp/Reshiram ante Acero."
+  },
+  {
+   "run_id": "Gym-L1",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío de Gimnasios (Medalla Cascada: entrenadores con rasgos)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Gimnasio 5 (Norman)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 41, Ferroseed 38, Typhlosion 38, Porygon2 39 (shiny), Xerneas 39, Kyogre 39",
+   "reliquias_finales": "Cazador Shiny, Cebo Legendario, Cráneo Dragón, Garra Afilada, Baya Zidra, Baya Aranja",
+   "nivel_final": 41,
+   "causa_derrota_si_confirmada": "Norman (Normal T2, Slaking Nv55-56) en el gimnasio 5",
+   "notas": "Primera partida tras cambiar el diario a Mono-Siniestro. Ruta del mapa 5 por 3 legendarios (1 solo combate) → equipo Nv38-41, insuficiente para el gimnasio 5 Nv55+. Con Cebo Legendario los legendarios entran al nivel del equipo: no compensan la falta de nivel."
   }
  ],
  "observaciones": [
