@@ -33886,6 +33886,26 @@
    "nivel_final": 88,
    "causa_derrota_si_confirmada": "Steven Nv135-140 con equipo Nv86; sin Égida Legendaria",
    "notas": "Ganó 8 gimnasios y 4 del Alto Mando. Ruta con muchos entrenadores dio buen nivel."
+  },
+  {
+   "run_id": "Dragon-14",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Kalos: Campeona Diantha",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 100, Dragonite 100, Salamence 98 (shiny), Noivern 100, Garchomp 92, Tyrantrum 94",
+   "reliquias_finales": "Cazador Shiny, Égida Legendaria, Lazo Destino, Baya Enigma, Tubérculo, Incienso Puro",
+   "nivel_final": 100,
+   "causa_derrota_si_confirmada": "Diantha Nv135-140 (Hada) contra equipo Dragón Nv100 sin legendarios extra",
+   "notas": "Latias barrió a Siebold sola. Sin nodos legendarios en ruta: la Égida no sirvió. Lección: ir siempre a encuentros legendarios."
   }
  ],
  "observaciones": [
