@@ -153,3 +153,5 @@ Verificar todo en el PC real antes de usarlo.
 - Latias delante en todos los combates; objetos (Huevo Suerte, Gafas Elección) para ella; NO meter legendarios atacantes (Zygarde, Rayquaza…) que le roben el daño. Compañeros = relleno para rasgos.
 - Receta que funciona en ella: Gafas Elección + Brazal Firme + Baya Aranja + Garra Afilada + Gafas Especiales (barrió sola el Alto Mando de Kalos en Dragon-15). Corona Antigua ayuda.
 - Diantha (Kalos): su Mega-Gardevoir Nv135 (Psíquico/Hada) barre equipos Dragón (Dragón no afecta a Hada; Psíquico resistido). Capturar Skrelp/Dragalge (Veneno) o Dialga (Acero) para ella.
+- Campeones Nv135-140: sin Égida Legendaria + varios legendarios no se ganan (Lance y Diantha nunca; Cynthia y Steven sí con Égida). Plan: Latias delante en mapas, gimnasios y Alto Mando (acumula daño) y legendarios para el Campeón.
+- Huevo Suerte en Latias pronto = Latias 6-7 niveles por delante y barre los mapas.

@@ -34106,6 +34106,26 @@
    "nivel_final": 77,
    "causa_derrota_si_confirmada": "Nivel 74-77 contra Cyrus Nv102-106 (quedaron 1,5 rivales)",
    "notas": "Error: cnode.js huyó automáticamente de un nodo con Dragalge (equipo lleno). Usar CATCH=1 para mirar los nodos de captura."
+  },
+  {
+   "run_id": "Dragon-25",
+   "modo": "Desafío",
+   "desafio_visible": "Mono-Dragón (diario 2026-11-29)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-29",
+   "mapa_actual": "Liga de Johto: Campeón Lance",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 100, Garchomp 94, Hydreigon 93, Altaria 94 (shiny), Tyrantrum 93, Dragalge 95",
+   "reliquias_finales": "Cazador Shiny, Piedra Pómez, Polvo Veloz, Brazal Firme, Raíz Grande, Hierba Única",
+   "nivel_final": 100,
+   "causa_derrota_si_confirmada": "Lance Nv135-140: el equipo entero solo bajó a su primer Dragonite",
+   "notas": "Huevo Suerte en Latias desde mapa 2: Latias 6-7 niveles por delante y barrió mapas, Koga y Bruno. Sin legendarios/Égida los campeones son imposibles."
   }
  ],
  "observaciones": [
