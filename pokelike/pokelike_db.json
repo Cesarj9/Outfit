@@ -34646,6 +34646,26 @@
    "nivel_final": 39,
    "causa_derrota_si_confirmada": "Valerie (Hada T2, Nv70-73): solo cayó Sylveon",
    "notas": "Siniestro T2 (Sneasel shiny + Cacturne aurora) = 50% de críticos: ganó el gimnasio 5 a Nv33. Pero el gimnasio 6 a Nv70+ con equipo Nv39 es imposible. Sin tutores hasta el mapa 5."
+  },
+  {
+   "run_id": "Gym-L9",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío de Gimnasios (Medalla Cascada: entrenadores con rasgos)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-30",
+   "mapa_actual": "Mapa 3",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 17, Teddiursa 17, Litwick 17, Carbink 17",
+   "reliquias_finales": "Cazador Shiny, Teralito Psíquico, Poder Legendario, Égida Legendaria",
+   "nivel_final": 17,
+   "causa_derrota_si_confirmada": "Comefuegos Nv26 (Houndoom) en el primer combate del mapa 3",
+   "notas": "Mapa 1 con 2 tutores pero pocos combates → Nv17 al empezar el mapa 3, demasiado bajo (rivales Nv26)."
   }
  ],
  "observaciones": [
