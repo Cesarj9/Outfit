@@ -167,3 +167,4 @@ Verificar todo en el PC real antes de usarlo.
 - Gym-L1: en el mapa 5 no saltarse todos los combates; los legendarios del Cebo entran a nivel bajo y el gimnasio 5 es Nv55+. Hace falta llegar a Nv50+.
 - Gym-L2: route.sh con varios nodos NO para si cae Latias (solo cuenta sanos). Desde el mapa 4, de uno en uno y comprobar la PS de Latias.
 - Gym-L4 (Desafío de Gimnasios): Restos + Piedra Hoja en Latias funciona (Nv76, 25k de daño). Contra Phoebe (Fantasma) el relleno cae; meter a Latias antes (resiste mal pero se cura).
+- Gym-L3/L5/L6: el gimnasio 6 del Desafío de Gimnasios (Nv70-73) es el muro con el equipo a Nv45-48. Priorizar nivel: rutas con muchos entrenadores en mapas 4-6, Caramelos Raros y reliquias de nivel.
