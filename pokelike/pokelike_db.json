@@ -34666,6 +34666,26 @@
    "nivel_final": 17,
    "causa_derrota_si_confirmada": "Comefuegos Nv26 (Houndoom) en el primer combate del mapa 3",
    "notas": "Mapa 1 con 2 tutores pero pocos combates → Nv17 al empezar el mapa 3, demasiado bajo (rivales Nv26)."
+  },
+  {
+   "run_id": "Gym-L10",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío de Gimnasios (Medalla Cascada: entrenadores con rasgos)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-30",
+   "mapa_actual": "Gimnasio 5 (Norman)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 36, Gallade 36 (shiny), Combusken 35, Gyarados 36, Marowak 36, Musharna 36",
+   "reliquias_finales": "Cazador Shiny, Teralito Psíquico, Garra Afilada, Gafas Especiales, Baya Aranja, Blanco",
+   "nivel_final": 36,
+   "causa_derrota_si_confirmada": "Norman (Normal T2: +PS, Slaking Nv55-56) barrió al equipo Nv36",
+   "notas": "Mapa 5 por objetos (pocos combates) → Nv36 en el gimnasio 5 Nv55+. Décima derrota seguida en el Desafío de Gimnasios: el nivel siempre va ~20 por debajo desde el mapa 5."
   }
  ],
  "observaciones": [
