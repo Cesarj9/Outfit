@@ -34706,6 +34706,26 @@
    "nivel_final": 104,
    "causa_derrota_si_confirmada": "Campeón Alder (Nv135-140, solo cayó Volcarona) barrió al equipo Nv104",
    "notas": "Mejor partida del modo: 8 gimnasios + Alto Mando de Teselia 4/4. Clave: ruta con muchos entrenadores en mapas 1-6 (siempre a 100%), Repartir Exp desde el gimnasio 3, Restos+Baya Zidra en Latias, legendarios Giratina/Dialga en mapas 7-8. Llegó al gimnasio 5 a Nv55 (antes Nv36)."
+  },
+  {
+   "run_id": "Gym-L12",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío de Gimnasios (Medalla Cascada: entrenadores con rasgos)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-30",
+   "mapa_actual": "Mapa 5 (montañero)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 45, Terrakion 43, Sceptile 43, Doublade 43, Larvesta 43, Druddigon 43",
+   "reliquias_finales": "Cazador Shiny, Cebo Legendario, Teralito Dragón, Piedra Hoja, Baya Zidra, Baya Aranja",
+   "nivel_final": 45,
+   "causa_derrota_si_confirmada": "Mapa 5: el viejo (n3_0) y el científico Nv55+ debilitaron a todo el equipo Nv39-43; Latias sola cayó ante el montañero",
+   "notas": "4 gimnasios superados. En el mapa 5 los nodos old-guy/scientist son combates de Nv55+: sin Pokémon Center cercano, el equipo Nv40 no aguanta dos seguidos. Al volver al menú apareció un CONFLICTO DE GUARDADO (la nube tiene progreso más reciente: César jugando en otro dispositivo); no se eligió ninguna opción y se pausó el despertador."
   }
  ],
  "observaciones": [
