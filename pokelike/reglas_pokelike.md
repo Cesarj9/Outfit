@@ -168,3 +168,4 @@ Verificar todo en el PC real antes de usarlo.
 - Gym-L2: route.sh con varios nodos NO para si cae Latias (solo cuenta sanos). Desde el mapa 4, de uno en uno y comprobar la PS de Latias.
 - Gym-L4 (Desafío de Gimnasios): Restos + Piedra Hoja en Latias funciona (Nv76, 25k de daño). Contra Phoebe (Fantasma) el relleno cae; meter a Latias antes (resiste mal pero se cura).
 - Gym-L3/L5/L6: el gimnasio 6 del Desafío de Gimnasios (Nv70-73) es el muro con el equipo a Nv45-48. Priorizar nivel: rutas con muchos entrenadores en mapas 4-6, Caramelos Raros y reliquias de nivel.
+- Gym-L7: NUNCA lanzar varios route.sh en la misma tanda; esperar al resultado de cada nodo. Entrenadores del mapa 6 = Nv62.
