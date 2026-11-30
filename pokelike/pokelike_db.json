@@ -34686,6 +34686,26 @@
    "nivel_final": 36,
    "causa_derrota_si_confirmada": "Norman (Normal T2: +PS, Slaking Nv55-56) barrió al equipo Nv36",
    "notas": "Mapa 5 por objetos (pocos combates) → Nv36 en el gimnasio 5 Nv55+. Décima derrota seguida en el Desafío de Gimnasios: el nivel siempre va ~20 por debajo desde el mapa 5."
+  },
+  {
+   "run_id": "Gym-L11",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío de Gimnasios (Medalla Cascada: entrenadores con rasgos)",
+   "inicial": "Latias",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-11-30",
+   "mapa_actual": "Liga de Teselia: Campeón Alder (5/5)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Latias (MVP Latias)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "ninguna",
+   "intentos_primer_nodo_confirmados": 0,
+   "intentos_inciertos": 0,
+   "equipo_final": "Latias 104, Scizor 104, Magnezone 104, Steelix 104 (aurora), Dialga 104, Giratina 104",
+   "reliquias_finales": "Cazador Shiny, Cráneo Dragón, Baya Zidra, Repartir Exp, Brazal Recio, Baya Aranja",
+   "nivel_final": 104,
+   "causa_derrota_si_confirmada": "Campeón Alder (Nv135-140, solo cayó Volcarona) barrió al equipo Nv104",
+   "notas": "Mejor partida del modo: 8 gimnasios + Alto Mando de Teselia 4/4. Clave: ruta con muchos entrenadores en mapas 1-6 (siempre a 100%), Repartir Exp desde el gimnasio 3, Restos+Baya Zidra en Latias, legendarios Giratina/Dialga en mapas 7-8. Llegó al gimnasio 5 a Nv55 (antes Nv36)."
   }
  ],
  "observaciones": [
