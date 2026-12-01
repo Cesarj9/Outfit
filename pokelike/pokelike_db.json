@@ -34966,6 +34966,26 @@
    "nivel_final": 90,
    "causa_derrota_si_confirmada": "",
    "notas": "Aron shiny en el intento 25. Cuerpo Pesado en Beldum desde el mapa 2. Incienso Puro sin objetos equipados. Caramelo Raro en Metagross. Alto Mando de Kalos sin bajas. Verdugo Beldum/Metagross 54.413 daño, 113 KO."
+  },
+  {
+   "run_id": "Acero-M13",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Acero",
+   "inicial": "Beldum",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-01",
+   "mapa_actual": "Liga de Kanto: Lance (4/5)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Metagross (MVP Metagross)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Skarmory aurora, Shieldon shiny (ya registrados)",
+   "intentos_primer_nodo_confirmados": 23,
+   "intentos_inciertos": 0,
+   "equipo_final": "Metagross 71, Mawile 69, Cobalion 71, Aggron 71, Bastiodon 71, Heatran 71",
+   "reliquias_finales": "Cazador Shiny, Disco Acero, Blanco, Metalostal Z, Brazal Recio, Gema Acero",
+   "nivel_final": 71,
+   "causa_derrota_si_confirmada": "Liga de Kanto sin curas: Lorelei tumbó a Metagross (Ceniza usada), Bruno y Agatha desgastaron al resto; Lance remató",
+   "notas": "Gimnasios 4 y 5 ganados con 15-26 niveles de desventaja. Piedra Lunar: Metagross a Nv21. Llegó a la Liga a Nv65: poco nivel."
   }
  ],
  "observaciones": [
