@@ -34726,6 +34726,26 @@
    "nivel_final": 45,
    "causa_derrota_si_confirmada": "Mapa 5: el viejo (n3_0) y el científico Nv55+ debilitaron a todo el equipo Nv39-43; Latias sola cayó ante el montañero",
    "notas": "4 gimnasios superados. En el mapa 5 los nodos old-guy/scientist son combates de Nv55+: sin Pokémon Center cercano, el equipo Nv40 no aguanta dos seguidos. Al volver al menú apareció un CONFLICTO DE GUARDADO (la nube tiene progreso más reciente: César jugando en otro dispositivo); no se eligió ninguna opción y se pausó el despertador."
+  },
+  {
+   "run_id": "Acero-M1",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Acero",
+   "inicial": "Beldum",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-01",
+   "mapa_actual": "Liga de Johto: Campeón Lance",
+   "resultado": "VICTORIA",
+   "objetivos": "Mega-Metagross (MVP Metagross): 3/10",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Shieldon aurora (ya registrado), Ferroseed shiny",
+   "intentos_primer_nodo_confirmados": 14,
+   "intentos_inciertos": 0,
+   "equipo_final": "Metagross 76, Magnezone 76, Excadrill 76, Jirachi 76, Aegislash 76, Genesect 76",
+   "reliquias_finales": "Cazador Shiny, Disco Acero, Bola Férrea, Gema Acero, Metalostal Z, Banda Focus",
+   "nivel_final": 76,
+   "causa_derrota_si_confirmada": "",
+   "notas": "Guardado de la nube cargado (222.466). Primer nodo: Shieldon aurora en el intento 14. Verdugo Beldum/Metagross 42.133 daño, 97 KO. Ganó gimnasios 5-8 con 15-40 niveles de desventaja: rasgo Acero T4-T6 (−75-90% daño) + Disco Acero (peso) + Cuerpo Pesado. 2 Cenizas Sagradas usadas en Metagross ante Bruno y Lance."
   }
  ],
  "observaciones": [
