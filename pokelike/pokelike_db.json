@@ -34746,6 +34746,26 @@
    "nivel_final": 76,
    "causa_derrota_si_confirmada": "",
    "notas": "Guardado de la nube cargado (222.466). Primer nodo: Shieldon aurora en el intento 14. Verdugo Beldum/Metagross 42.133 daño, 97 KO. Ganó gimnasios 5-8 con 15-40 niveles de desventaja: rasgo Acero T4-T6 (−75-90% daño) + Disco Acero (peso) + Cuerpo Pesado. 2 Cenizas Sagradas usadas en Metagross ante Bruno y Lance."
+  },
+  {
+   "run_id": "Acero-M2",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Acero",
+   "inicial": "Beldum",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-01",
+   "mapa_actual": "Liga de Johto: Campeón Lance",
+   "resultado": "VICTORIA",
+   "objetivos": "Mega-Metagross (MVP Metagross): 4/10",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Magnemite aurora y Mawile aurora (ya registrados)",
+   "intentos_primer_nodo_confirmados": 18,
+   "intentos_inciertos": 0,
+   "equipo_final": "Metagross 91, Bisharp 95, Magnezone 94, Heatran 95, Cobalion 95, Mawile 93",
+   "reliquias_finales": "Cazador Shiny, Disco Acero, Bola Férrea, Blanco, Repartir Exp, Escama Bella",
+   "nivel_final": 97,
+   "causa_derrota_si_confirmada": "",
+   "notas": "Primer intento: Magnemite aurora (intento 3) pero un evento aurora de la partida anterior quedó en el DOM y añadió un Beldum Nv60 al equipo; se reinició la partida para no aprovechar el fallo. Segundo: Mawile aurora (intento 15). Verdugo Beldum/Metagross 70.087 daño, 119 KO. Metagross cayó ante Koga (otra vez); el resto ganó a Bruno, Karen y Lance."
   }
  ],
  "observaciones": [
