@@ -176,3 +176,4 @@ Verificar todo en el PC real antes de usarlo.
 - Acero-M2 ★ VICTORIA. Fallo de la página: tras ganar, un evento aurora de la partida anterior puede quedar en el DOM y takeshiny.js lo coge (metió un Beldum Nv60 en el mapa 1). Recargar la página (reload.js + REANUDAR DESAFÍO) antes de empezar la siguiente partida. Koga tumba a Metagross en Johto: ponerlo atrás contra Koga (Acero es inmune a Veneno, pero Muk/Drapion pegan Tierra).
 - Acero-M3 ★ VICTORIA (Sinnoh). Piedra Lunar = Metagross temprano. Polvo Metálico es la mejor reliquia defensiva del Mono-Acero. Mega-Metagross 5/10.
 - Acero-M4 ★ VICTORIA (Kanto). Mega-Metagross 6/10. Caramelos Raros siempre a Metagross.
+- Acero-M5: derrota ante Lance. No poner a Beldum delante en los mapas 1-2 si va por debajo del nivel de los entrenadores; guardar Cenizas Sagradas para la Liga (Johto no cura). Contra Koga, Metagross atrás funciona.

@@ -34806,6 +34806,26 @@
    "nivel_final": 91,
    "causa_derrota_si_confirmada": "",
    "notas": "20 intentos sin aurora; Magnemite shiny en el 26. 2 Caramelos Raros en Metagross (mapa 7). Kanto: Aegislash delante contra Bruno, Bisharp contra Agatha; Ceniza Sagrada en Metagross antes de Blue. Verdugo Beldum/Metagross 102.402 daño, 116 KO."
+  },
+  {
+   "run_id": "Acero-M5",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Acero",
+   "inicial": "Beldum",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-01",
+   "mapa_actual": "Liga de Johto: Campeón Lance",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Metagross (MVP Metagross)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Durant shiny (ya registrado)",
+   "intentos_primer_nodo_confirmados": 24,
+   "intentos_inciertos": 0,
+   "equipo_final": "Metagross 88, Magnezone 85, Scizor 85, Aggron 85, Mawile 85, Excadrill 81",
+   "reliquias_finales": "Cazador Shiny, Disco Acero, Gema Acero, Metalostal Z, Blanco, Escama Bella",
+   "nivel_final": 88,
+   "causa_derrota_si_confirmada": "Campeón Lance (Nv135-140): quedaron Zekrom y Rayquaza; el equipo llegó desgastado del Alto Mando (Johto no cura) y sin Cenizas Sagradas",
+   "notas": "Beldum se debilitó en el mapa 2 delante (Nv7 contra pescador) y gastó la Ceniza Sagrada. Koga superado con Metagross atrás. Sin Polvo Metálico esta vez."
   }
  ],
  "observaciones": [
