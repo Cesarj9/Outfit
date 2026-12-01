@@ -34846,6 +34846,26 @@
    "nivel_final": 90,
    "causa_derrota_si_confirmada": "",
    "notas": "Klink aurora en el intento 5. Klink delante en el mapa 1 para proteger a Beldum. Polvo Metálico desde el gimnasio 2: todo el camino sin daños. Verdugo Beldum/Metagross 61.329 daño, 121 KO. Ceniza Sagrada guardada para Cynthia."
+  },
+  {
+   "run_id": "Acero-M7",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Acero",
+   "inicial": "Beldum",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-01",
+   "mapa_actual": "Liga de Sinnoh: Campeona Cynthia",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Metagross (MVP Metagross)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Ferroseed aurora (ya registrado)",
+   "intentos_primer_nodo_confirmados": 3,
+   "intentos_inciertos": 0,
+   "equipo_final": "Metagross 86, Bronzong 97, Magnezone 88, Bastiodon 86, Registeel 86, Genesect 85",
+   "reliquias_finales": "Cazador Shiny, Disco Acero, Baya Jaboca, Bola Férrea, Metalostal Z, Resonancia",
+   "nivel_final": 97,
+   "causa_derrota_si_confirmada": "Flint (Fuego, Sinnoh) debilitó a 4 incluido Metagross; Bronzong y Magnezone ganaron a Lucian pero cayeron ante Cynthia",
+   "notas": "Sin Polvo Metálico ni Cenizas Sagradas esta vez. Sinnoh no cura entre combates: contra Flint hace falta Polvo Metálico o más Roca/Agua."
   }
  ],
  "observaciones": [
