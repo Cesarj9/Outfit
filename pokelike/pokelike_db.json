@@ -34766,6 +34766,26 @@
    "nivel_final": 97,
    "causa_derrota_si_confirmada": "",
    "notas": "Primer intento: Magnemite aurora (intento 3) pero un evento aurora de la partida anterior quedó en el DOM y añadió un Beldum Nv60 al equipo; se reinició la partida para no aprovechar el fallo. Segundo: Mawile aurora (intento 15). Verdugo Beldum/Metagross 70.087 daño, 119 KO. Metagross cayó ante Koga (otra vez); el resto ganó a Bruno, Karen y Lance."
+  },
+  {
+   "run_id": "Acero-M3",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Acero",
+   "inicial": "Beldum",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-01",
+   "mapa_actual": "Liga de Sinnoh: Campeona Cynthia",
+   "resultado": "VICTORIA",
+   "objetivos": "Mega-Metagross (MVP Metagross)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Mawile aurora y Shieldon aurora (ya registrados)",
+   "intentos_primer_nodo_confirmados": 20,
+   "intentos_inciertos": 0,
+   "equipo_final": "Metagross 85, Magnezone 85, Jirachi 85, Mawile 85, Skarmory 85, Bastiodon 85",
+   "reliquias_finales": "Cazador Shiny, Disco Acero, Blanco, Gema Acero, Polvo Metálico, Metalostal Z",
+   "nivel_final": 85,
+   "causa_derrota_si_confirmada": "",
+   "notas": "Mawile aurora en el intento 20. Piedra Lunar en el mapa 3 evolucionó Metang a Metagross a Nv27. Polvo Metálico (−15% de daño por Acero) del gimnasio 6. Sinnoh: Skarmory delante contra Bertha, Bastiodon contra Flint. Verdugo Beldum/Metagross 95.240 daño, 106 KO. Sin usar la Ceniza Sagrada."
   }
  ],
  "observaciones": [
