@@ -34926,6 +34926,26 @@
    "nivel_final": 75,
    "causa_derrota_si_confirmada": "Campeón Lance (Nv135-140): llegó con Bisharp y Metagross a 45 PS tras el Alto Mando de Johto (sin curas ni Cenizas)",
    "notas": "Sin Disco Acero. Piedra Lunar: Metagross a Nv20. Llegó a la Liga a Nv65-67, poco nivel; la hierba del mapa 3 tumbó a Aron y Pawniard."
+  },
+  {
+   "run_id": "Acero-M11",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Acero",
+   "inicial": "Beldum",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-01",
+   "mapa_actual": "Liga de Hoenn: Campeón Steven",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Metagross (MVP Metagross)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Klink shiny, Honedge aurora (ya registrados)",
+   "intentos_primer_nodo_confirmados": 22,
+   "intentos_inciertos": 0,
+   "equipo_final": "Metagross 79, Magnezone 79, Bronzong 77, Skarmory 77, Klinklang 77, Heatran 74",
+   "reliquias_finales": "Cazador Shiny, Real Cobre, Guardia Shiny, Bola Férrea, Metalostal Z, Gema Acero",
+   "nivel_final": 79,
+   "causa_derrota_si_confirmada": "Campeón Steven (Acero/Psíquico, Nv135+): el Alto Mando de Hoenn (sin curas) dejó al equipo con 3 tocados y sin Cenizas",
+   "notas": "Sin Disco Acero ni Polvo Metálico. Se dejó pasar un Lucario aurora (AT.E 210) para no quitarle el MVP a Metagross."
   }
  ],
  "observaciones": [
