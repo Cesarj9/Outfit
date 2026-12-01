@@ -184,3 +184,4 @@ Verificar todo en el PC real antes de usarlo.
 - Acero-M10: derrota ante Lance; llegar a Johto con Nv65 sin Cenizas no basta. Mega-Metagross 8/10.
 - Acero-M11: derrota ante Steven. Sin Cenizas Sagradas y sin Polvo Metálico, las Ligas sin cura (Johto/Sinnoh/Kalos/Hoenn) se pierden en el Campeón.
 - Acero-M12 ★ VICTORIA (Kalos). Mega-Metagross 9/10. Incienso Puro + equipo sin objetos funciona muy bien.
+- ★★ 2026-12-01: MEGA-METAGROSS DESBLOQUEADO (Acero-M14, 14 partidas: 7 victorias). Despertador desactivado. Receta final Mono-Acero: Disco Acero, Beldum protegido en mapas 1-3, Cuerpo Pesado, Piedra Lunar/Caramelos a Metagross, Polvo Metálico o Resonancia+legendarios Acero, Cenizas Sagradas para el Campeón.

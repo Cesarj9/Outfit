@@ -34986,6 +34986,26 @@
    "nivel_final": 71,
    "causa_derrota_si_confirmada": "Liga de Kanto sin curas: Lorelei tumbó a Metagross (Ceniza usada), Bruno y Agatha desgastaron al resto; Lance remató",
    "notas": "Gimnasios 4 y 5 ganados con 15-26 niveles de desventaja. Piedra Lunar: Metagross a Nv21. Llegó a la Liga a Nv65: poco nivel."
+  },
+  {
+   "run_id": "Acero-M14",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Acero",
+   "inicial": "Beldum",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-01",
+   "mapa_actual": "Liga de Kanto: Campeón Blue",
+   "resultado": "VICTORIA",
+   "objetivos": "Mega-Metagross (MVP Metagross): DESBLOQUEADO",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Durant y Pawniard aurora, Shieldon shiny (ya registrados)",
+   "intentos_primer_nodo_confirmados": 23,
+   "intentos_inciertos": 0,
+   "equipo_final": "Metagross 91, Genesect 89, Durant 88, Bisharp 88, Bastiodon 88, Heatran 88",
+   "reliquias_finales": "Cazador Shiny, Disco Acero, Poder Shiny, Repartir Exp, Baya Chilan, Resonancia",
+   "nivel_final": 91,
+   "causa_derrota_si_confirmada": "",
+   "notas": "Durant aurora en el intento 23. 2 Caramelos Raros en Metang. Resonancia + 2 legendarios (Genesect, Heatran) = rasgo Acero T7. Kanto: Heatran contra Lorelei, Bisharp contra Agatha, Ceniza en Metagross antes de Blue. Verdugo Beldum/Metagross 66.630 daño, 91 KO. Mega-Metagross desbloqueado (10/10)."
   }
  ],
  "observaciones": [
