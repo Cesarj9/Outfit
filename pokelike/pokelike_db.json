@@ -34886,6 +34886,26 @@
    "nivel_final": 76,
    "causa_derrota_si_confirmada": "Liga de Kalos sin curas: Malva (Fuego), Siebold y Wikstrom desgastaron al equipo Nv72-76; Drasna remató a Metagross",
    "notas": "Piedra Lunar: Metang a Metagross a Nv20. Error: encadené dos hierbas en el mapa 3 y cayeron Beldum, Ferroseed y Klefki (perdieron experiencia). Sin Polvo Metálico ni Cenizas."
+  },
+  {
+   "run_id": "Acero-M9",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Acero",
+   "inicial": "Beldum",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-01",
+   "mapa_actual": "Liga de Kalos: Campeona Diantha",
+   "resultado": "VICTORIA",
+   "objetivos": "Mega-Metagross (MVP Metagross)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Klefki aurora; Magnemite y Skarmory shiny (ya registrados)",
+   "intentos_primer_nodo_confirmados": 20,
+   "intentos_inciertos": 0,
+   "equipo_final": "Metagross 93, Klefki 93, Magnezone 93, Bisharp 93, Skarmory 93, Bastiodon 93",
+   "reliquias_finales": "Cazador Shiny, Escudo Oxidado, Guardia Shiny, Banda Focus, Revest. Metálico, Metalostal Z",
+   "nivel_final": 93,
+   "causa_derrota_si_confirmada": "",
+   "notas": "Sin Disco Acero (no salió): Escudo Oxidado. Klefki aurora en el intento 20. Equipo con 6 Acero puros: rasgo Acero T6. Kalos: Bastiodon/Magnezone contra Malva. Ceniza Sagrada en Metagross antes de Diantha. Verdugo Beldum/Metagross 27.860 daño, 105 KO."
   }
  ],
  "observaciones": [
