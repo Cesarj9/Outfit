@@ -34826,6 +34826,26 @@
    "nivel_final": 88,
    "causa_derrota_si_confirmada": "Campeón Lance (Nv135-140): quedaron Zekrom y Rayquaza; el equipo llegó desgastado del Alto Mando (Johto no cura) y sin Cenizas Sagradas",
    "notas": "Beldum se debilitó en el mapa 2 delante (Nv7 contra pescador) y gastó la Ceniza Sagrada. Koga superado con Metagross atrás. Sin Polvo Metálico esta vez."
+  },
+  {
+   "run_id": "Acero-M6",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Acero",
+   "inicial": "Beldum",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-01",
+   "mapa_actual": "Liga de Sinnoh: Campeona Cynthia",
+   "resultado": "VICTORIA",
+   "objetivos": "Mega-Metagross (MVP Metagross)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Klink aurora (ya registrado)",
+   "intentos_primer_nodo_confirmados": 5,
+   "intentos_inciertos": 0,
+   "equipo_final": "Metagross 90, Mawile 90, Skarmory 90, Magnezone 90, Bisharp 90, Klinklang 90",
+   "reliquias_finales": "Cazador Shiny, Disco Acero, Polvo Metálico, Gema Acero, Metalostal Z, Bola Férrea",
+   "nivel_final": 90,
+   "causa_derrota_si_confirmada": "",
+   "notas": "Klink aurora en el intento 5. Klink delante en el mapa 1 para proteger a Beldum. Polvo Metálico desde el gimnasio 2: todo el camino sin daños. Verdugo Beldum/Metagross 61.329 daño, 121 KO. Ceniza Sagrada guardada para Cynthia."
   }
  ],
  "observaciones": [
