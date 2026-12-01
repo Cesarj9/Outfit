@@ -183,3 +183,4 @@ Verificar todo en el PC real antes de usarlo.
 - Acero-M9 ★ VICTORIA (Kalos). Mega-Metagross 8/10. Seis Acero en el equipo = rasgo Acero T6: la Liga apenas hace daño.
 - Acero-M10: derrota ante Lance; llegar a Johto con Nv65 sin Cenizas no basta. Mega-Metagross 8/10.
 - Acero-M11: derrota ante Steven. Sin Cenizas Sagradas y sin Polvo Metálico, las Ligas sin cura (Johto/Sinnoh/Kalos/Hoenn) se pierden en el Campeón.
+- Acero-M12 ★ VICTORIA (Kalos). Mega-Metagross 9/10. Incienso Puro + equipo sin objetos funciona muy bien.

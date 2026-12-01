@@ -34946,6 +34946,26 @@
    "nivel_final": 79,
    "causa_derrota_si_confirmada": "Campeón Steven (Acero/Psíquico, Nv135+): el Alto Mando de Hoenn (sin curas) dejó al equipo con 3 tocados y sin Cenizas",
    "notas": "Sin Disco Acero ni Polvo Metálico. Se dejó pasar un Lucario aurora (AT.E 210) para no quitarle el MVP a Metagross."
+  },
+  {
+   "run_id": "Acero-M12",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Acero",
+   "inicial": "Beldum",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-01",
+   "mapa_actual": "Liga de Kalos: Campeona Diantha",
+   "resultado": "VICTORIA",
+   "objetivos": "Mega-Metagross (MVP Metagross)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Aron, Mawile y Honedge shiny (ya registrados)",
+   "intentos_primer_nodo_confirmados": 25,
+   "intentos_inciertos": 0,
+   "equipo_final": "Metagross 90, Mawile 87, Aggron 87, Skarmory 87, Aegislash 87, Bronzong 84",
+   "reliquias_finales": "Cazador Shiny, Disco Acero, Tabla Acero, Incienso Puro, Baya Biglia, Blanco",
+   "nivel_final": 90,
+   "causa_derrota_si_confirmada": "",
+   "notas": "Aron shiny en el intento 25. Cuerpo Pesado en Beldum desde el mapa 2. Incienso Puro sin objetos equipados. Caramelo Raro en Metagross. Alto Mando de Kalos sin bajas. Verdugo Beldum/Metagross 54.413 daño, 113 KO."
   }
  ],
  "observaciones": [
