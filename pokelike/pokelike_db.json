@@ -34906,6 +34906,26 @@
    "nivel_final": 93,
    "causa_derrota_si_confirmada": "",
    "notas": "Sin Disco Acero (no salió): Escudo Oxidado. Klefki aurora en el intento 20. Equipo con 6 Acero puros: rasgo Acero T6. Kalos: Bastiodon/Magnezone contra Malva. Ceniza Sagrada en Metagross antes de Diantha. Verdugo Beldum/Metagross 27.860 daño, 105 KO."
+  },
+  {
+   "run_id": "Acero-M10",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Acero",
+   "inicial": "Beldum",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-01",
+   "mapa_actual": "Liga de Johto: Campeón Lance",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Metagross (MVP Metagross)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Skarmory shiny (ya registrado)",
+   "intentos_primer_nodo_confirmados": 22,
+   "intentos_inciertos": 0,
+   "equipo_final": "Metagross 75, Bisharp 73, Magnezone 75, Dialga 74, Mawile 73, Aggron 69",
+   "reliquias_finales": "Cazador Shiny, Escudo Oxidado, Energía Potenciadora, Bola Férrea, Baya Aranja, Incienso Puro",
+   "nivel_final": 75,
+   "causa_derrota_si_confirmada": "Campeón Lance (Nv135-140): llegó con Bisharp y Metagross a 45 PS tras el Alto Mando de Johto (sin curas ni Cenizas)",
+   "notas": "Sin Disco Acero. Piedra Lunar: Metagross a Nv20. Llegó a la Liga a Nv65-67, poco nivel; la hierba del mapa 3 tumbó a Aron y Pawniard."
   }
  ],
  "observaciones": [

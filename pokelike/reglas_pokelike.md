@@ -181,3 +181,4 @@ Verificar todo en el PC real antes de usarlo.
 - Acero-M7: derrota ante Cynthia. Sin Polvo Metálico, Flint barre al equipo Acero en Sinnoh; guardar Cenizas y preferir Polvo Metálico a cualquier otra reliquia.
 - Acero-M8: derrota en Kalos (Drasna). Llegar a la Liga con Nv69 sin Polvo Metálico ni Cenizas no basta. Nunca encadenar route.sh aunque sea hierba.
 - Acero-M9 ★ VICTORIA (Kalos). Mega-Metagross 8/10. Seis Acero en el equipo = rasgo Acero T6: la Liga apenas hace daño.
+- Acero-M10: derrota ante Lance; llegar a Johto con Nv65 sin Cenizas no basta. Mega-Metagross 8/10.
