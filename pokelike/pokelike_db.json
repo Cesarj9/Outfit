@@ -34786,6 +34786,26 @@
    "nivel_final": 85,
    "causa_derrota_si_confirmada": "",
    "notas": "Mawile aurora en el intento 20. Piedra Lunar en el mapa 3 evolucionó Metang a Metagross a Nv27. Polvo Metálico (−15% de daño por Acero) del gimnasio 6. Sinnoh: Skarmory delante contra Bertha, Bastiodon contra Flint. Verdugo Beldum/Metagross 95.240 daño, 106 KO. Sin usar la Ceniza Sagrada."
+  },
+  {
+   "run_id": "Acero-M4",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Acero",
+   "inicial": "Beldum",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-01",
+   "mapa_actual": "Liga de Kanto: Campeón Blue",
+   "resultado": "VICTORIA",
+   "objetivos": "Mega-Metagross (MVP Metagross)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Magnemite, Klefki y Aron shiny (ya registrados)",
+   "intentos_primer_nodo_confirmados": 26,
+   "intentos_inciertos": 0,
+   "equipo_final": "Metagross 91, Magnezone 85, Aggron 85, Klefki 85, Bisharp 85, Aegislash 85",
+   "reliquias_finales": "Cazador Shiny, Disco Acero, Garra Afilada, Gema Acero, Metalostal Z, Banda Focus",
+   "nivel_final": 91,
+   "causa_derrota_si_confirmada": "",
+   "notas": "20 intentos sin aurora; Magnemite shiny en el 26. 2 Caramelos Raros en Metagross (mapa 7). Kanto: Aegislash delante contra Bruno, Bisharp contra Agatha; Ceniza Sagrada en Metagross antes de Blue. Verdugo Beldum/Metagross 102.402 daño, 116 KO."
   }
  ],
  "observaciones": [
