@@ -34866,6 +34866,26 @@
    "nivel_final": 97,
    "causa_derrota_si_confirmada": "Flint (Fuego, Sinnoh) debilitó a 4 incluido Metagross; Bronzong y Magnezone ganaron a Lucian pero cayeron ante Cynthia",
    "notas": "Sin Polvo Metálico ni Cenizas Sagradas esta vez. Sinnoh no cura entre combates: contra Flint hace falta Polvo Metálico o más Roca/Agua."
+  },
+  {
+   "run_id": "Acero-M8",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Acero",
+   "inicial": "Beldum",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-01",
+   "mapa_actual": "Liga de Kalos: Drasna (4/5)",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Metagross (MVP Metagross)",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Ferroseed y Klefki shiny, Escavalier aurora",
+   "intentos_primer_nodo_confirmados": 24,
+   "intentos_inciertos": 0,
+   "equipo_final": "Metagross 75, Bisharp 76, Escavalier 75, Klefki 73, Jirachi 73, Magnezone 72",
+   "reliquias_finales": "Cazador Shiny, Disco Acero, Seguro Debilidad, Incienso Puro, Garra Afilada, Revest. Metálico",
+   "nivel_final": 76,
+   "causa_derrota_si_confirmada": "Liga de Kalos sin curas: Malva (Fuego), Siebold y Wikstrom desgastaron al equipo Nv72-76; Drasna remató a Metagross",
+   "notas": "Piedra Lunar: Metang a Metagross a Nv20. Error: encadené dos hierbas en el mapa 3 y cayeron Beldum, Ferroseed y Klefki (perdieron experiencia). Sin Polvo Metálico ni Cenizas."
   }
  ],
  "observaciones": [

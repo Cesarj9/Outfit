@@ -179,3 +179,4 @@ Verificar todo en el PC real antes de usarlo.
 - Acero-M5: derrota ante Lance. No poner a Beldum delante en los mapas 1-2 si va por debajo del nivel de los entrenadores; guardar Cenizas Sagradas para la Liga (Johto no cura). Contra Koga, Metagross atrás funciona.
 - Acero-M6 ★ VICTORIA (Sinnoh). Mega-Metagross 7/10. Proteger a Beldum en los mapas 1-2 con otro Acero delante.
 - Acero-M7: derrota ante Cynthia. Sin Polvo Metálico, Flint barre al equipo Acero en Sinnoh; guardar Cenizas y preferir Polvo Metálico a cualquier otra reliquia.
+- Acero-M8: derrota en Kalos (Drasna). Llegar a la Liga con Nv69 sin Polvo Metálico ni Cenizas no basta. Nunca encadenar route.sh aunque sea hierba.
