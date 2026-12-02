@@ -36085,6 +36085,42 @@
    "nivel_final": 85,
    "causa_derrota_si_confirmada": "Liga Sinnoh: Lucian (Psiquico, Nv124-128) barrio al equipo Nv73; se guardo una Ceniza Sagrada para Cynthia sin usarla",
    "notas": "Aaron y Bertha faciles; Flint dejo a Diancie a 18 PS. Usar las Cenizas en cuanto haga falta, no guardarlas."
+  },
+  {
+   "run_id": "Hada-D32",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Kalos completada",
+   "resultado": "victoria",
+   "objetivos": "Mega-Diancie (MVP Diancie) 12/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Swirlix shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 24,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv79",
+    "Klefki Nv77",
+    "Azumarill Nv77",
+    "Clefable Nv76",
+    "Slurpuff Nv78 shiny",
+    "Dedenne Nv74"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Tabla Duende",
+    "Incienso Roca",
+    "Semilla Bruma",
+    "Zumo de Baya"
+   ],
+   "nivel_final": 79,
+   "causa_derrota_si_confirmada": "",
+   "notas": "Verdugo Diancie 53.143 dano, 104 KO. Semilla Bruma + Incienso Roca + Zumo de Baya: la Liga Kalos sin bajas salvo Dedenne (revivido con Cenizas)."
   }
  ],
  "observaciones": [
