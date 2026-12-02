@@ -36157,6 +36157,45 @@
    "nivel_final": 78,
    "causa_derrota_si_confirmada": "",
    "notas": "Verdugo Diancie 91.207 dano (96%). Combo Roca Suave + Servicio Raro + Zumo de Baya + Tabla Petrea: gano gimnasio 8 con Nv60 vs Nv102."
+  },
+  {
+   "run_id": "Hada-D34",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Kanto completada",
+   "resultado": "victoria",
+   "objetivos": "Mega-Diancie (MVP Diancie) 14/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Snubbull shiny",
+    "Cottonee shiny",
+    "Togepi aurora",
+    "Floette shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 27,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv86",
+    "Klefki Nv80",
+    "Azumarill Nv80",
+    "Florges Nv80 shiny",
+    "Togekiss Nv80 aurora",
+    "Whimsicott Nv86 shiny"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Roca Suave",
+    "Baya Chilan",
+    "Roca Lluvia",
+    "Incienso Roca"
+   ],
+   "nivel_final": 86,
+   "causa_derrota_si_confirmada": "",
+   "notas": "Verdugo Diancie 117.798 dano (98%). Hada T5 (auroras/shinies cuentan doble) + Roca Suave + Roca Lluvia: Liga Kanto sin bajas."
   }
  ],
  "observaciones": [

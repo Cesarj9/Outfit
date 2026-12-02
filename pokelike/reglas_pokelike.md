@@ -219,3 +219,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D31 (2-dic): derrota Liga Sinnoh vs Lucian (4/5). Equipo de apoyo 12 niveles por debajo de Diancie: repartir Caramelos y usar las Cenizas Sagradas antes de cada Alto Mando si hay bajas, no guardarlas.
 - Hada-D32 (2-dic): VICTORIA (Kalos). Semilla Bruma + Incienso Roca + Zumo de Baya + Efigie Antigua = receta clave; con Semilla Bruma Diancie puede ir primero en todos los combates.
 - Hada-D33 (2-dic): VICTORIA (Kalos). Combo nuevo muy fuerte: Roca Suave (enemigo -5 VEL/turno) + Servicio Raro (gana esa VEL como DEF/DEF esp.) + Zumo de Baya (cura 5% por mejora) + Tabla Petrea (+10 DEF => +10 ATK/VEL). Diancie 96% del dano.
+- Hada-D34 (2-dic): VICTORIA (Kanto). Shinies/auroras cuentan doble para el rasgo Hada (T5 con 6 miembros). Roca Suave + Roca Lluvia + Hada T5 = mucho dano.
