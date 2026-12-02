@@ -185,3 +185,5 @@ Verificar todo en el PC real antes de usarlo.
 - Acero-M11: derrota ante Steven. Sin Cenizas Sagradas y sin Polvo Metálico, las Ligas sin cura (Johto/Sinnoh/Kalos/Hoenn) se pierden en el Campeón.
 - Acero-M12 ★ VICTORIA (Kalos). Mega-Metagross 9/10. Incienso Puro + equipo sin objetos funciona muy bien.
 - ★★ 2026-12-01: MEGA-METAGROSS DESBLOQUEADO (Acero-M14, 14 partidas: 7 victorias). Despertador desactivado. Receta final Mono-Acero: Disco Acero, Beldum protegido en mapas 1-3, Cuerpo Pesado, Piedra Lunar/Caramelos a Metagross, Polvo Metálico o Resonancia+legendarios Acero, Cenizas Sagradas para el Campeón.
+- 2026-12-02 (César): recargado el guardado (197.886). Objetivo: Mega-Diancie (50 MVP con Diancie en Mono-Hada). Primer nodo: 20 intentos aurora NUEVO, luego cualquier shiny/aurora.
+- Hada-D1: derrota ante Alder. Contra Marshal (Lucha) Diancie (Roca/Hada) cae: ponerla atrás contra Lucha/Acero/Tierra. Guardar Cenizas.

@@ -35006,6 +35006,26 @@
    "nivel_final": 91,
    "causa_derrota_si_confirmada": "",
    "notas": "Durant aurora en el intento 23. 2 Caramelos Raros en Metang. Resonancia + 2 legendarios (Genesect, Heatran) = rasgo Acero T7. Kanto: Heatran contra Lorelei, Bisharp contra Agatha, Ceniza en Metagross antes de Blue. Verdugo Beldum/Metagross 66.630 daño, 91 KO. Mega-Metagross desbloqueado (10/10)."
+  },
+  {
+   "run_id": "Hada-D1",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga de Teselia: Campeón Alder",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Diancie (MVP Diancie): 2/50",
+   "capturas_pendientes": "ninguna",
+   "capturas_registradas_pc": "Mime Jr. aurora (nuevo, intento 1), Ralts shiny",
+   "intentos_primer_nodo_confirmados": 1,
+   "intentos_inciertos": 0,
+   "equipo_final": "Diancie 95, Xerneas 87, Mawile 87, Klefki 87, Clefable 87, Gardevoir 87",
+   "reliquias_finales": "Cazador Shiny, Corona Antigua, Resonancia, Blanco, Baya Aranja, Semilla Bruma",
+   "nivel_final": 95,
+   "causa_derrota_si_confirmada": "Marshal debilitó a Diancie (Lucha vs Roca); Alder (Nv135-140) barrió al resto; sin Cenizas Sagradas",
+   "notas": "Guardado de la nube recargado (197.886). Diancie con Joya de Luz→Diamond Storm (tutor mapa 3), Piedra Dura, Caramelo Raro. Corona Antigua + Blanco. Xerneas del mapa 5. Alto Mando de Teselia 3/4 sin bajas."
   }
  ],
  "observaciones": [
