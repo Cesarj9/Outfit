@@ -201,3 +201,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D13 (2-dic): VICTORIA (Johto). Efigie + Lazo Rosa + Roca Lluvia + Lente Recia + Incienso Roca. Aromatisse aurora nuevo.
 - Hada-D14 (2-dic): derrota vs Archie (mapa 8). Sin reliquias defensivas (Bola Férrea/Zumo/Incienso Roca/Semilla Bruma) Diancie no aguanta.
 - Hada-D15 (2-dic): derrota vs Lucian (Sinnoh 4/5). Azumarill aurora.
+- Hada-D16 (2-dic): derrota en mapa 5 vs Team Rocket Nv56 (equipo Nv40). Ojo: nodos Team Rocket de mapas 5+ superan mucho el nivel; evitarlos si el equipo va bajo. Togepi aurora nuevo.

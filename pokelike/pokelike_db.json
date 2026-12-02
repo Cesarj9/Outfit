@@ -35506,6 +35506,42 @@
    "nivel_final": 83,
    "causa_derrota_si_confirmada": "Lucian (Psiquico Nv124-128) tras Bertha y Flint sin Cenizas",
    "notas": "Azumarill aurora en mapa 8. Diancie gano casi sola a Flint. Sin Cenizas Sagradas ni reliquias de DEF por turno."
+  },
+  {
+   "run_id": "Hada-D16",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Mapa 5 (Team Rocket)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 5/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Togepi aurora (nuevo, capturado)"
+   ],
+   "intentos_primer_nodo_confirmados": 27,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv43",
+    "Togekiss Nv40 aurora",
+    "Granbull Nv40",
+    "Slurpuff Nv40",
+    "Azumarill Nv41",
+    "Clefable Nv41"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Corona Antigua",
+    "Brazal Recio",
+    "Baya Hibis",
+    "Poder Legendario",
+    "Agua Fresca"
+   ],
+   "nivel_final": 43,
+   "causa_derrota_si_confirmada": "Recluta Team Rocket Nv56 en mapa 5 barrio al equipo Nv40; Diancie ya debilitada en hierba",
+   "notas": "Togepi aurora nuevo en intento 27. Sin Efigie Antigua la partida fue floja. Diancie sin Joya de Luz hasta mapa 5."
   }
  ],
  "observaciones": [
