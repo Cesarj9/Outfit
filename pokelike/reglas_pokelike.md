@@ -206,3 +206,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D18 (2-dic): derrota gym 4 por nivel bajo (Nv24 vs 40). Regla: en mapas 3-5 priorizar nodos de combate (grass/entrenadores) sobre objetos.
 - Hada-D19 (2-dic): VICTORIA (Kanto). Efigie + Piedra Dura + Zumo de Baya + Litostal Z = Diancie se cura sola; llegó a la Liga al 100%. Dedenne aurora nuevo.
 - Hada-D20 (2-dic): VICTORIA (Sinnoh). Restos + Piedra Hoja + Incienso Puro (resto del equipo sin objeto) + Incienso Roca. Rechazar Xerneas en nodo legendario.
+- Hada-D21 (2-dic): VICTORIA (Kalos). Táctica: si no sale Efigie Antigua en la reliquia inicial, REINICIAR (rerollany.js) hasta que salga. Bola Férrea + Raíz Grande + Cola Plúmbea.

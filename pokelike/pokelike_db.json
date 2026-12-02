@@ -35685,6 +35685,42 @@
    "nivel_final": 83,
    "causa_derrota_si_confirmada": "",
    "notas": "VICTORIA. Verdugo Diancie 59549 dano, 108 KO. Restos en Diancie + Piedra Hoja (stats al curarse) + Incienso Puro (+50%). Xerneas rechazado para no robar MVP. Cenizas en Azumarill antes de Cynthia."
+  },
+  {
+   "run_id": "Hada-D21",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Kalos completada",
+   "resultado": "victoria",
+   "objetivos": "Mega-Diancie (MVP Diancie)",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Dedenne shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 24,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv95",
+    "Carbink Nv87",
+    "Mawile Nv83",
+    "Togekiss Nv83",
+    "Dedenne Nv81 shiny",
+    "Whimsicott Nv81"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Blanco",
+    "Bola Ferrea",
+    "Lazo Rosa",
+    "Raiz Grande"
+   ],
+   "nivel_final": 95,
+   "causa_derrota_si_confirmada": "",
+   "notas": "VICTORIA. Verdugo Diancie 101082 dano, 123 KO. Reliquias rerolleadas con REINICIAR hasta Efigie. Dos tutores en mapa 1. Bola Ferrea + Raiz Grande + Cola Plumbea en Diancie: casi gano sola a Diantha."
   }
  ],
  "observaciones": [
