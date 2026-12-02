@@ -35469,6 +35469,43 @@
    "nivel_final": 75,
    "causa_derrota_si_confirmada": "Archie Agua/Tierra sin Semilla Bruma: quedaron Gyarados, Whiscash, Walrein",
    "notas": "Sin Incienso Roca/Zumo/Bola Ferrea, Diancie se desgastaba en cada combate."
+  },
+  {
+   "run_id": "Hada-D15",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Sinnoh Alto Mando 4/5 (Lucian)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 5/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Spritzee shiny",
+    "Azumarill aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 21,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mawile Nv81",
+    "Diancie Nv83",
+    "Azumarill Nv81 aurora",
+    "Granbull Nv81",
+    "Aromatisse Nv81 shiny",
+    "Carbink Nv81"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Capa Furtiva",
+    "Lazo Rosa",
+    "Escama Bella",
+    "Cascabel Alivio"
+   ],
+   "nivel_final": 83,
+   "causa_derrota_si_confirmada": "Lucian (Psiquico Nv124-128) tras Bertha y Flint sin Cenizas",
+   "notas": "Azumarill aurora en mapa 8. Diancie gano casi sola a Flint. Sin Cenizas Sagradas ni reliquias de DEF por turno."
   }
  ],
  "observaciones": [
