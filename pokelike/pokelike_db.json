@@ -36233,6 +36233,44 @@
    "nivel_final": 55,
    "causa_derrota_si_confirmada": "Ghetsis (Siniestro T2, Nv102-106) vs equipo Nv53-55",
    "notas": "Verdugo Diancie 29.885 dano, 52 KO. Equipo muy bajo de nivel para el jefe del mapa 8; sin combo de reliquias defensivo."
+  },
+  {
+   "run_id": "Hada-D36",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Hoenn - Campeon Steven",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 14/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Mawile aurora",
+    "Swirlix shiny",
+    "Cottonee aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 22,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv87",
+    "Azumarill Nv84",
+    "Mawile Nv84 aurora",
+    "Klefki Nv85",
+    "Slurpuff Nv85 shiny",
+    "Whimsicott Nv85 aurora"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Bola Ferrea",
+    "Roca Lluvia",
+    "Incienso Roca",
+    "Resonancia"
+   ],
+   "nivel_final": 87,
+   "causa_derrota_si_confirmada": "Campeon Steven (Acero T4, Metagross x3, Nv135-140): solo cayo 1 Metagross",
+   "notas": "Verdugo Diancie 228.275 dano, 124 KO. Resonancia (legendario +1 a rasgos) llevo Hada a T6. Alto Mando Hoenn sin problemas; Steven acero aplasta al equipo Hada/Roca. Cazador Shiny no se puede sustituir."
   }
  ],
  "observaciones": [

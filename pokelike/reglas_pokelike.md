@@ -221,3 +221,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D33 (2-dic): VICTORIA (Kalos). Combo nuevo muy fuerte: Roca Suave (enemigo -5 VEL/turno) + Servicio Raro (gana esa VEL como DEF/DEF esp.) + Zumo de Baya (cura 5% por mejora) + Tabla Petrea (+10 DEF => +10 ATK/VEL). Diancie 96% del dano.
 - Hada-D34 (2-dic): VICTORIA (Kanto). Shinies/auroras cuentan doble para el rasgo Hada (T5 con 6 miembros). Roca Suave + Roca Lluvia + Hada T5 = mucho dano.
 - Hada-D35 (2-dic): DERROTA ante Ghetsis (mapa 8, Nv102-106) con equipo Nv55. Sin combo de reliquias de sustain; priorizar niveles (Huevo Suerte/Caramelos) y combos A/B/C.
+- Hada-D36 (2-dic): DERROTA ante Campeon Steven (Hoenn, Acero T4). Resonancia => Hada T6. Contra Liga Hoenn hace falta respuesta a Acero (Agua/Fuego fuertes, Semilla Bruma, Bola Ferrea no basta). Cazador Shiny es fijo (no sustituible).
