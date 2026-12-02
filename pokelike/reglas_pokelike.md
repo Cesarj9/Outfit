@@ -199,3 +199,4 @@ Verificar todo en el PC real antes de usarlo.
 - Nota: los auroras capturados (Igglybuff, Swirlix, Azurill...) aparecen ya en "Pokédex variocolor" aunque se pierda la partida.
 - Hada-D12 (2-dic): VICTORIA (Kalos), Diancie Verdugo. Bola Férrea (−50% de rivales más rápidos) + Efigie + Piedra Dura + Zumo de Baya muy sólido. En Liga: Azumarill vs Agua/Acero, Diancie delante vs Dragón y Campeón.
 - Hada-D13 (2-dic): VICTORIA (Johto). Efigie + Lazo Rosa + Roca Lluvia + Lente Recia + Incienso Roca. Aromatisse aurora nuevo.
+- Hada-D14 (2-dic): derrota vs Archie (mapa 8). Sin reliquias defensivas (Bola Férrea/Zumo/Incienso Roca/Semilla Bruma) Diancie no aguanta.
