@@ -35247,6 +35247,43 @@
    "nivel_final": 75,
    "causa_derrota_si_confirmada": "Siebold (Agua Nv112-116): Suicune 329/358 al final",
    "notas": "Dedenne shiny intento 23. Diancie muy por delante en nivel gracias a 3 Caramelos Raros. No se usaron las Cenizas Sagradas antes de Siebold (error)."
+  },
+  {
+   "run_id": "Hada-D9",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Johto Alto Mando 2/5 (Koga)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 2/50",
+   "capturas_pendientes": [
+    "Igglybuff aurora (no registrado)",
+    "Cleffa aurora (no registrado)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 4,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv83",
+    "Granbull Nv74",
+    "Togekiss Nv74",
+    "Clefable Nv76 aurora",
+    "Azumarill Nv74",
+    "Wigglytuff Nv74 aurora"
+   ],
+   "reliquias_finales": [
+    "Shiny Hunter",
+    "Efigie Antigua",
+    "Raiz Grande",
+    "Tuberculo",
+    "Banda Focus",
+    "Cascabel Alivio"
+   ],
+   "nivel_final": 83,
+   "causa_derrota_si_confirmada": "Koga (Veneno Nv112-116): Muk 159/369 al final",
+   "notas": "Igglybuff aurora nuevo en intento 4 (Swirlix aurora descartado: ya en Pokedex). Efigie + Raiz Grande: Diancie al 100% todo el recorrido. 4 Caramelos Raros a Diancie. Sin Cenizas."
   }
  ],
  "observaciones": [
