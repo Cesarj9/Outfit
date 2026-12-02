@@ -35937,6 +35937,43 @@
    "nivel_final": 22,
    "causa_derrota_si_confirmada": "Jasmine (Onix/Pineco/Skarmory Nv28-30) con equipo Nv22 y solo Efigie de reliquia",
    "notas": "Pocas reliquias (saltadas). Skarmory resiste Hada y Roca."
+  },
+  {
+   "run_id": "Hada-D28",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Teselia Alto Mando 2/5 (Grimsley)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 11/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Cleffa shiny",
+    "Dedenne shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 30,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv78",
+    "Granbull Nv72",
+    "Azumarill Nv72",
+    "Clefable Nv72 shiny",
+    "Florges Nv72",
+    "Dedenne Nv72 shiny"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Lente Recia",
+    "Incienso Puro",
+    "Piedra Dura",
+    "Blanco"
+   ],
+   "nivel_final": 78,
+   "causa_derrota_si_confirmada": "Liga Teselia: el Alto Mando 1 (Shauntal, Fantasma) agoto al equipo; Grimsley remato",
+   "notas": "Sin Semilla Bruma/Incienso Roca/Cenizas la Liga de Teselia es dura."
   }
  ],
  "observaciones": [

@@ -213,3 +213,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D25 (2-dic): derrota vs Flint (Sinnoh 3/5) por poco.
 - Hada-D26 (2-dic): VICTORIA (Kanto) sin bajas. Lazo Rosa + Tubérculo + Piedra Hoja + Semilla Bruma. Togekiss aurora.
 - Hada-D27 (2-dic): derrota gym 3 vs Jasmine (Skarmory). No saltar reliquias tempranas aunque sean flojas; ir con Azumarill/Mawile vs Acero.
+- Hada-D28 (2-dic): derrota en Liga Teselia (2/5). Teselia es la liga más dura para Mono-Hada.
