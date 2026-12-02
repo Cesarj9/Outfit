@@ -36311,6 +36311,43 @@
    "nivel_final": 82,
    "causa_derrota_si_confirmada": "",
    "notas": "Verdugo Diancie 30.573 dano (98%), 119 KO. Combo D: Lazo Rosa (rasgo Hada se repite cada turno) + Tabla Duende (al activarse Hada, el Hada activo ataca) + Gafas Especiales + Zumo de Baya. Liga Johto sin problemas."
+  },
+  {
+   "run_id": "Gym-D38",
+   "modo": "Desafio de Gimnasios (Medalla Cascada)",
+   "desafio_visible": "Gimnasios - entrenadores con rasgos",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Mapa 7 (jefe Hugh)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 15/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Trapinch aurora",
+    "Volcarona shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 21,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv49",
+    "Machamp Nv50",
+    "Flygon Nv58 aurora",
+    "Skarmory Nv52",
+    "Volcarona Nv52 shiny",
+    "Delphox Nv52"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Poder Legendario",
+    "Bola Ferrea",
+    "Lente Recia",
+    "Litostal Z"
+   ],
+   "nivel_final": 58,
+   "causa_derrota_si_confirmada": "Hugh (Agua/Siniestro/Dragon Nv86-90) vs equipo Nv49-58",
+   "notas": "El diario cambio a Mono-Normal; se jugo Desafio de Gimnasios. Regla de medalla: los entrenadores tambien tienen rasgos -> mucho mas duro. Fire-spitters casi barren al equipo. Verdugo Diancie 17.921 dano, 42 KO."
   }
  ],
  "observaciones": [
