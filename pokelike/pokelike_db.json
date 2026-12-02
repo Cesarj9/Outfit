@@ -36048,6 +36048,43 @@
    "nivel_final": 31,
    "causa_derrota_si_confirmada": "Nodos de hierba del mapa 5 con salvajes muy por encima de nivel (Purugly Nv55 vs equipo Nv28): dos combates seguidos vaciaron el equipo",
    "notas": "Se huyo por error de Azurill shiny y Mime Jr. shiny (route.sh huye en pokeball sin CATCH=1)."
+  },
+  {
+   "run_id": "Hada-D31",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Sinnoh Alto Mando 4/5 (Lucian)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 11/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Swirlix shiny",
+    "Azurill shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 23,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv85",
+    "Azumarill Nv73 shiny",
+    "Klefki Nv73",
+    "Clefable Nv73",
+    "Aromatisse Nv73",
+    "Togekiss Nv74"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Roca Lluvia",
+    "Capa Furtiva",
+    "Baya Chilan",
+    "Bola Ferrea"
+   ],
+   "nivel_final": 85,
+   "causa_derrota_si_confirmada": "Liga Sinnoh: Lucian (Psiquico, Nv124-128) barrio al equipo Nv73; se guardo una Ceniza Sagrada para Cynthia sin usarla",
+   "notas": "Aaron y Bertha faciles; Flint dejo a Diancie a 18 PS. Usar las Cenizas en cuanto haga falta, no guardarlas."
   }
  ],
  "observaciones": [
