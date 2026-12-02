@@ -205,3 +205,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D17 (2-dic): derrota vs Byron (gym 6). Clave de las victorias: reliquias que dan DEF por turno o al recibir golpe (Incienso Roca, Piedra Dura reliquia) + curación (Zumo de Baya) o Bola Férrea.
 - Hada-D18 (2-dic): derrota gym 4 por nivel bajo (Nv24 vs 40). Regla: en mapas 3-5 priorizar nodos de combate (grass/entrenadores) sobre objetos.
 - Hada-D19 (2-dic): VICTORIA (Kanto). Efigie + Piedra Dura + Zumo de Baya + Litostal Z = Diancie se cura sola; llegó a la Liga al 100%. Dedenne aurora nuevo.
+- Hada-D20 (2-dic): VICTORIA (Sinnoh). Restos + Piedra Hoja + Incienso Puro (resto del equipo sin objeto) + Incienso Roca. Rechazar Xerneas en nodo legendario.

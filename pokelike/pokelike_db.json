@@ -35649,6 +35649,42 @@
    "nivel_final": 88,
    "causa_derrota_si_confirmada": "",
    "notas": "VICTORIA. Verdugo Diancie 67184 dano, 120 KO. Dedenne aurora nuevo en intento 2. Efigie + Piedra Dura + Zumo + Litostal: equipo llego a la Liga al 100%. Diancie con Tarjeta Roja; 2 Caramelos Raros."
+  },
+  {
+   "run_id": "Hada-D20",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Sinnoh completada",
+   "resultado": "victoria",
+   "objetivos": "Mega-Diancie (MVP Diancie)",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Klefki shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 24,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv83",
+    "Klefki Nv83 shiny",
+    "Togekiss Nv83",
+    "Azumarill Nv83",
+    "Carbink Nv83",
+    "Whimsicott Nv81"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Lazo Rosa",
+    "Piedra Hoja",
+    "Incienso Puro",
+    "Incienso Roca"
+   ],
+   "nivel_final": 83,
+   "causa_derrota_si_confirmada": "",
+   "notas": "VICTORIA. Verdugo Diancie 59549 dano, 108 KO. Restos en Diancie + Piedra Hoja (stats al curarse) + Incienso Puro (+50%). Xerneas rechazado para no robar MVP. Cenizas en Azumarill antes de Cynthia."
   }
  ],
  "observaciones": [
