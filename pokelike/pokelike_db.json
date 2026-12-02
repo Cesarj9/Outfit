@@ -35136,6 +35136,43 @@
    "nivel_final": 7,
    "causa_derrota_si_confirmada": "Misty: Staryu quedo con 2 PS, Lapras intacto; equipo Nv7",
    "notas": "20 sin aurora nuevo; luego Azurill aurora (ya en Pokedex variocolor) en intento 30. Piedra Lunar Azurill->Marill antes del gym."
+  },
+  {
+   "run_id": "Hada-D6",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Johto Campeon Lance (5/5)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 2/50",
+   "capturas_pendientes": [
+    "Cleffa aurora (no registrado, derrota)",
+    "Togepi shiny (no registrado)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 8,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Togekiss Nv75 shiny",
+    "Diancie Nv76",
+    "Gardevoir Nv75",
+    "Clefable Nv73 aurora",
+    "Granbull Nv75",
+    "Mawile Nv69"
+   ],
+   "reliquias_finales": [
+    "Shiny Hunter",
+    "Efigie Antigua",
+    "Semilla Bruma",
+    "Capa Furtiva",
+    "Incienso Roca",
+    "Baya Enigma"
+   ],
+   "nivel_final": 76,
+   "causa_derrota_si_confirmada": "Lance Nv135-140 (Kyurem, Zekrom, Rayquaza): solo Dragonite tocado",
+   "notas": "Cleffa aurora nuevo intento 8. Semilla Bruma (inmune a supereficaces) clave. Gym1-9 + Alto Mando 4/4 ganados; Cenizas a Diancie antes de Bruno."
   }
  ],
  "observaciones": [
