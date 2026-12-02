@@ -35795,6 +35795,42 @@
    "nivel_final": 83,
    "causa_derrota_si_confirmada": "Wikstrom (Acero) tras Siebold sin Cenizas: quedaron 4 rivales",
    "notas": "Snubbull shiny primer nodo, Azurill shiny mapa 2. Shiny Whimsicott huido por error en mapa 6."
+  },
+  {
+   "run_id": "Hada-D24",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Kalos completada",
+   "resultado": "victoria",
+   "objetivos": "Mega-Diancie (MVP Diancie)",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Mime Jr. shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 30,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv84",
+    "Mega Mawile Nv82",
+    "Carbink Nv82",
+    "Granbull Nv82",
+    "Clefable Nv82",
+    "Mr. Mime Nv82 shiny"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Corona Antigua",
+    "Semilla Bruma",
+    "Banda Focus",
+    "Incienso Roca"
+   ],
+   "nivel_final": 84,
+   "causa_derrota_si_confirmada": "",
+   "notas": "VICTORIA. Verdugo Diancie 51449 dano (todo el dano del equipo), 117 KO. Semilla Bruma + Incienso Roca + Corona: Liga de Kalos sin bajas. Mawilita en mapa 9."
   }
  ],
  "observaciones": [

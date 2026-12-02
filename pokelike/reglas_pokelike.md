@@ -209,3 +209,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D21 (2-dic): VICTORIA (Kalos). Táctica: si no sale Efigie Antigua en la reliquia inicial, REINICIAR (rerollany.js) hasta que salga. Bola Férrea + Raíz Grande + Cola Plúmbea.
 - Hada-D22 (2-dic): VICTORIA (Sinnoh). Cottonee aurora y Slurpuff aurora.
 - Hada-D23 (2-dic): derrota vs Wikstrom (Kalos 3/5). En Kalos Siebold+Wikstrom castigan sin Cenizas; guardar Azumarill+Mawile para ellos.
+- Hada-D24 (2-dic): VICTORIA (Kalos) sin bajas en la Liga. Semilla Bruma + Incienso Roca + Corona Antigua (vía Catálogo Rotom).
