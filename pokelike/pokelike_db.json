@@ -35905,6 +35905,38 @@
    "nivel_final": 85,
    "causa_derrota_si_confirmada": "",
    "notas": "VICTORIA. Verdugo Diancie 48273 dano (todo el del equipo), 125 KO. Liga de Kanto sin bajas. MT + tutor DS en mapa 1. Togekiss aurora en mapa 8."
+  },
+  {
+   "run_id": "Hada-D27",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Gimnasio 3 (Jasmine)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 11/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Klefki shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 22,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv22",
+    "Carbink Nv22",
+    "Clefairy Nv22",
+    "Mawile Nv22",
+    "Azumarill Nv22",
+    "Togetic Nv22"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua"
+   ],
+   "nivel_final": 22,
+   "causa_derrota_si_confirmada": "Jasmine (Onix/Pineco/Skarmory Nv28-30) con equipo Nv22 y solo Efigie de reliquia",
+   "notas": "Pocas reliquias (saltadas). Skarmory resiste Hada y Roca."
   }
  ],
  "observaciones": [
