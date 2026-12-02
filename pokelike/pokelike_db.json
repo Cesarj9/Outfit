@@ -35173,6 +35173,43 @@
    "nivel_final": 76,
    "causa_derrota_si_confirmada": "Lance Nv135-140 (Kyurem, Zekrom, Rayquaza): solo Dragonite tocado",
    "notas": "Cleffa aurora nuevo intento 8. Semilla Bruma (inmune a supereficaces) clave. Gym1-9 + Alto Mando 4/4 ganados; Cenizas a Diancie antes de Bruno."
+  },
+  {
+   "run_id": "Hada-D7",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Mapa 8 jefe (Archie)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 2/50",
+   "capturas_pendientes": [
+    "Mime Jr. shiny",
+    "Wigglytuff shiny"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 23,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Togekiss Nv60",
+    "Granbull Nv60",
+    "Wigglytuff Nv60 shiny",
+    "Mr. Mime Nv58 shiny",
+    "Mawile Nv60",
+    "Diancie Nv59"
+   ],
+   "reliquias_finales": [
+    "Shiny Hunter",
+    "Corona Antigua",
+    "Poder Legendario",
+    "Seguro Debilidad",
+    "Garra Afilada",
+    "Cascabel Alivio"
+   ],
+   "nivel_final": 60,
+   "causa_derrota_si_confirmada": "Archie Agua/Tierra (Kyogre): quedaron Whiscash y Walrein",
+   "notas": "20 sin aurora nuevo; Mime Jr. shiny intento 23. Sin Semilla Bruma Diancie sufre vs Agua/Tierra. Azumarill shiny saltado."
   }
  ],
  "observaciones": [
