@@ -35026,6 +35026,26 @@
    "nivel_final": 95,
    "causa_derrota_si_confirmada": "Marshal debilitó a Diancie (Lucha vs Roca); Alder (Nv135-140) barrió al resto; sin Cenizas Sagradas",
    "notas": "Guardado de la nube recargado (197.886). Diancie con Joya de Luz→Diamond Storm (tutor mapa 3), Piedra Dura, Caramelo Raro. Corona Antigua + Blanco. Xerneas del mapa 5. Alto Mando de Teselia 3/4 sin bajas."
+  },
+  {
+   "run_id": "Hada-D2",
+   "modo": "Desafío",
+   "desafio_visible": "Desafío diario Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "3.9",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga de Teselia: Campeón Alder",
+   "resultado": "DERROTA",
+   "objetivos": "Mega-Diancie (MVP Diancie): 2/50",
+   "capturas_pendientes": "Snubbull aurora y Clefairy aurora (NUEVOS; comprobar registro en PC)",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": 5,
+   "intentos_inciertos": 0,
+   "equipo_final": "Diancie 92, Gardevoir 92, Aromatisse 92, Clefable 92 (aurora), Granbull 92 (aurora), Klefki 92",
+   "reliquias_finales": "Cazador Shiny, Confite Fresa, Baya Enigma, Guardia Shiny, Baya Hibis, Brazal Recio",
+   "nivel_final": 92,
+   "causa_derrota_si_confirmada": "Campeón Alder (Nv135-140): quedaron Terrakion, Landorus y Reshiram; equipo desgastado del Alto Mando sin Cenizas",
+   "notas": "Snubbull aurora nuevo en el intento 5 (primer nodo) y Clefairy aurora nuevo en el mapa 3. Alto Mando de Teselia 4/4 sin bajas (Diancie atrás contra Marshal). Diamond Storm por MT."
   }
  ],
  "observaciones": [
