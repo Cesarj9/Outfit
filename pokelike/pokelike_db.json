@@ -35210,6 +35210,43 @@
    "nivel_final": 60,
    "causa_derrota_si_confirmada": "Archie Agua/Tierra (Kyogre): quedaron Whiscash y Walrein",
    "notas": "20 sin aurora nuevo; Mime Jr. shiny intento 23. Sin Semilla Bruma Diancie sufre vs Agua/Tierra. Azumarill shiny saltado."
+  },
+  {
+   "run_id": "Hada-D8",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Kalos Alto Mando 2/5 (Siebold)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 2/50",
+   "capturas_pendientes": [
+    "Dedenne shiny",
+    "Togekiss shiny"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 23,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Dedenne Nv66 shiny",
+    "Togekiss Nv68 shiny",
+    "Granbull Nv67",
+    "Azumarill Nv67",
+    "Mawile Nv67",
+    "Diancie Nv75"
+   ],
+   "reliquias_finales": [
+    "Shiny Hunter",
+    "Confite Fresa",
+    "Nerviosfera",
+    "Corona Antigua",
+    "Energia Potenciadora",
+    "Banda Focus"
+   ],
+   "nivel_final": 75,
+   "causa_derrota_si_confirmada": "Siebold (Agua Nv112-116): Suicune 329/358 al final",
+   "notas": "Dedenne shiny intento 23. Diancie muy por delante en nivel gracias a 3 Caramelos Raros. No se usaron las Cenizas Sagradas antes de Siebold (error)."
   }
  ],
  "observaciones": [

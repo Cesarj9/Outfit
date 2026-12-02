@@ -192,3 +192,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D5 (2-dic): derrota vs Misty gym 1 (Nv7). Misty (Staryu+Lapras Nv10-11) castiga; en mapa 1 elegir nodos de combate (grass/entrenadores) para llegar ≥Nv10 y 4+ Pokémon.
 - Hada-D6 (2-dic): derrota vs Campeón Lance (Johto) tras ganar 9 gyms + 4 Alto Mando. Combo Efigie Antigua + Incienso Roca + Semilla Bruma muy bueno. Falta nivel/daño para el campeón (Nv135+).
 - Hada-D7 (2-dic): derrota vs Archie (mapa 8, Agua/Tierra). Sin Efigie/Semilla Bruma el equipo queda corto en daño.
+- Hada-D8 (2-dic): derrota vs Siebold (Kalos 2/5). Error: no usar Cenizas Sagradas tras Alto Mando 1. Regla: usar Cenizas en cuanto Diancie baje de 50% en Liga.
