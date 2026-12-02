@@ -35542,6 +35542,42 @@
    "nivel_final": 43,
    "causa_derrota_si_confirmada": "Recluta Team Rocket Nv56 en mapa 5 barrio al equipo Nv40; Diancie ya debilitada en hierba",
    "notas": "Togepi aurora nuevo en intento 27. Sin Efigie Antigua la partida fue floja. Diancie sin Joya de Luz hasta mapa 5."
+  },
+  {
+   "run_id": "Hada-D17",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Gimnasio 6 (Byron)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 5/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Mawile shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 37,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Azumarill Nv51",
+    "Mawile Nv50 shiny",
+    "Diancie Nv53",
+    "Granbull Nv53",
+    "Togekiss Nv53",
+    "Aromatisse Nv53"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Energia Potenciadora",
+    "Lazo Rosa",
+    "Incienso Acua",
+    "Baya Chilan"
+   ],
+   "nivel_final": 53,
+   "causa_derrota_si_confirmada": "Byron (Acero/Roca Nv70-73); Metagross con 22 PS",
+   "notas": "Mawile shiny intento 37. Diancie se desgastaba mucho sin Piedra Dura/Incienso Roca/Zumo/Bola Ferrea."
   }
  ],
  "observaciones": [
