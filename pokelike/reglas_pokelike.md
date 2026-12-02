@@ -189,3 +189,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D1: derrota ante Alder. Contra Marshal (Lucha) Diancie (Roca/Hada) cae: ponerla atrás contra Lucha/Acero/Tierra. Guardar Cenizas.
 - Hada-D3 (2-dic): derrota vs Flint 3/5 Sinnoh. Lección: guardar Xerneas/Azumarill para Flint; vs Bertha abrir con Azumarill costó 2 KOs. Mega-Diancie 2/50.
 - Hada-D4 (2-dic): derrota vs Misty en gym 1 con solo 3 Pokémon. Lección: en mapa 1 priorizar capturas (pokeball/grass) para llegar con 4-5.
+- Hada-D5 (2-dic): derrota vs Misty gym 1 (Nv7). Misty (Staryu+Lapras Nv10-11) castiga; en mapa 1 elegir nodos de combate (grass/entrenadores) para llegar ≥Nv10 y 4+ Pokémon.

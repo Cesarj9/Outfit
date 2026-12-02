@@ -35109,6 +35109,33 @@
    "nivel_final": 9,
    "causa_derrota_si_confirmada": "Misty: equipo de 3 a Nv9; Lapras sobrevivio",
    "notas": "Azurill aurora nuevo en intento 2. Mapa 1 sin pokeball accesible en la ruta elegida."
+  },
+  {
+   "run_id": "Hada-D5",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Mapa 1 gimnasio (Misty)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 2/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 30,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv7",
+    "Marill Nv7 aurora",
+    "Togepi Nv7"
+   ],
+   "reliquias_finales": [
+    "Shiny Hunter",
+    "Corona Antigua"
+   ],
+   "nivel_final": 7,
+   "causa_derrota_si_confirmada": "Misty: Staryu quedo con 2 PS, Lapras intacto; equipo Nv7",
+   "notas": "20 sin aurora nuevo; luego Azurill aurora (ya en Pokedex variocolor) en intento 30. Piedra Lunar Azurill->Marill antes del gym."
   }
  ],
  "observaciones": [
