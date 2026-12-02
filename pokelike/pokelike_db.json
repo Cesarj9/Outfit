@@ -35080,6 +35080,35 @@
    "nivel_final": 79,
    "causa_derrota_si_confirmada": "Flint (Fuego/Lucha): Azumarill y Xerneas KO vs Bertha; perdimos con Volcarona 18 PS y Blaziken intacto",
    "notas": "Primer nodo Carbink shiny (intento 22). Gym6-9 ganados. Azurill shiny saltado. Caramelo Raro y Cinta Eleccion a Diancie. Sin Ceniza Sagrada."
+  },
+  {
+   "run_id": "Hada-D4",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Mapa 1 gimnasio (Misty)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 2/50",
+   "capturas_pendientes": [
+    "Azurill aurora (NO registrado, derrota)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 2,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv9",
+    "Azurill Nv9 aurora",
+    "Flabebe Nv9"
+   ],
+   "reliquias_finales": [
+    "Shiny Hunter",
+    "Corona Antigua"
+   ],
+   "nivel_final": 9,
+   "causa_derrota_si_confirmada": "Misty: equipo de 3 a Nv9; Lapras sobrevivio",
+   "notas": "Azurill aurora nuevo en intento 2. Mapa 1 sin pokeball accesible en la ruta elegida."
   }
  ],
  "observaciones": [
