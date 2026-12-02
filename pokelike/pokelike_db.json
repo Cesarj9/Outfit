@@ -35613,6 +35613,42 @@
    "nivel_final": 24,
    "causa_derrota_si_confirmada": "Nivel bajo (Nv24 vs Nv40-42): mapa 4 por ruta de objetos sin combates",
    "notas": "Klefki shiny intento 25."
+  },
+  {
+   "run_id": "Hada-D19",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Kanto completada",
+   "resultado": "victoria",
+   "objetivos": "Mega-Diancie (MVP Diancie)",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Dedenne aurora (nuevo)"
+   ],
+   "intentos_primer_nodo_confirmados": 2,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv88",
+    "Mawile Nv82",
+    "Carbink Nv82",
+    "Granbull Nv82",
+    "Clefable Nv82",
+    "Dedenne Nv82 aurora"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Piedra Dura",
+    "Corona Antigua",
+    "Zumo de Baya",
+    "Litostal Z"
+   ],
+   "nivel_final": 88,
+   "causa_derrota_si_confirmada": "",
+   "notas": "VICTORIA. Verdugo Diancie 67184 dano, 120 KO. Dedenne aurora nuevo en intento 2. Efigie + Piedra Dura + Zumo + Litostal: equipo llego a la Liga al 100%. Diancie con Tarjeta Roja; 2 Caramelos Raros."
   }
  ],
  "observaciones": [

@@ -204,3 +204,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D16 (2-dic): derrota en mapa 5 vs Team Rocket Nv56 (equipo Nv40). Ojo: nodos Team Rocket de mapas 5+ superan mucho el nivel; evitarlos si el equipo va bajo. Togepi aurora nuevo.
 - Hada-D17 (2-dic): derrota vs Byron (gym 6). Clave de las victorias: reliquias que dan DEF por turno o al recibir golpe (Incienso Roca, Piedra Dura reliquia) + curación (Zumo de Baya) o Bola Férrea.
 - Hada-D18 (2-dic): derrota gym 4 por nivel bajo (Nv24 vs 40). Regla: en mapas 3-5 priorizar nodos de combate (grass/entrenadores) sobre objetos.
+- Hada-D19 (2-dic): VICTORIA (Kanto). Efigie + Piedra Dura + Zumo de Baya + Litostal Z = Diancie se cura sola; llegó a la Liga al 100%. Dedenne aurora nuevo.
