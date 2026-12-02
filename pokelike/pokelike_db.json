@@ -35974,6 +35974,44 @@
    "nivel_final": 78,
    "causa_derrota_si_confirmada": "Liga Teselia: el Alto Mando 1 (Shauntal, Fantasma) agoto al equipo; Grimsley remato",
    "notas": "Sin Semilla Bruma/Incienso Roca/Cenizas la Liga de Teselia es dura."
+  },
+  {
+   "run_id": "Hada-D29",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Kalos Alto Mando 3/5 (Wikstrom)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 11/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Igglybuff shiny",
+    "Spritzee shiny",
+    "Whimsicott aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 22,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv76",
+    "Whimsicott Nv71 aurora",
+    "Wigglytuff Nv71 shiny",
+    "Aromatisse Nv71 shiny",
+    "Azumarill Nv69",
+    "Carbink Nv69"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Escama Bella",
+    "Poder Shiny",
+    "Banda Focus",
+    "Litostal Z"
+   ],
+   "nivel_final": 76,
+   "causa_derrota_si_confirmada": "Liga Kalos: Siebold (Agua) dejo solo a Diancie; Wikstrom (Acero) remato",
+   "notas": "Sin reliquias de DEF/sustain (Incienso Roca, Semilla Bruma, Zumo de Baya) el equipo no aguanta dos Altos Mandos seguidos."
   }
  ],
  "observaciones": [
