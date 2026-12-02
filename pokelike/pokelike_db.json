@@ -35578,6 +35578,41 @@
    "nivel_final": 53,
    "causa_derrota_si_confirmada": "Byron (Acero/Roca Nv70-73); Metagross con 22 PS",
    "notas": "Mawile shiny intento 37. Diancie se desgastaba mucho sin Piedra Dura/Incienso Roca/Zumo/Bola Ferrea."
+  },
+  {
+   "run_id": "Hada-D18",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Gimnasio 4 (Koga)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 5/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Klefki shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 25,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv24",
+    "Klefki Nv24 shiny",
+    "Carbink Nv24",
+    "Azumarill Nv24",
+    "Granbull Nv24",
+    "Spritzee Nv24"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Lente Recia",
+    "Capa Furtiva",
+    "Corona Antigua"
+   ],
+   "nivel_final": 24,
+   "causa_derrota_si_confirmada": "Nivel bajo (Nv24 vs Nv40-42): mapa 4 por ruta de objetos sin combates",
+   "notas": "Klefki shiny intento 25."
   }
  ],
  "observaciones": [
