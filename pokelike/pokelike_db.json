@@ -35758,6 +35758,43 @@
    "nivel_final": 80,
    "causa_derrota_si_confirmada": "",
    "notas": "VICTORIA. Verdugo Diancie 146051 dano, 111 KO. Cottonee aurora nuevo en intento 1 del primer nodo. Slurpuff aurora en mapa 9. Efigie rerolleada (2 reinicios)."
+  },
+  {
+   "run_id": "Hada-D23",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Kalos Alto Mando 3/5 (Wikstrom)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 9/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Snubbull shiny",
+    "Azurill shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 22,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mawile Nv83",
+    "Carbink Nv83",
+    "Diancie Nv83",
+    "Azumarill Nv83 shiny",
+    "Florges Nv83",
+    "Granbull Nv83 shiny"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Incienso Roca",
+    "Tabla Duende",
+    "Incienso Puro",
+    "Baya Chilan"
+   ],
+   "nivel_final": 83,
+   "causa_derrota_si_confirmada": "Wikstrom (Acero) tras Siebold sin Cenizas: quedaron 4 rivales",
+   "notas": "Snubbull shiny primer nodo, Azurill shiny mapa 2. Shiny Whimsicott huido por error en mapa 6."
   }
  ],
  "observaciones": [

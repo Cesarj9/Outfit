@@ -208,3 +208,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D20 (2-dic): VICTORIA (Sinnoh). Restos + Piedra Hoja + Incienso Puro (resto del equipo sin objeto) + Incienso Roca. Rechazar Xerneas en nodo legendario.
 - Hada-D21 (2-dic): VICTORIA (Kalos). Táctica: si no sale Efigie Antigua en la reliquia inicial, REINICIAR (rerollany.js) hasta que salga. Bola Férrea + Raíz Grande + Cola Plúmbea.
 - Hada-D22 (2-dic): VICTORIA (Sinnoh). Cottonee aurora y Slurpuff aurora.
+- Hada-D23 (2-dic): derrota vs Wikstrom (Kalos 3/5). En Kalos Siebold+Wikstrom castigan sin Cenizas; guardar Azumarill+Mawile para ellos.
