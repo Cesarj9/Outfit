@@ -194,3 +194,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D7 (2-dic): derrota vs Archie (mapa 8, Agua/Tierra). Sin Efigie/Semilla Bruma el equipo queda corto en daño.
 - Hada-D8 (2-dic): derrota vs Siebold (Kalos 2/5). Error: no usar Cenizas Sagradas tras Alto Mando 1. Regla: usar Cenizas en cuanto Diancie baje de 50% en Liga.
 - Hada-D9 (2-dic): derrota vs Koga (Johto 2/5) llegando al 100%. La Liga (Nv112+) supera al equipo Nv74-83; hace falta más daño (Incienso Roca/Semilla Bruma) o Cenizas.
+- Hada-D10 (2-dic): derrota vs Wally (gym 7) con Nv52-55. Priorizar rutas con más combates de entrenador para nivel.

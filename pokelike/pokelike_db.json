@@ -35284,6 +35284,44 @@
    "nivel_final": 83,
    "causa_derrota_si_confirmada": "Koga (Veneno Nv112-116): Muk 159/369 al final",
    "notas": "Igglybuff aurora nuevo en intento 4 (Swirlix aurora descartado: ya en Pokedex). Efigie + Raiz Grande: Diancie al 100% todo el recorrido. 4 Caramelos Raros a Diancie. Sin Cenizas."
+  },
+  {
+   "run_id": "Hada-D10",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Gimnasio 7 (Wally)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 2/50",
+   "capturas_pendientes": [
+    "Azurill shiny",
+    "Togetic shiny",
+    "Dedenne shiny"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 29,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv55",
+    "Mawile Nv52",
+    "Togekiss Nv52 shiny",
+    "Granbull Nv52",
+    "Azumarill Nv52 shiny",
+    "Dedenne Nv53 shiny"
+   ],
+   "reliquias_finales": [
+    "Shiny Hunter",
+    "Efigie Antigua",
+    "Corona Antigua",
+    "Baya Chilan",
+    "Tuberculo",
+    "Mas PS"
+   ],
+   "nivel_final": 55,
+   "causa_derrota_si_confirmada": "Wally Nv86-90: equipo Nv52-55 sin suficiente nivel",
+   "notas": "Sin aurora nuevo en 20; Azurill shiny intento 29. Pocos caramelos/XP esta vez."
   }
  ],
  "observaciones": [
