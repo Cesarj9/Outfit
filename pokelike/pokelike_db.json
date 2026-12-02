@@ -35831,6 +35831,43 @@
    "nivel_final": 84,
    "causa_derrota_si_confirmada": "",
    "notas": "VICTORIA. Verdugo Diancie 51449 dano (todo el dano del equipo), 117 KO. Semilla Bruma + Incienso Roca + Corona: Liga de Kalos sin bajas. Mawilita en mapa 9."
+  },
+  {
+   "run_id": "Hada-D25",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Sinnoh Alto Mando 3/5 (Flint)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 10/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Snubbull shiny",
+    "Carbink shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 32,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv80",
+    "Mawile Nv80",
+    "Togekiss Nv80",
+    "Florges Nv80",
+    "Granbull Nv80 shiny",
+    "Carbink Nv80 shiny"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Incienso Roca",
+    "Semilla Bruma",
+    "Disco Roca",
+    "Litostal Z"
+   ],
+   "nivel_final": 80,
+   "causa_derrota_si_confirmada": "Flint (Fuego/Lucha): Blaziken 152/327 al final, sin Cenizas",
+   "notas": "Carbink shiny en mapa 3. Disco Roca + Litostal Z no compensaron perder Tabla Duende/Cascabel."
   }
  ],
  "observaciones": [
