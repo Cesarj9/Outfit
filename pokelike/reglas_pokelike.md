@@ -215,3 +215,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D27 (2-dic): derrota gym 3 vs Jasmine (Skarmory). No saltar reliquias tempranas aunque sean flojas; ir con Azumarill/Mawile vs Acero.
 - Hada-D28 (2-dic): derrota en Liga Teselia (2/5). Teselia es la liga más dura para Mono-Hada.
 - Hada-D29 (2-dic): derrota en Liga Kalos (3/5). Banda Focus/Poder Shiny/Escama Bella no bastan: priorizar reliquias de DEF/sustain sobre daño.
+- Hada-D30 (2-dic): derrota en mapa 5 por salvajes Nv55 en hierba con equipo Nv28. Si un combate de hierba deja el equipo bajo, evitar más hierba hasta el centro. Usar siempre CATCH=1 en nodos Poké Ball para no huir de shinies.

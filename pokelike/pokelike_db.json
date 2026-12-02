@@ -36012,6 +36012,42 @@
    "nivel_final": 76,
    "causa_derrota_si_confirmada": "Liga Kalos: Siebold (Agua) dejo solo a Diancie; Wikstrom (Acero) remato",
    "notas": "Sin reliquias de DEF/sustain (Incienso Roca, Semilla Bruma, Zumo de Baya) el equipo no aguanta dos Altos Mandos seguidos."
+  },
+  {
+   "run_id": "Hada-D30",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Mapa 5 (tras gimnasio 4)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 11/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Klefki shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 21,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv31",
+    "Togekiss Nv28",
+    "Klefki Nv28 shiny",
+    "Dedenne Nv28",
+    "Carbink Nv28",
+    "Azumarill Nv28"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Egida Legendaria",
+    "Mas PS",
+    "Baya Chilan",
+    "Raiz Energia"
+   ],
+   "nivel_final": 31,
+   "causa_derrota_si_confirmada": "Nodos de hierba del mapa 5 con salvajes muy por encima de nivel (Purugly Nv55 vs equipo Nv28): dos combates seguidos vaciaron el equipo",
+   "notas": "Se huyo por error de Azurill shiny y Mime Jr. shiny (route.sh huye en pokeball sin CATCH=1)."
   }
  ],
  "observaciones": [
