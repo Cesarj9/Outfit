@@ -197,3 +197,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D10 (2-dic): derrota vs Wally (gym 7) con Nv52-55. Priorizar rutas con más combates de entrenador para nivel.
 - Hada-D11 (2-dic): VICTORIA, Diancie Verdugo. RECETA Mono-Hada: Efigie Antigua de inicio + reliquias Roca de DEF (Piedra Eterna, Piedra Dura, Litostal Z) + Semilla Bruma + Zumo de Baya; Diancie con Diamond Storm y Cola Plúmbea; rutas con muchos combates; Diancie siempre delante (con Semilla Bruma no le afectan debilidades).
 - Nota: los auroras capturados (Igglybuff, Swirlix, Azurill...) aparecen ya en "Pokédex variocolor" aunque se pierda la partida.
+- Hada-D12 (2-dic): VICTORIA (Kalos), Diancie Verdugo. Bola Férrea (−50% de rivales más rápidos) + Efigie + Piedra Dura + Zumo de Baya muy sólido. En Liga: Azumarill vs Agua/Acero, Diancie delante vs Dragón y Campeón.
