@@ -211,3 +211,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D23 (2-dic): derrota vs Wikstrom (Kalos 3/5). En Kalos Siebold+Wikstrom castigan sin Cenizas; guardar Azumarill+Mawile para ellos.
 - Hada-D24 (2-dic): VICTORIA (Kalos) sin bajas en la Liga. Semilla Bruma + Incienso Roca + Corona Antigua (vía Catálogo Rotom).
 - Hada-D25 (2-dic): derrota vs Flint (Sinnoh 3/5) por poco.
+- Hada-D26 (2-dic): VICTORIA (Kanto) sin bajas. Lazo Rosa + Tubérculo + Piedra Hoja + Semilla Bruma. Togekiss aurora.
