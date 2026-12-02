@@ -35046,6 +35046,40 @@
    "nivel_final": 92,
    "causa_derrota_si_confirmada": "Campeón Alder (Nv135-140): quedaron Terrakion, Landorus y Reshiram; equipo desgastado del Alto Mando sin Cenizas",
    "notas": "Snubbull aurora nuevo en el intento 5 (primer nodo) y Clefairy aurora nuevo en el mapa 3. Alto Mando de Teselia 4/4 sin bajas (Diancie atrás contra Marshal). Diamond Storm por MT."
+  },
+  {
+   "run_id": "Hada-D3",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Sinnoh Alto Mando 3/5 (Flint)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 2/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 22,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv79",
+    "Granbull Nv76 shiny",
+    "Dedenne Nv76",
+    "Mawile Nv76",
+    "Azumarill Nv76",
+    "Xerneas Nv76"
+   ],
+   "reliquias_finales": [
+    "Shiny Hunter",
+    "Strawberry Sweet",
+    "Focus Sash",
+    "Covert Cloak",
+    "Pixie Plate",
+    "Legend Might"
+   ],
+   "nivel_final": 79,
+   "causa_derrota_si_confirmada": "Flint (Fuego/Lucha): Azumarill y Xerneas KO vs Bertha; perdimos con Volcarona 18 PS y Blaziken intacto",
+   "notas": "Primer nodo Carbink shiny (intento 22). Gym6-9 ganados. Azurill shiny saltado. Caramelo Raro y Cinta Eleccion a Diancie. Sin Ceniza Sagrada."
   }
  ],
  "observaciones": [
