@@ -35396,6 +35396,43 @@
    "nivel_final": 90,
    "causa_derrota_si_confirmada": "",
    "notas": "VICTORIA. Verdugo Diancie 79240 dano, 105 KO. MT usada en Diancie (Joya de Luz->Diamond Storm). Azumarill barrio a Siebold (Agua) y abrio vs Wikstrom; Diancie delante vs Drasna y Diantha."
+  },
+  {
+   "run_id": "Hada-D13",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Johto completada",
+   "resultado": "victoria",
+   "objetivos": "Mega-Diancie (MVP Diancie)",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Cleffa shiny (Clefable)",
+    "Aromatisse aurora (nuevo)"
+   ],
+   "intentos_primer_nodo_confirmados": 27,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Clefable Nv92 shiny",
+    "Aromatisse Nv92 aurora",
+    "Azumarill Nv92",
+    "Diancie Nv92",
+    "Carbink Nv92",
+    "Mawile Nv85"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Lazo Rosa",
+    "Roca Lluvia",
+    "Lente Recia",
+    "Incienso Roca"
+   ],
+   "nivel_final": 92,
+   "causa_derrota_si_confirmada": "",
+   "notas": "VICTORIA. Verdugo Diancie 104104 dano, 111 KO. Aromatisse aurora capturado en mapa 7. Cenizas en Diancie tras Koga. Vs Lance Diancie 4a por PS bajos."
   }
  ],
  "observaciones": [
