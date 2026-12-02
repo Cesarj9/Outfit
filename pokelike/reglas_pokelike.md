@@ -218,3 +218,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D30 (2-dic): derrota en mapa 5 por salvajes Nv55 en hierba con equipo Nv28. Si un combate de hierba deja el equipo bajo, evitar más hierba hasta el centro. Usar siempre CATCH=1 en nodos Poké Ball para no huir de shinies.
 - Hada-D31 (2-dic): derrota Liga Sinnoh vs Lucian (4/5). Equipo de apoyo 12 niveles por debajo de Diancie: repartir Caramelos y usar las Cenizas Sagradas antes de cada Alto Mando si hay bajas, no guardarlas.
 - Hada-D32 (2-dic): VICTORIA (Kalos). Semilla Bruma + Incienso Roca + Zumo de Baya + Efigie Antigua = receta clave; con Semilla Bruma Diancie puede ir primero en todos los combates.
+- Hada-D33 (2-dic): VICTORIA (Kalos). Combo nuevo muy fuerte: Roca Suave (enemigo -5 VEL/turno) + Servicio Raro (gana esa VEL como DEF/DEF esp.) + Zumo de Baya (cura 5% por mejora) + Tabla Petrea (+10 DEF => +10 ATK/VEL). Diancie 96% del dano.

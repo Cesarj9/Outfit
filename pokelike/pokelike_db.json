@@ -36121,6 +36121,42 @@
    "nivel_final": 79,
    "causa_derrota_si_confirmada": "",
    "notas": "Verdugo Diancie 53.143 dano, 104 KO. Semilla Bruma + Incienso Roca + Zumo de Baya: la Liga Kalos sin bajas salvo Dedenne (revivido con Cenizas)."
+  },
+  {
+   "run_id": "Hada-D33",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Kalos completada",
+   "resultado": "victoria",
+   "objetivos": "Mega-Diancie (MVP Diancie) 13/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Spritzee shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 25,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv78",
+    "Sylveon Nv75",
+    "Carbink Nv75",
+    "Aromatisse Nv75 shiny",
+    "Azumarill Nv73",
+    "Mawile Nv73"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Zumo de Baya",
+    "Roca Suave",
+    "Servicio Raro",
+    "Tabla Petrea"
+   ],
+   "nivel_final": 78,
+   "causa_derrota_si_confirmada": "",
+   "notas": "Verdugo Diancie 91.207 dano (96%). Combo Roca Suave + Servicio Raro + Zumo de Baya + Tabla Petrea: gano gimnasio 8 con Nv60 vs Nv102."
   }
  ],
  "observaciones": [
