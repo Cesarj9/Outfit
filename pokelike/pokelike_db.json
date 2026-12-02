@@ -36196,6 +36196,43 @@
    "nivel_final": 86,
    "causa_derrota_si_confirmada": "",
    "notas": "Verdugo Diancie 117.798 dano (98%). Hada T5 (auroras/shinies cuentan doble) + Roca Suave + Roca Lluvia: Liga Kanto sin bajas."
+  },
+  {
+   "run_id": "Hada-D35",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Mapa 8 (jefe Ghetsis)",
+   "resultado": "derrota",
+   "objetivos": "Mega-Diancie (MVP Diancie) 14/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Ralts aurora",
+    "Jigglypuff shiny",
+    "Togekiss shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 20,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv53",
+    "Klefki Nv53",
+    "Gardevoir Nv55",
+    "Clefable Nv55",
+    "Florges Nv55",
+    "Togekiss Nv54 shiny"
+   ],
+   "reliquias_finales": [
+    "Efigie Antigua",
+    "Mas PS",
+    "Hierba Blanca",
+    "Gafas Especiales",
+    "Garra Afilada"
+   ],
+   "nivel_final": 55,
+   "causa_derrota_si_confirmada": "Ghetsis (Siniestro T2, Nv102-106) vs equipo Nv53-55",
+   "notas": "Verdugo Diancie 29.885 dano, 52 KO. Equipo muy bajo de nivel para el jefe del mapa 8; sin combo de reliquias defensivo."
   }
  ],
  "observaciones": [
