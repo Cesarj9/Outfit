@@ -195,3 +195,5 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D8 (2-dic): derrota vs Siebold (Kalos 2/5). Error: no usar Cenizas Sagradas tras Alto Mando 1. Regla: usar Cenizas en cuanto Diancie baje de 50% en Liga.
 - Hada-D9 (2-dic): derrota vs Koga (Johto 2/5) llegando al 100%. La Liga (Nv112+) supera al equipo Nv74-83; hace falta más daño (Incienso Roca/Semilla Bruma) o Cenizas.
 - Hada-D10 (2-dic): derrota vs Wally (gym 7) con Nv52-55. Priorizar rutas con más combates de entrenador para nivel.
+- Hada-D11 (2-dic): VICTORIA, Diancie Verdugo. RECETA Mono-Hada: Efigie Antigua de inicio + reliquias Roca de DEF (Piedra Eterna, Piedra Dura, Litostal Z) + Semilla Bruma + Zumo de Baya; Diancie con Diamond Storm y Cola Plúmbea; rutas con muchos combates; Diancie siempre delante (con Semilla Bruma no le afectan debilidades).
+- Nota: los auroras capturados (Igglybuff, Swirlix, Azurill...) aparecen ya en "Pokédex variocolor" aunque se pierda la partida.

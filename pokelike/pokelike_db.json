@@ -35322,6 +35322,44 @@
    "nivel_final": 55,
    "causa_derrota_si_confirmada": "Wally Nv86-90: equipo Nv52-55 sin suficiente nivel",
    "notas": "Sin aurora nuevo en 20; Azurill shiny intento 29. Pocos caramelos/XP esta vez."
+  },
+  {
+   "run_id": "Hada-D11",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Hada",
+   "inicial": "Diancie",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-02",
+   "mapa_actual": "Liga Johto completada",
+   "resultado": "victoria",
+   "objetivos": "Mega-Diancie (MVP Diancie) 3/50",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Azurill shiny",
+    "Granbull shiny",
+    "Carbink aurora (ya conocido)"
+   ],
+   "intentos_primer_nodo_confirmados": 31,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Diancie Nv83",
+    "Mawile Nv83",
+    "Carbink Nv83 aurora",
+    "Granbull Nv83 shiny",
+    "Clefable Nv83",
+    "Azumarill Nv83 shiny"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Efigie Antigua",
+    "Piedra Eterna",
+    "Piedra Dura",
+    "Semilla Bruma",
+    "Zumo de Baya"
+   ],
+   "nivel_final": 83,
+   "causa_derrota_si_confirmada": "",
+   "notas": "VICTORIA. Verdugo Diancie 161125 dano, 126 KO. Receta: Efigie Antigua (Roca ataca con DEF) + Piedra Eterna + reliquia Piedra Dura (+DEF al recibir) + Semilla Bruma (inmune a supereficaces) + Zumo de Baya (cura por mejora); Diancie con Cola Plumbea (+100%) y Diamond Storm. Igglybuff/Swirlix/Azurill aurora ya figuran en Pokedex variocolor (se registran al capturar)."
   }
  ],
  "observaciones": [
