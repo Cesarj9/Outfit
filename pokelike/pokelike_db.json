@@ -36686,6 +36686,43 @@
    "nivel_final": 89,
    "causa_derrota_si_confirmada": "Campeon Steven (Acero T4: 3 Metagross, Aggron, Heatran, Jirachi): el equipo todo Normal no le hacia dano; se libero a Pyroar (Fuego) por Regigigas en el mapa 9",
    "aprendizaje": "Las auroras capturadas en una partida perdida NO se guardan en el PC (Lillipup D47, Bouffalant y Dunsparce D50): hay que ganar. Mantener siempre un atacante Fuego/Lucha/Tierra para ligas con Campeon Acero (Steven) y un Volador/Psiquico para Fantasma/Lucha. Alto Mando de Hoenn ganado sin bajas en Nv81-89."
+  },
+  {
+   "run_id": "Normal-D51",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Teselia completada (Campeon Alder)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Smeargle aurora CONSEGUIDO",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Smeargle aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 5299,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Kangaskhan Nv94 aurora",
+    "Regigigas",
+    "Ursaring",
+    "Smeargle aurora",
+    "Altaria aurora",
+    "Talonflame"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Amuleto Oval",
+    "Teralito Normal",
+    "Banda Focus",
+    "Brazal Recio",
+    "Incienso Puro",
+    "Guardia Shiny"
+   ],
+   "nivel_final": 94,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Smeargle aurora en el intento 5299 (155 intentos). Swablu aurora (ya conocido) en nodo ? del mapa 1 -> Altaria shiny para Guardia Shiny. Fletchling (mapa 6) -> Talonflame con Envite Igneo como atacante Fuego. Gigaimpacto para Kangaskhan (mapa 3) y Ursaring (mapa 7). Regigigas en mapa 6. Incienso Puro + Guardia Shiny + Brazal Recio. Liga en Nv84; Talonflame abrio vs Fantasma y Altaria vs Lucha. Normastal Z no aparecio."
   }
  ],
  "observaciones": [
