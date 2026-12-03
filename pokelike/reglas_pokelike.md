@@ -240,3 +240,4 @@ Verificar todo en el PC real antes de usarlo.
   2. Después, subir de nivel y de ataque (MT, tutores, objetos de daño) al menos a 2 Pokémon fuertes (Mega-Kangaskhan + otro).
   3. Reliquias centradas en aguante y daño. Normastal Z es súper importante: cogerlo siempre.
   4. Mega-Kangaskhan lleva la Kangaskhanita: no ponerle otros objetos.
+- Normal-D41 (3-dic): derrota vs Diantha (Nv135-140) con equipo Nv79-89 tras ganar los 4 alto mando. Regigigas legendario (mapa 9) sustituyo a Chansey. Leccion: el nivel es el cuello de botella; priorizar entrenadores en todos los mapas y no dejar al volador muy por detras (Talonflame Nv79).

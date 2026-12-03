@@ -36420,6 +36420,26 @@
    "nivel_final": 104,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Jugada con Cesar decidiendo objetos/reliquias/jefes/rutas. Rutas por entrenadores (cientifico, excursionista, comefuegos, viejo) y Centro antes del jefe: equipo siempre al 100%. MT+tutores a Kangaskhan (Gigaimpacto) y Mega Altaria (Pulso Dragon -> Cometa Draco). Verdugo Kangaskhan 63k dano, 104 KO; solo 849 de dano recibido."
+  },
+  {
+   "run_id": "Normal-D41",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga de Kalos: Campeona Diantha (5/5)",
+   "resultado": "derrota",
+   "objetivos": "Fase 2: aurora nueva en primer nodo (Smeargle)",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "[]",
+   "intentos_primer_nodo_confirmados": 4869,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Kangaskhan Nv89 aurora', 'Regigigas Nv88', 'Tauros Nv89', 'Meloetta Nv88', 'Smeargle Nv89 aurora', 'Talonflame Nv79']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Normal', 'Vidasfera', 'Normastal Z', 'Baya Jaboca', 'Raiz Grande']",
+   "nivel_final": 89,
+   "causa_derrota_si_confirmada": "Diantha Nv135-140 vs equipo Nv79-89 (Hawlucha 50 PS, Xerneas intacto)",
+   "aprendizaje": "Elites 1-4 ganados (Talonflame abrio contra Acero/Aegislash). Equipo ~45 niveles por debajo del campeon: hacen falta mas nodos de entrenador/centro en mapas 6-9. Smeargle aurora perdido."
   }
  ],
  "observaciones": [
