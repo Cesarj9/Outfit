@@ -249,3 +249,4 @@ Verificar todo en el PC real antes de usarlo.
 - Normal-D47 (3-dic): DERROTA vs Blue (cayo con Mewtwo Nv140) en Nv84-92. Eevee aurora (mapa 6) quedo en el PC igualmente. Si el mapa 9 tiene pocos entrenadores, se llega corto de nivel: priorizar entrenadores tambien en mapas 7-8.
 - Normal-D48 (3-dic): VICTORIA vs Blue con Whismur aurora (intento 5035). Liga en Nv95 con 4-5 entrenadores por mapa; Meloetta con Metronomo lidera vs Lucha/Fantasma. Banda Focus + Bola Ferrea + Gafas Especiales muy buenas.
 - Normal-D49 (3-dic): VICTORIA vs Lance con Spinda aurora (intento 5054). Mega Altaria (Altarianita) muy buena como 2o atacante y lider vs Lucha. Incienso Puro (+10% por miembro sin objeto) encaja con Kangaskhan que no lleva objetos extra.
+- Normal-D50 (3-dic): DERROTA vs Steven (Acero) en Nv89. CONFIRMADO: las auroras de una partida perdida NO se guardan en el PC. Nunca soltar al unico Fuego/Lucha/Tierra del equipo: el Campeon puede ser Acero.

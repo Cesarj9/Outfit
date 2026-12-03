@@ -36649,6 +36649,43 @@
    "nivel_final": 93,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Spinda aurora en el intento 5054 (19 intentos). Catalogo Rotom da otra reliquia inicial (Poke Muneco). Altarianita en mapa 4 -> Mega Altaria, segundo atacante fuerte y lider vs Lucha. Pidove shiny en nodo ?. Meloetta (mapa 6) y Regigigas (mapa 9). Liga en Nv83 pero con Poder Shiny x3, Incienso Puro y Raiz Grande se gano Johto; Meloetta cayo vs Koga. Diggersby liderando se debilito y perdio XP: no dejar debilitados en rutas de entrenadores."
+  },
+  {
+   "run_id": "Normal-D50",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Hoenn - Campeon Steven (derrota)",
+   "resultado": "derrota",
+   "objetivos": "Fase 2: Bouffalant aurora (primer nodo) y Dunsparce aurora (mapa 9) capturados pero NO guardados en el PC al perder",
+   "capturas_pendientes": [
+    "Bouffalant aurora",
+    "Dunsparce aurora"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 5144,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Kangaskhan Nv89 aurora",
+    "Regigigas",
+    "Cinccino",
+    "Snorlax",
+    "Bouffalant aurora",
+    "Dunsparce aurora"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Teralito Normal",
+    "Baya Chilan",
+    "Normastal Z",
+    "Vidasfera",
+    "Puno Suerte"
+   ],
+   "nivel_final": 89,
+   "causa_derrota_si_confirmada": "Campeon Steven (Acero T4: 3 Metagross, Aggron, Heatran, Jirachi): el equipo todo Normal no le hacia dano; se libero a Pyroar (Fuego) por Regigigas en el mapa 9",
+   "aprendizaje": "Las auroras capturadas en una partida perdida NO se guardan en el PC (Lillipup D47, Bouffalant y Dunsparce D50): hay que ganar. Mantener siempre un atacante Fuego/Lucha/Tierra para ligas con Campeon Acero (Steven) y un Volador/Psiquico para Fantasma/Lucha. Alto Mando de Hoenn ganado sin bajas en Nv81-89."
   }
  ],
  "observaciones": [
