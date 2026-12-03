@@ -36723,6 +36723,42 @@
    "nivel_final": 94,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Smeargle aurora en el intento 5299 (155 intentos). Swablu aurora (ya conocido) en nodo ? del mapa 1 -> Altaria shiny para Guardia Shiny. Fletchling (mapa 6) -> Talonflame con Envite Igneo como atacante Fuego. Gigaimpacto para Kangaskhan (mapa 3) y Ursaring (mapa 7). Regigigas en mapa 6. Incienso Puro + Guardia Shiny + Brazal Recio. Liga en Nv84; Talonflame abrio vs Fantasma y Altaria vs Lucha. Normastal Z no aparecio."
+  },
+  {
+   "run_id": "Normal-D52",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Kanto completada (Campeon Blue)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Aipom aurora CONSEGUIDO",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Aipom aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 5327,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Kangaskhan Nv98 aurora",
+    "Regigigas",
+    "Ambipom aurora",
+    "Kecleon",
+    "Diggersby",
+    "Staraptor"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Teralito Normal",
+    "Guardia Shiny",
+    "Baya Chilan",
+    "Normastal Z",
+    "Banda Focus"
+   ],
+   "nivel_final": 98,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Aipom aurora en el intento 5327 (28 intentos). 4 entrenadores por mapa en 1-4 y 8-9: liga en Nv88. Gigaimpacto a Kangaskhan por tutor (mapa 5); Ambipom con Cola Plumbea (+100% dano). Diggersby (Tierra) contra Fantasma/Acero y Staraptor contra Lucha. Regigigas en mapa 8. Normastal Z en gimnasio 5."
   }
  ],
  "observaciones": [

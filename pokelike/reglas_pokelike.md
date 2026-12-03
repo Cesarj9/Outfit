@@ -251,3 +251,4 @@ Verificar todo en el PC real antes de usarlo.
 - Normal-D49 (3-dic): VICTORIA vs Lance con Spinda aurora (intento 5054). Mega Altaria (Altarianita) muy buena como 2o atacante y lider vs Lucha. Incienso Puro (+10% por miembro sin objeto) encaja con Kangaskhan que no lleva objetos extra.
 - Normal-D50 (3-dic): DERROTA vs Steven (Acero) en Nv89. CONFIRMADO: las auroras de una partida perdida NO se guardan en el PC. Nunca soltar al unico Fuego/Lucha/Tierra del equipo: el Campeon puede ser Acero.
 - Normal-D51 (3-dic): VICTORIA vs Alder con Smeargle aurora (intento 5299). Equipo con Talonflame (Fuego) y Altaria (Volador/Dragon) cubre Fantasma/Lucha/Acero. Amuleto Oval (4 opciones por captura) no ocupa hueco.
+- Normal-D52 (3-dic): VICTORIA vs Blue con Aipom aurora (intento 5327). Liga en Nv88-98. Cola Plumbea (+100% dano) buena para el 2o atacante.
