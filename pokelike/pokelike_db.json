@@ -36796,6 +36796,42 @@
    "nivel_final": 90,
    "causa_derrota_si_confirmada": "Campeon Steven (Acero T4) otra vez: ningun atacante Fuego/Lucha/Tierra en el equipo (no aparecio ninguno en las capturas); solo cayo 1 Metagross",
    "aprendizaje": "Segunda derrota ante Steven: Mono-Normal sin cobertura no puede con Acero T4. Hay que asegurar un Fuego/Lucha/Tierra (Litleo/Pyroar, Fletchling/Talonflame, Diggersby, Bunnelby) en cuanto aparezca, aunque sea flojo, y subirlo. Normastal Z no aparecio. mapord.js reordena el equipo en el mapa (tras jefes queda el orden del combate)."
+  },
+  {
+   "run_id": "Normal-D54",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Sinnoh - Campeona Cynthia (derrota)",
+   "resultado": "derrota",
+   "objetivos": "Fase 2: Helioptile aurora (primer nodo) capturado pero NO guardado al perder",
+   "capturas_pendientes": [
+    "Helioptile aurora"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 5381,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Kangaskhan Nv89 aurora",
+    "Snorlax",
+    "Heliolisk aurora",
+    "Castform shiny",
+    "Dodrio shiny",
+    "Talonflame"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Teralito Normal",
+    "Banda Focus",
+    "Blanco",
+    "Gafas Especiales",
+    "Escama Bella"
+   ],
+   "nivel_final": 89,
+   "causa_derrota_si_confirmada": "Campeona Cynthia Nv135-140 (Garchomp, Milotic, Cresselia, Darkrai, Palkia, Giratina) vs equipo Nv89; cayeron 4 de 6",
+   "aprendizaje": "Liga en Nv81 (mapas 1-8 con 2-3 entrenadores cada uno, 4o mapa sin MT aplicada a tiempo). La MT elegida con itempick queda en la BOLSA: hay que usarla con usetm.js + tmpick.js <Poke>. Gigaimpacto Kangaskhan (tutor mapa 6), Envite Igneo Talonflame. Talonflame cayo vs Flint. Faltan ~45 niveles para Cynthia: priorizar Huevo Suerte/Repartir Exp y rutas con mas entrenadores."
   }
  ],
  "observaciones": [
