@@ -273,3 +273,5 @@ Verificar todo en el PC real antes de usarlo.
 - D65 (victoria Liga Hoenn vs Steven, Nv90): Mega-Lopunny (Lopunnita en nodo objeto) con Tajo Cruzado -> A Bocajarro por tutor da cobertura Lucha; abrir con ella contra Steven. Gafas Especiales + Zumo de Baya = sustento y dano crecientes.
 
 - D66 (victoria Liga Sinnoh vs Cynthia, Nv98): Puno Suerte + Poke Flauta + Teralito Normal escalan PS de forma enorme. Objetos usables (Caramelo Raro) desde la bolsa: clic en #item-bar y luego userow.js "<Poke>".
+
+- D67 (victoria Liga Sinnoh vs Cynthia, Nv96): con 6 reliquias la bolsa esta llena (Cazador Shiny fijo). Blanco (+35% a enemigos heridos) junto a Teralito/Cascabel/Banda Focus/Normastal Z gano todo. Para rechazar un legendario con equipo lleno: boton MANTENER EQUIPO.
