@@ -36869,6 +36869,43 @@
    "nivel_final": 100,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Kecleon aurora en el intento 5455 (74 intentos). Bouffalant aurora en nodo ? del mapa 1. Eevee -> Flareon (se elige la evolucion: evopick.js) como cobertura Fuego con Envite Igneo y Carbon. Tutores: Kangaskhan Gigaimpacto (mapa 3), Bouffalant Gigaimpacto con Cola Plumbea. Rutas de 3-5 entrenadores por mapa + Centro: Liga en Nv90 (vs Nv81 en D54). Repartir Exp ayudo a igualar niveles. Normastal Z en gimnasio 8. Flareon abrio vs Wikstrom (Acero)."
+  },
+  {
+   "run_id": "Normal-D56",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Kalos completada (Campeona Diantha)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Audino aurora CONSEGUIDO",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Audino aurora",
+    "Bunnelby/Diggersby (shiny de nodo ?, la tarjeta del PC sale como aurora)"
+   ],
+   "intentos_primer_nodo_confirmados": 5535,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Kangaskhan Nv105 aurora",
+    "Slaking",
+    "Audino aurora",
+    "Diggersby shiny",
+    "Lopunny",
+    "Altaria"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Teralito Normal",
+    "Cascabel Alivio",
+    "Cinta Fuerte",
+    "Vidasfera",
+    "Normastal Z"
+   ],
+   "nivel_final": 105,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Audino aurora en el intento 5535 (80 intentos). Bunnelby shiny en nodo ? del mapa 2 -> Diggersby (Tierra) abrio vs Wikstrom. Slakoth con Cola Plumbea -> Slaking. Cascabel Alivio (rasgos x2) + Teralito Normal = mucho aguante. 4-5 entrenadores por mapa: Liga en Nv95, campeona sin bajas aparentes. Normastal Z en gimnasio 8 otra vez."
   }
  ],
  "observaciones": [
