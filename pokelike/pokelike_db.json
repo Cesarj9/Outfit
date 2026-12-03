@@ -36577,6 +36577,42 @@
    "nivel_final": 92,
    "causa_derrota_si_confirmada": "Llegada a la liga en Nv84 (rivales Nv106-140); Blue cayo hasta Mewtwo Nv140",
    "aprendizaje": "Mapa 9 solo tenia 1 entrenador en ruta: liga en Nv84, la mas baja de la fase 2 (las victorias llegaron a Nv86-101). Unfezant y Sylveon cayeron contra Bruno y no se recuperan en la liga. Eevee aurora llega al PC al capturarlo aunque se pierda la partida. Lillipup del primer nodo quedo como shiny en el PC: revisar la deteccion de aurora del loop."
+  },
+  {
+   "run_id": "Normal-D48",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Kanto completada (Campeon Blue)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Whismur aurora CONSEGUIDO",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Whismur aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 5035,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Kangaskhan Nv105 aurora",
+    "Regigigas",
+    "Snorlax",
+    "Meloetta",
+    "Exploud aurora",
+    "Braviary"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Teralito Normal",
+    "Banda Focus",
+    "Normastal Z",
+    "Bola Ferrea",
+    "Gafas Especiales"
+   ],
+   "nivel_final": 105,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Whismur aurora en el intento 5035 (33 intentos). 4-5 entrenadores por mapa: liga en Nv95, sin bajas ante Bruno. Gigaimpacto por tutor a Kangaskhan (mapa 3) y Snorlax (mapa 4). Regigigas (mapa 7) y Meloetta (mapa 8) por legendarios; Metronomo en Meloetta (ataca con Psiquico +20%) para liderar vs Lucha/Fantasma. Reliquias: Banda Focus, Normastal Z, Bola Ferrea, Gafas Especiales. Victoria vs Blue sin perder a nadie."
   }
  ],
  "observaciones": [

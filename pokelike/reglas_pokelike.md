@@ -247,3 +247,4 @@ Verificar todo en el PC real antes de usarlo.
 - Normal-D45 (3-dic): VICTORIA vs Diantha con Rattata aurora (intento 4925). Con Nv99 en la liga se gana a Diantha (D41 perdio a Nv89): confirma que subir nivel por entrenadores es la clave.
 - Normal-D46 (3-dic): VICTORIA vs Alder con Slakoth aurora (intento 4954). Con 2 legendarios, Egida Legendaria + Poder Legendario son muy fuertes. Liga en Nv98-101.
 - Normal-D47 (3-dic): DERROTA vs Blue (cayo con Mewtwo Nv140) en Nv84-92. Eevee aurora (mapa 6) quedo en el PC igualmente. Si el mapa 9 tiene pocos entrenadores, se llega corto de nivel: priorizar entrenadores tambien en mapas 7-8.
+- Normal-D48 (3-dic): VICTORIA vs Blue con Whismur aurora (intento 5035). Liga en Nv95 con 4-5 entrenadores por mapa; Meloetta con Metronomo lidera vs Lucha/Fantasma. Banda Focus + Bola Ferrea + Gafas Especiales muy buenas.
