@@ -252,3 +252,4 @@ Verificar todo en el PC real antes de usarlo.
 - Normal-D50 (3-dic): DERROTA vs Steven (Acero) en Nv89. CONFIRMADO: las auroras de una partida perdida NO se guardan en el PC. Nunca soltar al unico Fuego/Lucha/Tierra del equipo: el Campeon puede ser Acero.
 - Normal-D51 (3-dic): VICTORIA vs Alder con Smeargle aurora (intento 5299). Equipo con Talonflame (Fuego) y Altaria (Volador/Dragon) cubre Fantasma/Lucha/Acero. Amuleto Oval (4 opciones por captura) no ocupa hueco.
 - Normal-D52 (3-dic): VICTORIA vs Blue con Aipom aurora (intento 5327). Liga en Nv88-98. Cola Plumbea (+100% dano) buena para el 2o atacante.
+- Normal-D53 (3-dic): DERROTA vs Steven (2a vez). REGLA: capturar SIEMPRE un Fuego/Lucha/Tierra (Litleo, Fletchling, Bunnelby/Diggersby, Hawlucha...) cuando aparezca en un nodo de captura, aunque haya que soltar a otro; sin el, la Liga de Hoenn es imposible. Usar mapord.js tras cada jefe para poner a Kangaskhan delante.
