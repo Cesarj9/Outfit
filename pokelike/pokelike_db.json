@@ -37194,6 +37194,26 @@
    "nivel_final": 87,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Sin Normastal Z tambien se gana Sinnoh con Arceus+Regigigas+Poke Flauta. Los nodos ? pueden dar Pokemon aurora (Happiny); capturar con clickpoke.js y liberar uno no aurora. Tras victoria el PC marca aurora en la especie base (Sentret, Happiny)."
+  },
+  {
+   "run_id": "Normal-D69",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Johto completada (Campeon Lance)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Pidove aurora CONSEGUIDO",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "['Pidove aurora', 'Regigigas', 'Arceus']",
+   "intentos_primer_nodo_confirmados": 6740,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Kangaskhan aurora (Gigaimpacto)', 'Arceus', 'Regigigas (Restos)', 'Snorlax (Cinta Eleccion, Gigaimpacto, Caramelo Raro)', 'Furfrou (Roca del Rey, Gigaimpacto)', 'Unfezant aurora (Garra Rapida, Ataque Aereo)']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Normal', 'Gafas Especiales', 'Cascabel Alivio', 'Poke Flauta', 'Normastal Z']",
+   "nivel_final": 78,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Liga Johto (Will, Koga, Bruno, Karen, Lance) ganada a Nv~75. Unfezant abre contra jefes Lucha (Bruno, rival mapa 4). Normastal Z salio tras el jefe del mapa 6. Legendarios en mapas 8 y 9 compensan la diferencia de nivel."
   }
  ],
  "observaciones": [

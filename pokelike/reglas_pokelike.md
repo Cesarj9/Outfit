@@ -277,3 +277,5 @@ Verificar todo en el PC real antes de usarlo.
 - D67 (victoria Liga Sinnoh vs Cynthia, Nv96): con 6 reliquias la bolsa esta llena (Cazador Shiny fijo). Blanco (+35% a enemigos heridos) junto a Teralito/Cascabel/Banda Focus/Normastal Z gano todo. Para rechazar un legendario con equipo lleno: boton MANTENER EQUIPO.
 
 - D68 (victoria Liga Sinnoh vs Cynthia): Sentret aurora (intento 6451) + Happiny aurora de un nodo ? en mapa 4. No salio Normastal Z; Poke Flauta + Baya Atania + Arceus/Regigigas bastaron.
+
+- D69 (victoria Liga Johto vs Lance, Nv78): Pidove aurora (intento 6740). Abrir con el Volador (Unfezant) contra Lucha. Normastal Z tras jefe mapa 6; Regigigas (mapa 8) y Arceus (mapa 9) llevaron la Liga.
