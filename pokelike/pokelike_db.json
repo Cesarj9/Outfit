@@ -36348,6 +36348,40 @@
    "nivel_final": 58,
    "causa_derrota_si_confirmada": "Hugh (Agua/Siniestro/Dragon Nv86-90) vs equipo Nv49-58",
    "notas": "El diario cambio a Mono-Normal; se jugo Desafio de Gimnasios. Regla de medalla: los entrenadores tambien tienen rasgos -> mucho mas duro. Fire-spitters casi barren al equipo. Verdugo Diancie 17.921 dano, 42 KO."
+  },
+  {
+   "run_id": "Normal-D39",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Swablu",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Sinnoh: Campeona Cynthia (5/5)",
+   "resultado": "derrota",
+   "objetivos": "Kangaskhan aurora al PC (fase 1)",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 3982,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Regigigas Nv69",
+    "Arceus Nv68",
+    "Kangaskhan Nv68 aurora",
+    "Meloetta Nv69",
+    "Ursaring Nv72",
+    "Mega Altaria Nv71 aurora"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Teralito Normal",
+    "Gafas Especiales",
+    "Lazo Destino",
+    "Vidasfera",
+    "Energia Potenciadora"
+   ],
+   "nivel_final": 72,
+   "causa_derrota_si_confirmada": "Cynthia Nv135-140 vs equipo Nv68-72 (Palkia a 18 PS, Giratina intacta)",
+   "aprendizaje": "Kangaskhan aurora salio en el intento 3982; perdida al perder la partida. Hoothoot shiny cogido y luego soltado por Arceus."
   }
  ],
  "observaciones": [
