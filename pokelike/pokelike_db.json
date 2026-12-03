@@ -36382,6 +36382,44 @@
    "nivel_final": 72,
    "causa_derrota_si_confirmada": "Cynthia Nv135-140 vs equipo Nv68-72 (Palkia a 18 PS, Giratina intacta)",
    "aprendizaje": "Kangaskhan aurora salio en el intento 3982; perdida al perder la partida. Hoothoot shiny cogido y luego soltado por Arceus."
+  },
+  {
+   "run_id": "Normal-D40",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Swablu",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Kanto completada (Campeon Blue)",
+   "resultado": "victoria",
+   "objetivos": "Kangaskhan aurora al PC (fase 1) - CONSEGUIDO",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Kangaskhan aurora",
+    "Meowth aurora",
+    "Zigzagoon aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 4857,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Altaria Nv104 aurora",
+    "Kangaskhan Nv104 aurora",
+    "Persian Nv104 aurora",
+    "Linoone Nv104 aurora",
+    "Unfezant Nv104",
+    "Sylveon Nv104"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Incienso Roca",
+    "Teralito Normal",
+    "Vidasfera",
+    "Normastal Z",
+    "Baya Jaboca"
+   ],
+   "nivel_final": 104,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Jugada con Cesar decidiendo objetos/reliquias/jefes/rutas. Rutas por entrenadores (cientifico, excursionista, comefuegos, viejo) y Centro antes del jefe: equipo siempre al 100%. MT+tutores a Kangaskhan (Gigaimpacto) y Mega Altaria (Pulso Dragon -> Cometa Draco). Verdugo Kangaskhan 63k dano, 104 KO; solo 849 de dano recibido."
   }
  ],
  "observaciones": [
