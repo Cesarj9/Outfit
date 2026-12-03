@@ -36500,6 +36500,26 @@
    "nivel_final": 100,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Skitty aurora en el intento 4908 (28 intentos). Piedra Lunar la evoluciono a Delcatty. Rutas de 5 entrenadores en mapas 4, 7 y 9; Liga en Nv87-90. Caramelo Raro y tutor (Gigaimpacto) para Kangaskhan. Normastal Z en el mapa 8. Altaria abrio contra Lucha/Fantasma/Dragon. Verdugo Kangaskhan 32.9k, 114 KO."
+  },
+  {
+   "run_id": "Normal-D45",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Kalos completada (Campeona Diantha)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Rattata aurora CONSEGUIDO",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "['Rattata aurora']",
+   "intentos_primer_nodo_confirmados": 4925,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Kangaskhan Nv101 aurora', 'Regigigas', 'Arceus', 'Staraptor', 'Raticate aurora', 'Talonflame shiny']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Normal', 'Baya Chilan', 'Normastal Z', 'Guardia Shiny', 'Baya Jaboca']",
+   "nivel_final": 101,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Rattata aurora en el intento 4925 (17 intentos). Revancha ganada contra Diantha llegando a Nv99 (en D41 se perdio a Nv89). Normastal Z en mapa 4, Gigaimpacto por tutor en mapa 4. Regigigas (mapa 5) y Arceus (mapa 8). Fletchling shiny cogido en mapa 6 (Talonflame abrio contra Acero). Guardia Shiny con 3 shinies. Record de PS (97.929 Regigigas) y de curacion."
   }
  ],
  "observaciones": [
