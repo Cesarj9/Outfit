@@ -36520,6 +36520,26 @@
    "nivel_final": 101,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Rattata aurora en el intento 4925 (17 intentos). Revancha ganada contra Diantha llegando a Nv99 (en D41 se perdio a Nv89). Normastal Z en mapa 4, Gigaimpacto por tutor en mapa 4. Regigigas (mapa 5) y Arceus (mapa 8). Fletchling shiny cogido en mapa 6 (Talonflame abrio contra Acero). Guardia Shiny con 3 shinies. Record de PS (97.929 Regigigas) y de curacion."
+  },
+  {
+   "run_id": "Normal-D46",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Teselia completada (Campeon Alder)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Slakoth aurora CONSEGUIDO",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "['Slakoth aurora']",
+   "intentos_primer_nodo_confirmados": 4954,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Kangaskhan Nv111 aurora', 'Regigigas', 'Ursaring shiny', 'Slaking aurora', 'Pidgeot', 'Meloetta']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Normal', 'Brazal Recio', 'Egida Legendaria', 'Puno Suerte', 'Poder Legendario']",
+   "nivel_final": 111,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Slakoth aurora en el intento 4954 (29 intentos). Liga en Nv98-101, el mejor nivel hasta ahora: Alto Mando sin bajas. Gigaimpacto por tutor en mapa 4. Regigigas (mapa 5) y Meloetta (mapa 6) + Egida Legendaria y Poder Legendario. Ursaring shiny en mapa 6. Pidgeot solo como volador gano el gimnasio Fantasma. Normastal Z no aparecio. Verdugo Kangaskhan 53k dano, 128 KO (record)."
   }
  ],
  "observaciones": [

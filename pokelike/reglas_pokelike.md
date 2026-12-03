@@ -245,3 +245,4 @@ Verificar todo en el PC real antes de usarlo.
 - Normal-D43 (3-dic): VICTORIA vs Steven con Farfetch'd aurora (intento 4880). Huevo Suerte en el segundo fuerte (Tauros Nv110) funciona muy bien; MT a Kangaskhan pronto; Cebo Legendario es amuleto y no ocupa hueco de reliquia.
 - Normal-D44 (3-dic): VICTORIA vs Blue con Skitty aurora (intento 4908). Tercera victoria seguida en fase 2 con la receta: maximo de entrenadores por mapa, Gigaimpacto a Kangaskhan, legendarios por los mas flojos, Normastal Z.
 - Normal-D45 (3-dic): VICTORIA vs Diantha con Rattata aurora (intento 4925). Con Nv99 en la liga se gana a Diantha (D41 perdio a Nv89): confirma que subir nivel por entrenadores es la clave.
+- Normal-D46 (3-dic): VICTORIA vs Alder con Slakoth aurora (intento 4954). Con 2 legendarios, Egida Legendaria + Poder Legendario son muy fuertes. Liga en Nv98-101.
