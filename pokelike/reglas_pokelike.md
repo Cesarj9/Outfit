@@ -271,3 +271,5 @@ Verificar todo en el PC real antes de usarlo.
 - D64 (victoria Liga Hoenn vs Steven, Nv97): con Cascabel Alivio + Teralito Normal + Vidasfera + Normastal Z + Bola Ferrea y Regigigas/Arceus/Meloetta se gana a Steven incluso sin Fuego/Tierra.
 
 - D65 (victoria Liga Hoenn vs Steven, Nv90): Mega-Lopunny (Lopunnita en nodo objeto) con Tajo Cruzado -> A Bocajarro por tutor da cobertura Lucha; abrir con ella contra Steven. Gafas Especiales + Zumo de Baya = sustento y dano crecientes.
+
+- D66 (victoria Liga Sinnoh vs Cynthia, Nv98): Puno Suerte + Poke Flauta + Teralito Normal escalan PS de forma enorme. Objetos usables (Caramelo Raro) desde la bolsa: clic en #item-bar y luego userow.js "<Poke>".
