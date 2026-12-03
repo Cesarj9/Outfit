@@ -36942,6 +36942,42 @@
    "nivel_final": 95,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Litleo aurora (Fuego/Normal) en el intento 5647 (112 intentos): cobertura Fuego desde el inicio. Pyroar con Gafas Eleccion + Lanzallamas (tutor mapa 9). Kangaskhan sin tutor hasta el mapa 6 (Golpe Cuerpo) y 7 (Gigaimpacto): buscar tutores antes. Normastal Z en gimnasio 4. Liga en Nv85; Diggersby y Noctowl cayeron vs Koga/Bruno pero Lance cayo."
+  },
+  {
+   "run_id": "Normal-D58",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Sinnoh completada (Campeona Cynthia)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Lillipup aurora CONSEGUIDO",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Lillipup aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 5884,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Kangaskhan Nv96 aurora",
+    "Slaking",
+    "Ursaring",
+    "Stoutland aurora",
+    "Diggersby",
+    "Unfezant"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Teralito Normal",
+    "Poke Flauta",
+    "Energia Potenciadora",
+    "Cascabel Alivio",
+    "Normastal Z"
+   ],
+   "nivel_final": 96,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Lillipup aurora en el intento 5884 (237 intentos). Primera victoria vs Cynthia (D54 perdio a Nv89): tutor temprano (Golpe Cuerpo mapa 1, Gigaimpacto mapa 3 para Kangaskhan; Gigaimpacto para Ursaring y, con MT, Slaking), Diggersby con Filo del Abismo, 4 entrenadores por mapa y Poke Flauta + Energia Potenciadora + Cascabel Alivio. Liga en Nv86. Normastal Z en gimnasio 6."
   }
  ],
  "observaciones": [
