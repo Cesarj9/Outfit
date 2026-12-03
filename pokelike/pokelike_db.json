@@ -37114,6 +37114,26 @@
    "nivel_final": 97,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Primera victoria contra Steven sin Fuego/Tierra: Cascabel Alivio + Teralito Normal (PS x2 doble) + Vidasfera + Normastal Z + Bola Ferrea y tres legendarios Normal. Mayor golpe 1747."
+  },
+  {
+   "run_id": "Normal-D65",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Hoenn completada (Campeon Steven)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Buneary aurora CONSEGUIDO (Mega-Lopunny con Lopunnita del mapa 1)",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "['Buneary aurora', 'Arceus', 'Regigigas']",
+   "intentos_primer_nodo_confirmados": 6372,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Kangaskhan Nv90 aurora', 'Mega Lopunny aurora (A Bocajarro)', 'Regigigas (Cinta Eleccion)', 'Arceus (Chaleco Asalto)', 'Slaking (Panuelo de Seda)', 'Stoutland (Roca del Rey)']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Normal', 'Puno Suerte', 'Blanco', 'Gafas Especiales', 'Zumo de Baya']",
+   "nivel_final": 90,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Mega-Lopunny (Normal/Lucha) con A Bocajarro por tutor es la respuesta a Steven: abrir con ella. Gafas Especiales + Zumo de Baya (cura por mejora) sustituyen bien a Normastal Z/Vidasfera."
   }
  ],
  "observaciones": [

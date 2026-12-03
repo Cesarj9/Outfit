@@ -269,3 +269,5 @@ Verificar todo en el PC real antes de usarlo.
 - D63 (derrota vs Diantha, Nv90-98): confirmado que una derrota deja la especie como variocolor en el PC pero NO como aurora (pc-dex-card--aurora solo tras victoria). Pidgey aurora sigue pendiente. Sin Normastal Z ni Vidasfera el dano no basta para el ultimo legendario del campeon.
 
 - D64 (victoria Liga Hoenn vs Steven, Nv97): con Cascabel Alivio + Teralito Normal + Vidasfera + Normastal Z + Bola Ferrea y Regigigas/Arceus/Meloetta se gana a Steven incluso sin Fuego/Tierra.
+
+- D65 (victoria Liga Hoenn vs Steven, Nv90): Mega-Lopunny (Lopunnita en nodo objeto) con Tajo Cruzado -> A Bocajarro por tutor da cobertura Lucha; abrir con ella contra Steven. Gafas Especiales + Zumo de Baya = sustento y dano crecientes.
