@@ -37074,6 +37074,26 @@
    "nivel_final": 95,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Tres legendarios Normal (Meloetta, Regigigas, Arceus) en mapas 6 y 8; liberar miembros debiles para cogerlos. Puno Suerte + Vidasfera + Normastal Z muy solidos. Objetos de miembros liberados vuelven a la bolsa: reequipar haciendo clic en #item-bar."
+  },
+  {
+   "run_id": "Normal-D63",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Kalos - Campeona Diantha (5/5)",
+   "resultado": "derrota",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Pidgey aurora conseguida en carrera; tras la derrota el PC solo muestra Pidgey como variocolor (sin marca aurora)",
+   "capturas_pendientes": "['Pidgey aurora (no confirmada como aurora en PC)']",
+   "capturas_registradas_pc": "[]",
+   "intentos_primer_nodo_confirmados": 6183,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Kangaskhan Nv90 aurora', 'Regigigas', 'Arceus (Panuelo de Seda)', 'Meloetta', 'Pidgeot aurora', 'Flareon Nv98 (Huevo Suerte, Envite Igneo)']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Normal', 'Baya Atania', 'Brazal Recio', 'Blanco', 'Piedra Dura']",
+   "nivel_final": 98,
+   "causa_derrota_si_confirmada": "Diantha Nv135-140: cayeron 5 de 6, Xerneas Nv140 intacto. Sin Normastal Z ni Vidasfera esta partida (no aparecieron)",
+   "aprendizaje": "Tras una derrota, la aurora aparece en PC solo con clase shiny (D60 Happiny igual); tras victoria aparece con clase aurora. Hay que ganar para asegurar la aurora. Sin Normastal Z/Vidasfera el dano no alcanza para el ultimo legendario del campeon."
   }
  ],
  "observaciones": [

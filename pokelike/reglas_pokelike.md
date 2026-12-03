@@ -260,8 +260,10 @@ Verificar todo en el PC real antes de usarlo.
 - Normal-D58 (3-dic): VICTORIA vs Cynthia (Sinnoh) con Lillipup aurora (intento 5884). Claves: 3 atacantes con Gigaimpacto pronto (tutor/MT), Diggersby Tierra, combo Poke Flauta + Energia Potenciadora + Cascabel Alivio + Teralito Normal.
 - Normal-D59 (3-dic): VICTORIA vs Cynthia con Hoothoot aurora (intento 5973). Si el servidor se reinicia con la oferta del primer nodo abierta, reload+resume conserva la oferta.
 
-- D60 (derrota vs Steven, Nv97): la aurora Happiny aparece en el PC aunque se perdio la partida. Contra Hoenn/Steven hace falta Fuego + Tierra; sin Fuego quedaron Heatran y Jirachi intactos. Baya Atania (Normal) es buena reliquia de aguante.
+- D60 (derrota vs Steven, Nv97): Happiny aparece en el PC tras la derrota pero SOLO como variocolor (sin clase aurora); ver D63. Contra Hoenn/Steven hace falta Fuego + Tierra; sin Fuego quedaron Heatran y Jirachi intactos. Baya Atania (Normal) es buena reliquia de aguante.
 
 - D61 (victoria Liga Johto, Nv88): Vidasfera + Baya Atania + Normastal Z + Teralito Normal + Bola Ferrea fue combo suficiente contra Lance Nv135-140. Arceus aparece en nodo legendario: liberar al miembro mas debil para cogerlo.
 
 - D62 (victoria Liga Johto, Nv95): coger legendarios Normal (Meloetta, Regigigas, Arceus) liberando miembros debiles; el objeto del liberado vuelve a la bolsa y se reequipa (equip.js tras clic en el item de la bolsa).
+
+- D63 (derrota vs Diantha, Nv90-98): confirmado que una derrota deja la especie como variocolor en el PC pero NO como aurora (pc-dex-card--aurora solo tras victoria). Pidgey aurora sigue pendiente. Sin Normastal Z ni Vidasfera el dano no basta para el ultimo legendario del campeon.
