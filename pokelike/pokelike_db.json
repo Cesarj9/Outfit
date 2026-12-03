@@ -37094,6 +37094,26 @@
    "nivel_final": 98,
    "causa_derrota_si_confirmada": "Diantha Nv135-140: cayeron 5 de 6, Xerneas Nv140 intacto. Sin Normastal Z ni Vidasfera esta partida (no aparecieron)",
    "aprendizaje": "Tras una derrota, la aurora aparece en PC solo con clase shiny (D60 Happiny igual); tras victoria aparece con clase aurora. Hay que ganar para asegurar la aurora. Sin Normastal Z/Vidasfera el dano no alcanza para el ultimo legendario del campeon."
+  },
+  {
+   "run_id": "Normal-D64",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Hoenn completada (Campeon Steven)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Deerling aurora CONSEGUIDO (evoluciono a Sawsbuck)",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "['Deerling aurora', 'Meloetta', 'Regigigas', 'Arceus']",
+   "intentos_primer_nodo_confirmados": 6225,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Kangaskhan Nv97 aurora', 'Regigigas (Chaleco Asalto)', 'Arceus (Cinta Eleccion)', 'Ursaring (Roca del Rey)', 'Meloetta (Restos)', 'Sawsbuck aurora (Metronomo)']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Normal', 'Vidasfera', 'Normastal Z', 'Bola Ferrea', 'Cascabel Alivio']",
+   "nivel_final": 97,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Primera victoria contra Steven sin Fuego/Tierra: Cascabel Alivio + Teralito Normal (PS x2 doble) + Vidasfera + Normastal Z + Bola Ferrea y tres legendarios Normal. Mayor golpe 1747."
   }
  ],
  "observaciones": [

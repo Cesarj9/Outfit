@@ -267,3 +267,5 @@ Verificar todo en el PC real antes de usarlo.
 - D62 (victoria Liga Johto, Nv95): coger legendarios Normal (Meloetta, Regigigas, Arceus) liberando miembros debiles; el objeto del liberado vuelve a la bolsa y se reequipa (equip.js tras clic en el item de la bolsa).
 
 - D63 (derrota vs Diantha, Nv90-98): confirmado que una derrota deja la especie como variocolor en el PC pero NO como aurora (pc-dex-card--aurora solo tras victoria). Pidgey aurora sigue pendiente. Sin Normastal Z ni Vidasfera el dano no basta para el ultimo legendario del campeon.
+
+- D64 (victoria Liga Hoenn vs Steven, Nv97): con Cascabel Alivio + Teralito Normal + Vidasfera + Normastal Z + Bola Ferrea y Regigigas/Arceus/Meloetta se gana a Steven incluso sin Fuego/Tierra.
