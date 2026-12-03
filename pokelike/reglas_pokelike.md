@@ -256,3 +256,4 @@ Verificar todo en el PC real antes de usarlo.
 - Normal-D54 (3-dic): DERROTA vs Cynthia (Nv135-140) con Helioptile aurora (intento 5381, no guardado). Liga en Nv81-89: insuficiente para Sinnoh. La MT elegida en un nodo de objeto va a la bolsa: usarla con usetm.js + tmpick.js. Tomar Huevo Suerte/Repartir Exp cuando salgan.
 - Normal-D55 (3-dic): VICTORIA vs Diantha (Kalos) con Kecleon aurora (intento 5455) + Bouffalant aurora (nodo ?). Eevee permite ELEGIR evolucion: Flareon = cobertura Fuego. 4-5 entrenadores por mapa -> Liga en Nv90.
 - Normal-D56 (3-dic): VICTORIA vs Diantha con Audino aurora (intento 5535). Liga en Nv95 con rutas de 4-5 entrenadores. Cascabel Alivio (rasgos x2) muy fuerte con Teralito Normal. Diggersby shiny = cobertura Tierra.
+- Normal-D57 (3-dic): VICTORIA vs Lance (Johto) con Litleo aurora (intento 5647). Pyroar = Fuego con Gafas Eleccion. Liga en Nv85.

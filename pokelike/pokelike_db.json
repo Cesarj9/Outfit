@@ -36906,6 +36906,42 @@
    "nivel_final": 105,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Audino aurora en el intento 5535 (80 intentos). Bunnelby shiny en nodo ? del mapa 2 -> Diggersby (Tierra) abrio vs Wikstrom. Slakoth con Cola Plumbea -> Slaking. Cascabel Alivio (rasgos x2) + Teralito Normal = mucho aguante. 4-5 entrenadores por mapa: Liga en Nv95, campeona sin bajas aparentes. Normastal Z en gimnasio 8 otra vez."
+  },
+  {
+   "run_id": "Normal-D57",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Johto completada (Campeon Lance)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Litleo aurora CONSEGUIDO",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Litleo aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 5647,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Kangaskhan Nv95 aurora",
+    "Pyroar aurora",
+    "Exploud",
+    "Altaria",
+    "Noctowl",
+    "Diggersby"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Teralito Normal",
+    "Cascabel Alivio",
+    "Normastal Z",
+    "Bola Ferrea",
+    "Disco Fuego"
+   ],
+   "nivel_final": 95,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Litleo aurora (Fuego/Normal) en el intento 5647 (112 intentos): cobertura Fuego desde el inicio. Pyroar con Gafas Eleccion + Lanzallamas (tutor mapa 9). Kangaskhan sin tutor hasta el mapa 6 (Golpe Cuerpo) y 7 (Gigaimpacto): buscar tutores antes. Normastal Z en gimnasio 4. Liga en Nv85; Diggersby y Noctowl cayeron vs Koga/Bruno pero Lance cayo."
   }
  ],
  "observaciones": [
