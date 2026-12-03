@@ -234,4 +234,9 @@ Verificar todo en el PC real antes de usarlo.
   - Rutas: hierba y entrenadores (científico, excursionista, comefuegos, viejo, Rocket) para subir nivel; preferir terminar en entrenadores aunque no haya Centro si el equipo llega al 100%. Tutores sí; legendarios no son prioridad.
   - Capturas: coger auroras nuevas (Meowth, Zigzagoon) aunque haya que soltar a un Normal fuerte (se soltó Slaking); mantener a un Volador (Unfezant) por el rasgo. Huir de Normales sin shiny/aurora y de shinies que obliguen a romper el equipo (Munchlax).
   - Reliquias: valorar defensa/aguante (Incienso Roca, Baya Jaboca) por encima de combos que no usa el primero (Tabla Duende, Lazo Destino); Vidasfera, Teralito Normal y Normastal Z sí. Saltar si nada mejora.
-  - Objetos: Pañuelo de Seda a Kangaskhan, Restos al de menos PS (Persian), Cinta Experto a Sylveon, MT a Kangaskhan.
+  - Objetos: Mega-Kangaskhan lleva la Kangaskhanita (no se le pueden poner otros objetos). En D40 el Pañuelo de Seda fue a Kangaskhan porque aún no era mega.
+- CORRECCIÓN de César (3-dic), objetivos por mapa en fase 2:
+  1. Asegurar la aurora nueva (primer nodo).
+  2. Después, subir de nivel y de ataque (MT, tutores, objetos de daño) al menos a 2 Pokémon fuertes (Mega-Kangaskhan + otro).
+  3. Reliquias centradas en aguante y daño. Normastal Z / Teralito Normal son súper importantes: cogerlos siempre.
+  4. Mega-Kangaskhan lleva la Kangaskhanita: no ponerle otros objetos.
