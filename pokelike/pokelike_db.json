@@ -36613,6 +36613,42 @@
    "nivel_final": 105,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Whismur aurora en el intento 5035 (33 intentos). 4-5 entrenadores por mapa: liga en Nv95, sin bajas ante Bruno. Gigaimpacto por tutor a Kangaskhan (mapa 3) y Snorlax (mapa 4). Regigigas (mapa 7) y Meloetta (mapa 8) por legendarios; Metronomo en Meloetta (ataca con Psiquico +20%) para liderar vs Lucha/Fantasma. Reliquias: Banda Focus, Normastal Z, Bola Ferrea, Gafas Especiales. Victoria vs Blue sin perder a nadie."
+  },
+  {
+   "run_id": "Normal-D49",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Johto completada (Campeon Lance)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Spinda aurora CONSEGUIDO",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Spinda aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 5054,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Kangaskhan Nv93 aurora",
+    "Mega Altaria",
+    "Regigigas",
+    "Unfezant shiny",
+    "Spinda aurora",
+    "Meloetta"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Teralito Normal",
+    "Normastal Z",
+    "Poder Shiny",
+    "Incienso Puro",
+    "Raiz Grande"
+   ],
+   "nivel_final": 93,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Spinda aurora en el intento 5054 (19 intentos). Catalogo Rotom da otra reliquia inicial (Poke Muneco). Altarianita en mapa 4 -> Mega Altaria, segundo atacante fuerte y lider vs Lucha. Pidove shiny en nodo ?. Meloetta (mapa 6) y Regigigas (mapa 9). Liga en Nv83 pero con Poder Shiny x3, Incienso Puro y Raiz Grande se gano Johto; Meloetta cayo vs Koga. Diggersby liderando se debilito y perdio XP: no dejar debilitados en rutas de entrenadores."
   }
  ],
  "observaciones": [
