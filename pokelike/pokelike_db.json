@@ -36540,6 +36540,43 @@
    "nivel_final": 111,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Slakoth aurora en el intento 4954 (29 intentos). Liga en Nv98-101, el mejor nivel hasta ahora: Alto Mando sin bajas. Gigaimpacto por tutor en mapa 4. Regigigas (mapa 5) y Meloetta (mapa 6) + Egida Legendaria y Poder Legendario. Ursaring shiny en mapa 6. Pidgeot solo como volador gano el gimnasio Fantasma. Normastal Z no aparecio. Verdugo Kangaskhan 53k dano, 128 KO (record)."
+  },
+  {
+   "run_id": "Normal-D47",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Kanto - Campeon Blue (derrota ante Mewtwo, su ultimo Pokemon)",
+   "resultado": "derrota",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Lillipup (en PC figura solo shiny, no aurora); Eevee aurora capturado en mapa 6 CONSEGUIDO",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Eevee aurora",
+    "Lillipup shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 5002,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Kangaskhan Nv92 aurora",
+    "Arceus Nv92",
+    "Slaking Nv92",
+    "Stoutland Nv92",
+    "Unfezant Nv89",
+    "Sylveon Nv87 aurora"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Teralito Normal",
+    "Vidasfera",
+    "Guardia Shiny",
+    "Poder Shiny",
+    "Blanco"
+   ],
+   "nivel_final": 92,
+   "causa_derrota_si_confirmada": "Llegada a la liga en Nv84 (rivales Nv106-140); Blue cayo hasta Mewtwo Nv140",
+   "aprendizaje": "Mapa 9 solo tenia 1 entrenador en ruta: liga en Nv84, la mas baja de la fase 2 (las victorias llegaron a Nv86-101). Unfezant y Sylveon cayeron contra Bruno y no se recuperan en la liga. Eevee aurora llega al PC al capturarlo aunque se pierda la partida. Lillipup del primer nodo quedo como shiny en el PC: revisar la deteccion de aurora del loop."
   }
  ],
  "observaciones": [
