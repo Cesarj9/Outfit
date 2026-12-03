@@ -36440,6 +36440,26 @@
    "nivel_final": 89,
    "causa_derrota_si_confirmada": "Diantha Nv135-140 vs equipo Nv79-89 (Hawlucha 50 PS, Xerneas intacto)",
    "aprendizaje": "Elites 1-4 ganados (Talonflame abrio contra Acero/Aegislash). Equipo ~45 niveles por debajo del campeon: hacen falta mas nodos de entrenador/centro en mapas 6-9. Smeargle aurora perdido."
+  },
+  {
+   "run_id": "Normal-D42",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Teselia completada (Campeon Alder)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Rufflet aurora CONSEGUIDO",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "['Rufflet aurora']",
+   "intentos_primer_nodo_confirmados": 4876,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Kangaskhan Nv96 aurora', 'Regigigas Nv96', 'Arceus Nv96', 'Ursaring Nv96', 'Braviary Nv96 aurora', 'Staraptor Nv96']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Normal', 'Raiz Grande', 'Vidasfera', 'Baya Jaboca', 'Resonancia']",
+   "nivel_final": 96,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Rufflet aurora en el intento 4876 (7 intentos). Ruta por entrenadores en todos los mapas; Polvo Estelar + Repartir Exp en mapas 4-7 y luego cambiados por Baya Jaboca y Resonancia. Legendarios Regigigas (mapa 7) y Arceus (mapa 8). Gigaimpacto a Kangaskhan y Ursaring por tutor. Voladores abren contra Fantasma/Lucha. Verdugo Kangaskhan 34k dano, 108 KO. No salio Normastal Z."
   }
  ],
  "observaciones": [

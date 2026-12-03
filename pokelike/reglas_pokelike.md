@@ -241,3 +241,4 @@ Verificar todo en el PC real antes de usarlo.
   3. Reliquias centradas en aguante y daño. Normastal Z es súper importante: cogerlo siempre.
   4. Mega-Kangaskhan lleva la Kangaskhanita: no ponerle otros objetos.
 - Normal-D41 (3-dic): derrota vs Diantha (Nv135-140) con equipo Nv79-89 tras ganar los 4 alto mando. Regigigas legendario (mapa 9) sustituyo a Chansey. Leccion: el nivel es el cuello de botella; priorizar entrenadores en todos los mapas y no dejar al volador muy por detras (Talonflame Nv79).
+- Normal-D42 (3-dic): VICTORIA vs Alder con Rufflet/Braviary aurora (intento 4876). Receta: ruta por todos los entrenadores, Centro antes del jefe, legendarios (Regigigas, Arceus) sustituyendo a los mas flojos, Gigaimpacto por tutor a Kangaskhan y Ursaring, voladores abren contra Fantasma/Lucha. Gimnasio 8 ganado con 30 niveles de desventaja.
