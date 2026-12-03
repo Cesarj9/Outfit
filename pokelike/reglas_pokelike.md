@@ -224,3 +224,4 @@ Verificar todo en el PC real antes de usarlo.
 - Hada-D36 (2-dic): DERROTA ante Campeon Steven (Hoenn, Acero T4). Resonancia => Hada T6. Contra Liga Hoenn hace falta respuesta a Acero (Agua/Fuego fuertes, Semilla Bruma, Bola Ferrea no basta). Cazador Shiny es fijo (no sustituible).
 - Hada-D37 (2-dic): VICTORIA (Johto). Combo D: Lazo Rosa + Tabla Duende (reliquia: el Hada activo ataca cada vez que se activa el rasgo) + Gafas Especiales + Zumo de Baya. Diancie 98% del dano.
 - Gym-D38 (2/3-dic): El diario rota a medianoche UTC (ahora Mono-Normal). Desafio de Gimnasios con Medalla Cascada (entrenadores con rasgos) es mucho mas duro: equipo Nv50 cae en mapa 7 ante Nv86-90. Diancie cae a menudo en nodos normales.
+- 3-dic: Megas ya desbloqueadas incluyen Altaria y Kangaskhan (Diancie 15/50, Mewtwo Y 17/50, Latias 12/50, Rayquaza 18/50). Nuevo objetivo: Kangaskhan aurora en el PC (solo cuenta si se gana la partida).
