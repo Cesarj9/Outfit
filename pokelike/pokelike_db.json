@@ -36832,6 +36832,43 @@
    "nivel_final": 89,
    "causa_derrota_si_confirmada": "Campeona Cynthia Nv135-140 (Garchomp, Milotic, Cresselia, Darkrai, Palkia, Giratina) vs equipo Nv89; cayeron 4 de 6",
    "aprendizaje": "Liga en Nv81 (mapas 1-8 con 2-3 entrenadores cada uno, 4o mapa sin MT aplicada a tiempo). La MT elegida con itempick queda en la BOLSA: hay que usarla con usetm.js + tmpick.js <Poke>. Gigaimpacto Kangaskhan (tutor mapa 6), Envite Igneo Talonflame. Talonflame cayo vs Flint. Faltan ~45 niveles para Cynthia: priorizar Huevo Suerte/Repartir Exp y rutas con mas entrenadores."
+  },
+  {
+   "run_id": "Normal-D55",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Kalos completada (Campeona Diantha)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Kecleon aurora CONSEGUIDO (+ Bouffalant aurora en nodo ?)",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Kecleon aurora",
+    "Bouffalant aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 5455,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Kangaskhan Nv100 aurora",
+    "Bouffalant aurora",
+    "Kecleon aurora",
+    "Flareon",
+    "Altaria",
+    "Swellow shiny"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Teralito Normal",
+    "Guardia Shiny",
+    "Banda Focus",
+    "Poke Flauta",
+    "Normastal Z"
+   ],
+   "nivel_final": 100,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Kecleon aurora en el intento 5455 (74 intentos). Bouffalant aurora en nodo ? del mapa 1. Eevee -> Flareon (se elige la evolucion: evopick.js) como cobertura Fuego con Envite Igneo y Carbon. Tutores: Kangaskhan Gigaimpacto (mapa 3), Bouffalant Gigaimpacto con Cola Plumbea. Rutas de 3-5 entrenadores por mapa + Centro: Liga en Nv90 (vs Nv81 en D54). Repartir Exp ayudo a igualar niveles. Normastal Z en gimnasio 8. Flareon abrio vs Wikstrom (Acero)."
   }
  ],
  "observaciones": [
