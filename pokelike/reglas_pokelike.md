@@ -275,3 +275,5 @@ Verificar todo en el PC real antes de usarlo.
 - D66 (victoria Liga Sinnoh vs Cynthia, Nv98): Puno Suerte + Poke Flauta + Teralito Normal escalan PS de forma enorme. Objetos usables (Caramelo Raro) desde la bolsa: clic en #item-bar y luego userow.js "<Poke>".
 
 - D67 (victoria Liga Sinnoh vs Cynthia, Nv96): con 6 reliquias la bolsa esta llena (Cazador Shiny fijo). Blanco (+35% a enemigos heridos) junto a Teralito/Cascabel/Banda Focus/Normastal Z gano todo. Para rechazar un legendario con equipo lleno: boton MANTENER EQUIPO.
+
+- D68 (victoria Liga Sinnoh vs Cynthia): Sentret aurora (intento 6451) + Happiny aurora de un nodo ? en mapa 4. No salio Normastal Z; Poke Flauta + Baya Atania + Arceus/Regigigas bastaron.

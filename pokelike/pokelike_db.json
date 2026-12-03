@@ -37174,6 +37174,26 @@
    "nivel_final": 96,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Bolsa de reliquias llena con 6 (Cazador Shiny no se puede sustituir). Teralito + Cascabel Alivio + Banda Focus + Normastal Z + Blanco bastan para ganar Sinnoh. Huevo Suerte en el segundo Pokemon fuerte + MT/tutor hasta Gigaimpacto. En pantalla de liberar legendario, MANTENER EQUIPO lo rechaza."
+  },
+  {
+   "run_id": "Normal-D68",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Sinnoh completada (Campeona Cynthia)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Sentret aurora CONSEGUIDO; extra: Happiny aurora (nodo ? mapa 4) CONSEGUIDO",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "['Sentret aurora', 'Happiny aurora', 'Regigigas', 'Arceus']",
+   "intentos_primer_nodo_confirmados": 6451,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Kangaskhan aurora (Gigaimpacto)', 'Arceus (Periscopio)', 'Regigigas (Restos)', 'Zangoose (Panuelo de Seda, Gigaimpacto)', 'Blissey aurora (Gafas Eleccion)', 'Furret aurora (Lupa)']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Normal', 'Zumo de Baya', 'Energia Potenciadora', 'Poke Flauta', 'Baya Atania']",
+   "nivel_final": 87,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Sin Normastal Z tambien se gana Sinnoh con Arceus+Regigigas+Poke Flauta. Los nodos ? pueden dar Pokemon aurora (Happiny); capturar con clickpoke.js y liberar uno no aurora. Tras victoria el PC marca aurora en la especie base (Sentret, Happiny)."
   }
  ],
  "observaciones": [
