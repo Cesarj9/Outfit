@@ -238,5 +238,5 @@ Verificar todo en el PC real antes de usarlo.
 - CORRECCIÓN de César (3-dic), objetivos por mapa en fase 2:
   1. Asegurar la aurora nueva (primer nodo).
   2. Después, subir de nivel y de ataque (MT, tutores, objetos de daño) al menos a 2 Pokémon fuertes (Mega-Kangaskhan + otro).
-  3. Reliquias centradas en aguante y daño. Normastal Z / Teralito Normal son súper importantes: cogerlos siempre.
+  3. Reliquias centradas en aguante y daño. Normastal Z es súper importante: cogerlo siempre.
   4. Mega-Kangaskhan lleva la Kangaskhanita: no ponerle otros objetos.
