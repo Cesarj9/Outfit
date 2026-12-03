@@ -36460,6 +36460,26 @@
    "nivel_final": 96,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Rufflet aurora en el intento 4876 (7 intentos). Ruta por entrenadores en todos los mapas; Polvo Estelar + Repartir Exp en mapas 4-7 y luego cambiados por Baya Jaboca y Resonancia. Legendarios Regigigas (mapa 7) y Arceus (mapa 8). Gigaimpacto a Kangaskhan y Ursaring por tutor. Voladores abren contra Fantasma/Lucha. Verdugo Kangaskhan 34k dano, 108 KO. No salio Normastal Z."
+  },
+  {
+   "run_id": "Normal-D43",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Hoenn completada (Campeon Steven)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Farfetch'd aurora CONSEGUIDO",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "[\"Farfetch'd aurora\"]",
+   "intentos_primer_nodo_confirmados": 4880,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Kangaskhan Nv97 aurora', 'Tauros Nv110', 'Regigigas', 'Meloetta', 'Staraptor', \"Farfetch'd aurora\"]",
+   "reliquias_finales": "['Cazador Shiny', 'Cebo Legendario', 'Teralito Normal', 'Cascabel Alivio', 'Normastal Z', 'Bola Ferrea', 'Pluma Impetu']",
+   "nivel_final": 110,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Farfetch'd aurora en el intento 4880 (4 intentos). Normastal Z en el mapa 4. MT y tutores: Gigaimpacto a Kangaskhan, Tauros y Snorlax. Huevo Suerte en Tauros (llego a Nv110). Cebo Legendario (amuleto, no ocupa hueco) en mapa 8. Regigigas y Meloetta legendarios. Liga en Nv87-99. Voladores abren contra Fantasma."
   }
  ],
  "observaciones": [
