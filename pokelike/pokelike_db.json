@@ -37054,6 +37054,26 @@
    "nivel_final": 88,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Arceus legendario en mapa 5 y Vidasfera (+50% dano Normal) muy fuertes; Gigaimpacto temprano por MT para Kangaskhan y tutor para Slaking. Liga Johto superada a Nv86 vs Nv135-140"
+  },
+  {
+   "run_id": "Normal-D62",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Johto completada (Campeon Lance)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Dunsparce aurora CONSEGUIDO",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "['Dunsparce aurora', 'Regigigas', 'Meloetta', 'Arceus']",
+   "intentos_primer_nodo_confirmados": 6125,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Kangaskhan Nv95 aurora', 'Regigigas (Cinta Experto)', 'Arceus (Panuelo de Seda)', 'Meloetta', 'Dunsparce aurora', 'Talonflame (Lupa, Envite Igneo)']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Normal', 'Vidasfera', 'Bola Ferrea', 'Puno Suerte', 'Normastal Z']",
+   "nivel_final": 95,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Tres legendarios Normal (Meloetta, Regigigas, Arceus) en mapas 6 y 8; liberar miembros debiles para cogerlos. Puno Suerte + Vidasfera + Normastal Z muy solidos. Objetos de miembros liberados vuelven a la bolsa: reequipar haciendo clic en #item-bar."
   }
  ],
  "observaciones": [

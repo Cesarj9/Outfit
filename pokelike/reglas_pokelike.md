@@ -263,3 +263,5 @@ Verificar todo en el PC real antes de usarlo.
 - D60 (derrota vs Steven, Nv97): la aurora Happiny aparece en el PC aunque se perdio la partida. Contra Hoenn/Steven hace falta Fuego + Tierra; sin Fuego quedaron Heatran y Jirachi intactos. Baya Atania (Normal) es buena reliquia de aguante.
 
 - D61 (victoria Liga Johto, Nv88): Vidasfera + Baya Atania + Normastal Z + Teralito Normal + Bola Ferrea fue combo suficiente contra Lance Nv135-140. Arceus aparece en nodo legendario: liberar al miembro mas debil para cogerlo.
+
+- D62 (victoria Liga Johto, Nv95): coger legendarios Normal (Meloetta, Regigigas, Arceus) liberando miembros debiles; el objeto del liberado vuelve a la bolsa y se reequipa (equip.js tras clic en el item de la bolsa).
