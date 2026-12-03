@@ -36480,6 +36480,26 @@
    "nivel_final": 110,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Farfetch'd aurora en el intento 4880 (4 intentos). Normastal Z en el mapa 4. MT y tutores: Gigaimpacto a Kangaskhan, Tauros y Snorlax. Huevo Suerte en Tauros (llego a Nv110). Cebo Legendario (amuleto, no ocupa hueco) en mapa 8. Regigigas y Meloetta legendarios. Liga en Nv87-99. Voladores abren contra Fantasma."
+  },
+  {
+   "run_id": "Normal-D44",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Kanto completada (Campeon Blue)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Skitty aurora CONSEGUIDO",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "['Skitty aurora']",
+   "intentos_primer_nodo_confirmados": 4908,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Kangaskhan Nv100 aurora', 'Arceus', 'Meloetta', 'Altaria', 'Dodrio', 'Delcatty aurora']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Normal', 'Brazal Recio', 'Cascabel Alivio', 'Puno Suerte', 'Normastal Z']",
+   "nivel_final": 100,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Skitty aurora en el intento 4908 (28 intentos). Piedra Lunar la evoluciono a Delcatty. Rutas de 5 entrenadores en mapas 4, 7 y 9; Liga en Nv87-90. Caramelo Raro y tutor (Gigaimpacto) para Kangaskhan. Normastal Z en el mapa 8. Altaria abrio contra Lucha/Fantasma/Dragon. Verdugo Kangaskhan 32.9k, 114 KO."
   }
  ],
  "observaciones": [
