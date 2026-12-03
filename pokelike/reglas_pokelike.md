@@ -261,3 +261,5 @@ Verificar todo en el PC real antes de usarlo.
 - Normal-D59 (3-dic): VICTORIA vs Cynthia con Hoothoot aurora (intento 5973). Si el servidor se reinicia con la oferta del primer nodo abierta, reload+resume conserva la oferta.
 
 - D60 (derrota vs Steven, Nv97): la aurora Happiny aparece en el PC aunque se perdio la partida. Contra Hoenn/Steven hace falta Fuego + Tierra; sin Fuego quedaron Heatran y Jirachi intactos. Baya Atania (Normal) es buena reliquia de aguante.
+
+- D61 (victoria Liga Johto, Nv88): Vidasfera + Baya Atania + Normastal Z + Teralito Normal + Bola Ferrea fue combo suficiente contra Lance Nv135-140. Arceus aparece en nodo legendario: liberar al miembro mas debil para cogerlo.

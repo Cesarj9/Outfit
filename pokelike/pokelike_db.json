@@ -37034,6 +37034,26 @@
    "nivel_final": 97,
    "causa_derrota_si_confirmada": "Steven Nv135-140 (Acero/Psiquico); cayeron 4 de 6, quedaron Heatran y Jirachi. Sin Fuego en el equipo",
    "aprendizaje": "Sin miembro Fuego y con solo un Tierra no se puede con Steven; priorizar Pyroar/Talonflame/Flareon. Ruta con 4 entrenadores + Centro por mapa subio de Nv49 a Nv91 antes de liga"
+  },
+  {
+   "run_id": "Normal-D61",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Johto completada (Campeon Lance)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Lickitung aurora CONSEGUIDO (evoluciono a Lickilicky)",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "['Lickitung aurora', 'Arceus']",
+   "intentos_primer_nodo_confirmados": 6106,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Kangaskhan Nv88 aurora', 'Slaking (Periscopio)', 'Arceus (Roca del Rey)', 'Diggersby (Arena Fina)', 'Staraptor', 'Lickilicky aurora (Panuelo de Seda)']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Normal', 'Bola Ferrea', 'Vidasfera', 'Baya Atania', 'Normastal Z']",
+   "nivel_final": 88,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Arceus legendario en mapa 5 y Vidasfera (+50% dano Normal) muy fuertes; Gigaimpacto temprano por MT para Kangaskhan y tutor para Slaking. Liga Johto superada a Nv86 vs Nv135-140"
   }
  ],
  "observaciones": [
