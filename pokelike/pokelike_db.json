@@ -36978,6 +36978,42 @@
    "nivel_final": 96,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Lillipup aurora en el intento 5884 (237 intentos). Primera victoria vs Cynthia (D54 perdio a Nv89): tutor temprano (Golpe Cuerpo mapa 1, Gigaimpacto mapa 3 para Kangaskhan; Gigaimpacto para Ursaring y, con MT, Slaking), Diggersby con Filo del Abismo, 4 entrenadores por mapa y Poke Flauta + Energia Potenciadora + Cascabel Alivio. Liga en Nv86. Normastal Z en gimnasio 6."
+  },
+  {
+   "run_id": "Normal-D59",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Normal",
+   "inicial": "Mega Kangaskhan aurora",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-03",
+   "mapa_actual": "Liga Sinnoh completada (Campeona Cynthia)",
+   "resultado": "victoria",
+   "objetivos": "Fase 2: aurora nueva en primer nodo - Hoothoot aurora CONSEGUIDO",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Hoothoot aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 5973,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Kangaskhan Nv93 aurora",
+    "Bouffalant",
+    "Exploud",
+    "Talonflame",
+    "Pyroar",
+    "Noctowl aurora"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Teralito Normal",
+    "Poke Flauta",
+    "Cascabel Alivio",
+    "Normastal Z",
+    "Gafas Especiales"
+   ],
+   "nivel_final": 93,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Hoothoot aurora en el intento 5973 (89 intentos). Reinicio del servidor con la pantalla del primer nodo abierta: tras reload+resume la oferta seguia igual y se pudo elegir. Gigaimpacto a Kangaskhan (mapa 2) y Bouffalant (mapa 3, Cinta Eleccion). Fletchling -> Talonflame (Envite Igneo, Huevo Suerte) y Pyroar (mapa 8) como Fuego. Liga en Nv79; Cynthia ganada a Nv87-91."
   }
  ],
  "observaciones": [

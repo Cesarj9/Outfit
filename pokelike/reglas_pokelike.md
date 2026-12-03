@@ -258,3 +258,4 @@ Verificar todo en el PC real antes de usarlo.
 - Normal-D56 (3-dic): VICTORIA vs Diantha con Audino aurora (intento 5535). Liga en Nv95 con rutas de 4-5 entrenadores. Cascabel Alivio (rasgos x2) muy fuerte con Teralito Normal. Diggersby shiny = cobertura Tierra.
 - Normal-D57 (3-dic): VICTORIA vs Lance (Johto) con Litleo aurora (intento 5647). Pyroar = Fuego con Gafas Eleccion. Liga en Nv85.
 - Normal-D58 (3-dic): VICTORIA vs Cynthia (Sinnoh) con Lillipup aurora (intento 5884). Claves: 3 atacantes con Gigaimpacto pronto (tutor/MT), Diggersby Tierra, combo Poke Flauta + Energia Potenciadora + Cascabel Alivio + Teralito Normal.
+- Normal-D59 (3-dic): VICTORIA vs Cynthia con Hoothoot aurora (intento 5973). Si el servidor se reinicia con la oferta del primer nodo abierta, reload+resume conserva la oferta.
