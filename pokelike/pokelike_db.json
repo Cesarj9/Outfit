@@ -37555,6 +37555,38 @@
    "nivel_final": 84,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Liga sin bajar de 100% de PS: Lente Recia + Gafas Especiales + Cascabel Alivio + legendarios Victini y Moltres. ERROR: hui de un nodo pokeball con Arcanine aurora y Pansear aurora (ahora ballchk.sh)"
+  },
+  {
+   "run_id": "Fuego-D84",
+   "modo": "Desafío diario Mono-Fuego",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": 3,
+   "resultado": "derrota",
+   "objetivos": "Aurora Darumaka (misión fuego aurora)",
+   "capturas_pendientes": [
+    "Darumaka aurora (no guardado)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 7703,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Darumaka Nv27",
+    "Litleo Nv26",
+    "Braixen Nv24",
+    "Charmeleon Nv17"
+   ],
+   "reliquias_finales": [
+    "Cazador Variocolor",
+    "Teralito Fuego",
+    "Garra Afilada",
+    "Brazal Recio"
+   ],
+   "nivel_final": 27,
+   "causa_derrota_si_confirmada": "Sabrina (Psíquico, Nv28-30) en mapa 3 con solo 4 Pokémon y Charmeleon Nv17 que caía en cada combate",
+   "aprendizaje": "Mapas 1-2 con pocos nodos de captura dejan el equipo corto; priorizar pokeballs para tener 6 antes del mapa 3 y no poner a Charmander delante si se queda atrás de nivel"
   }
  ],
  "observaciones": [
