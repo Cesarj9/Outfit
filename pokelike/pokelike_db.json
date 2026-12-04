@@ -37254,6 +37254,26 @@
    "nivel_final": 85,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Mono-Fuego: evitar Pescadores; Camerupt con Arena Fina/Metronomo cubre Electrico/Fuego; legendarios Heatran (mapa 7), Reshiram (mapa 8) y Ho-Oh (mapa 9) llevan la Liga Kalos. Reshiram abre contra jefes Agua. Charmander mega-evoluciona al llegar a Charizard (Nv36)."
+  },
+  {
+   "run_id": "Fuego-D72",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga Hoenn completada (Campeon Steven)",
+   "resultado": "victoria",
+   "objetivos": "Mision Fuego: Magby aurora (primer nodo, intento 6973) CONSEGUIDO",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "['Magby aurora', 'Tepig variocolor', 'Reshiram']",
+   "intentos_primer_nodo_confirmados": 6973,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Charizard Y aurora (Llamarada)', 'Magmortar aurora (Gafas Eleccion, Llamarada)', 'Reshiram (Casco Dentado)', 'Emboar variocolor (Chaleco Asalto)', 'Camerupt (Carbon)', 'Blaziken (Metronomo, A Bocajarro)']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Fuego', 'Cascabel Alivio', 'Poder Shiny', 'Banda Focus', 'Energia Potenciadora']",
+   "nivel_final": 76,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Mono-Fuego gana la Liga Hoenn (Steven Acero) a Nv76. Litwick (Fantasma) abre contra jefes Lucha; Blaziken/Emboar contra Siniestro/Hielo; Mega-Charizard Y (Volador) inmune a Tierra contra jefes Tierra. Mapa 2 con viejos puede dejar el equipo a 0 PS: ir con cuidado."
   }
  ],
  "observaciones": [
