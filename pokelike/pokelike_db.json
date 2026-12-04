@@ -37483,6 +37483,42 @@
    "nivel_final": 73,
    "causa_derrota_si_confirmada": "Desgaste en Alto Mando; llegué al Campeón (Metagross x3, Aggron, Nv135-138) solo con Ho-Oh a 113 PS",
    "aprendizaje": "Faltaron niveles (~Nv72 vs 135+) y curación; Centro solo antes del Alto Mando si hace falta. Priorizar más entrenadores/objetos en vez de Centros con equipo sano"
+  },
+  {
+   "run_id": "Fuego-D82",
+   "modo": "Desafío diario Mono-Fuego",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga de Johto - Campeón",
+   "resultado": "victoria",
+   "objetivos": "Aurora Torchic (misión fuego aurora) - GUARDADO",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Torchic aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 7552,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Charizard Y Nv91",
+    "Mega Blaziken Nv88",
+    "Darmanitan Nv88",
+    "Delphox Nv88",
+    "Reshiram Nv89",
+    "Volcanion Nv89"
+   ],
+   "reliquias_finales": [
+    "Cazador Variocolor",
+    "Teralito Fuego",
+    "Gafas Especiales",
+    "Pirostal Z",
+    "Cascabel Alivio",
+    "Lazo Destino"
+   ],
+   "nivel_final": 91,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Sin Centros innecesarios (regla de César): +niveles, Liga en Nv80+ y sin desgaste. Dos megas (Charizardita Y + Blazikenita), legendarios Volcanion y Reshiram. Gafas Especiales + Lazo Destino buen combo"
   }
  ],
  "observaciones": [

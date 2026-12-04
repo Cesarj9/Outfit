@@ -303,3 +303,4 @@ Verificar todo en el PC real antes de usarlo.
 - D80: tras aviso LOW HP, NO encadenar más nodos (los ? pueden ser entrenadores). Ir directo al Centro o parar a evaluar.
 
 - Centro (César, D81): ir al Centro SOLO antes del Alto Mando si el equipo puede no llegar al 100%, o si el equipo está mal de salud. Con el equipo sano, no gastar nodo en Centro: ir a entrenador/objeto.
+- D82 VICTORIA (Liga de Johto) con Torchic aurora (intento 7552). Ruta sin Centros con equipo sano -> Nv80+ en la Liga y llegada al Campeón con todo el equipo. Dos megas: Charizard Y + Blaziken.
