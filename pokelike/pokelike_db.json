@@ -37314,6 +37314,26 @@
    "nivel_final": 97,
    "causa_derrota_si_confirmada": "Campeon Lance (Dragon Nv135-140) barrio al equipo Nv87-97",
    "aprendizaje": "Liga Johto: Lance (Dragon) es muy duro para Mono-Fuego. Faltaron reliquias defensivas (Egida Legendaria) y un segundo legendario; Magcargo aurora fue un lastre. Priorizar Egida/reliquias de aguante en mapas 6-8 y mas legendarios."
+  },
+  {
+   "run_id": "Fuego-D75",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga Teselia completada (Campeon Alder)",
+   "resultado": "victoria",
+   "objetivos": "Mision Fuego: Slugma aurora (primer nodo, intento 7081) CONSEGUIDO",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "['Slugma aurora variocolor', 'Heatran', 'Volcanion']",
+   "intentos_primer_nodo_confirmados": 7081,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Blaziken (Blazikenita)', 'Mega Charizard Y aurora (Lanzallamas)', 'Volcanion (Restos)', 'Heatran (Cinta Experto)', 'Houndoom (Gafas Eleccion)', 'Magcargo aurora (Roca del Rey)']",
+   "reliquias_finales": "['Cazador Shiny', 'Cebo Legendario', 'Teralito Fuego', 'Tabla Llama', 'Cascabel Alivio', 'Pirostal Z', 'Lente Recia']",
+   "nivel_final": 87,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Mono-Fuego gana la Liga Teselia a Nv87. Tabla Llama + Cascabel Alivio + Lente Recia multiplican el rasgo Fuego T6 y compensan 40 niveles de diferencia. Dos megas a la vez (Charizard Y + Blaziken) permitidas. Cebo Legendario convierte capturas en legendarios."
   }
  ],
  "observaciones": [

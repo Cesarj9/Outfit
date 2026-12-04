@@ -289,3 +289,5 @@ Verificar todo en el PC real antes de usarlo.
 - Fuego-D73 (4-dic): VICTORIA Liga Sinnoh (Cynthia, Nv95) con Vulpix aurora variocolor (intento 7027). Coger legendarios Fuego del camino (Heatran mapa 5, Volcanion mapa 6); Volcanion abre contra jefes Agua/Tierra, Camerupt contra Flint, Heatran contra Lucian/Hada. Pirostal Z cogido en mapa 4.
 
 - Fuego-D74 (4-dic): DERROTA vs Campeon Lance (Liga Johto, Dragon Nv140) con Slugma aurora (intento 7035) -> aurora perdida. Mono-Fuego necesita reliquias de aguante (Egida Legendaria + legendarios) para el campeon; no saltar reliquias defensivas en mapas 7-8.
+
+- Fuego-D75 (4-dic): VICTORIA Liga Teselia (Nv87) con Slugma aurora (intento 7081). Combo de reliquias Tabla Llama + Cascabel Alivio + Lente Recia (potencia el rasgo Fuego) gana a jefes 40 niveles por encima. Se pueden llevar dos megas (Charizard Y + Blaziken).
