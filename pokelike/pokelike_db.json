@@ -37904,6 +37904,44 @@
    "nivel_final": 92,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Dos Megas (Charizard Y + Houndoom) y legendarios Ho-Oh y Heatran del mapa 5-6. Campeon Hoenn (Acero) facil para Fuego; Infernape Lucha util vs Siniestro/Dragon."
+  },
+  {
+   "run_id": "Fuego-D94",
+   "modo": "desafio_diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga (Kalos)",
+   "resultado": "victoria",
+   "objetivos": [
+    "Heatmor aurora"
+   ],
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Heatmor aurora (#631)"
+   ],
+   "intentos_primer_nodo_confirmados": 9012,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Blaziken Nv105",
+    "Mega Charizard Y Nv105",
+    "Typhlosion Nv105",
+    "Houndoom Nv105",
+    "Arcanine Nv105",
+    "Heatmor Nv105"
+   ],
+   "reliquias_finales": [
+    "Cazador Variocolor",
+    "Teralito Fuego",
+    "Tabla Llama",
+    "Pirostal Z",
+    "Bola Ferrea",
+    "Guardia Shiny"
+   ],
+   "nivel_final": 105,
+   "causa_derrota_si_confirmada": null,
+   "aprendizaje": "Misma receta que D92: 4-6 Pokemon pronto, todo por route.sh, Blaziken con Cinturon Negro + A Bocajarro de lider. Mision de auroras de Fuego completada."
   }
  ],
  "observaciones": [
