@@ -37294,6 +37294,26 @@
    "nivel_final": 95,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Mono-Fuego gana la Liga Sinnoh (Cynthia Nv140) a Nv95. Legendarios Fuego en mapas 5 (Heatran), 6 (Volcanion) y 8 (Victini): Volcanion abre contra Agua/Tierra, Camerupt contra Flint, Heatran contra Psiquico/Hada. Egida Legendaria + Escama Bella (6 tipos) muy buenas."
+  },
+  {
+   "run_id": "Fuego-D74",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga Johto: Campeon Lance (5/5)",
+   "resultado": "derrota",
+   "objetivos": "Mision Fuego: Slugma aurora (primer nodo, intento 7035) PERDIDO al caer contra Lance",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "[]",
+   "intentos_primer_nodo_confirmados": 7035,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Charizard Y aurora (Llamarada)', 'Mega Houndoom', 'Blaziken (Carbon)', 'Volcanion', 'Volcarona', 'Magcargo aurora (Metronomo)']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Fuego', 'Polvo Estelar', 'Energia Potenciadora', 'Baya Aranja', 'Disco Fuego']",
+   "nivel_final": 97,
+   "causa_derrota_si_confirmada": "Campeon Lance (Dragon Nv135-140) barrio al equipo Nv87-97",
+   "aprendizaje": "Liga Johto: Lance (Dragon) es muy duro para Mono-Fuego. Faltaron reliquias defensivas (Egida Legendaria) y un segundo legendario; Magcargo aurora fue un lastre. Priorizar Egida/reliquias de aguante en mapas 6-8 y mas legendarios."
   }
  ],
  "observaciones": [
