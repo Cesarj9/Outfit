@@ -37519,6 +37519,42 @@
    "nivel_final": 91,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Sin Centros innecesarios (regla de César): +niveles, Liga en Nv80+ y sin desgaste. Dos megas (Charizardita Y + Blazikenita), legendarios Volcanion y Reshiram. Gafas Especiales + Lazo Destino buen combo"
+  },
+  {
+   "run_id": "Fuego-D83",
+   "modo": "Desafío diario Mono-Fuego",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga - Campeón",
+   "resultado": "victoria",
+   "objetivos": "Aurora Numel (misión fuego aurora) - GUARDADO",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Numel aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 7648,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Charizard Y Nv83",
+    "Camerupt Nv84",
+    "Blaziken Nv84",
+    "Darmanitan Nv84",
+    "Victini Nv84",
+    "Moltres Nv84"
+   ],
+   "reliquias_finales": [
+    "Cazador Variocolor",
+    "Teralito Fuego",
+    "Lente Recia",
+    "Gafas Especiales",
+    "Pirostal Z",
+    "Cascabel Alivio"
+   ],
+   "nivel_final": 84,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Liga sin bajar de 100% de PS: Lente Recia + Gafas Especiales + Cascabel Alivio + legendarios Victini y Moltres. ERROR: hui de un nodo pokeball con Arcanine aurora y Pansear aurora (ahora ballchk.sh)"
   }
  ],
  "observaciones": [
