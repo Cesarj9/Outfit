@@ -307,3 +307,4 @@ Verificar todo en el PC real antes de usarlo.
 - D83: hui de un nodo de captura con Arcanine AURORA (linea Growlithe, falta) y Pansear aurora por encadenar listar+huir. REGLA: en nodos pokeball usar ballchk.sh flee (no huye si hay aurora); revisar siempre las auroras de nodos intermedios contra la lista de faltantes.
 - D83 VICTORIA con Numel aurora (intento 7648). Liga entera al 100% de PS con Lente Recia + Gafas Especiales + Cascabel Alivio.
 - D85: derrota ante Campeón Roca/Agua (Aerodactyl, Gyarados, Tyranitar...) con equipo solo Fuego. Llevar Camerupt/Volcanion o similar como cobertura.
+- D86: derrota ante Campeón con Nv73-77. Las victorias (D82, D83) fueron con Nv84-89: en mapas 7-9 priorizar entrenadores para llegar a Nv85+.

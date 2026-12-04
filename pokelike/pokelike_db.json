@@ -37623,6 +37623,43 @@
    "nivel_final": 86,
    "causa_derrota_si_confirmada": "Campeón Roca/Agua/Volador (Aerodactyl, Gyarados, Charizard, Tyranitar, Zapdos, Mewtwo Nv135-140) contra equipo 100% Fuego sin Tierra; el Alto Mando se pasó al 100% de PS",
    "aprendizaje": "Para el Campeón hace falta cobertura Tierra (Camerupt/Numel) o Fuego/Agua (Volcanion) y legendarios; no soltar la línea Numel/Camerupt"
+  },
+  {
+   "run_id": "Fuego-D86",
+   "modo": "Desafío diario Mono-Fuego",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga - Campeón 5/5",
+   "resultado": "derrota",
+   "objetivos": "Aurora Tepig (misión fuego aurora)",
+   "capturas_pendientes": [
+    "Tepig aurora (no guardado)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 7902,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Chandelure Nv77",
+    "Reshiram Nv76",
+    "Entei Nv74",
+    "Volcanion Nv74",
+    "Emboar Nv73",
+    "Mega Charizard Y Nv73"
+   ],
+   "reliquias_finales": [
+    "Cazador Variocolor",
+    "Amuleto Oval",
+    "Tabla Llama",
+    "Guardia Shiny",
+    "Banda Focus",
+    "Cascabel Alivio",
+    "Piedra Dura"
+   ],
+   "nivel_final": 77,
+   "causa_derrota_si_confirmada": "Campeón Nv135-140 (Garchomp, Milotic, Cresselia, Darkrai, Palkia, Giratina) con equipo Nv73-77",
+   "aprendizaje": "Las victorias llegaron con Nv84-89; mapa 8 por legendarios sin entrenadores dejó el equipo bajo. Priorizar entrenadores en mapas 7-9 para llegar a Nv85+"
   }
  ],
  "observaciones": [
