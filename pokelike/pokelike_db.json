@@ -37447,6 +37447,42 @@
    "nivel_final": 20,
    "causa_derrota_si_confirmada": "Tras LOW HP en n4_1 (científico) seguí a nodos ? sin pasar por Centro; n6_1 era Entrenador Guay Nv30 y el equipo entró a 0 PS",
    "aprendizaje": "Si route.sh para con LOW HP, ir SIEMPRE al Centro antes de cualquier otro nodo; no encadenar go.js tras LOW HP"
+  },
+  {
+   "run_id": "Fuego-D81",
+   "modo": "Desafío diario Mono-Fuego",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga - Campeón 5/5",
+   "resultado": "derrota",
+   "objetivos": "Aurora Heatmor (misión fuego aurora)",
+   "capturas_pendientes": [
+    "Heatmor aurora (no guardado)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 7399,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Charizard Y Nv72",
+    "Heatmor Nv72",
+    "Darmanitan Nv72",
+    "Volcarona Nv73",
+    "Emboar Nv72",
+    "Ho-Oh Nv73"
+   ],
+   "reliquias_finales": [
+    "Cazador Variocolor",
+    "Teralito Fuego",
+    "Tabla Llama",
+    "Pirostal Z",
+    "Cascabel Alivio",
+    "Piedra Dura"
+   ],
+   "nivel_final": 73,
+   "causa_derrota_si_confirmada": "Desgaste en Alto Mando; llegué al Campeón (Metagross x3, Aggron, Nv135-138) solo con Ho-Oh a 113 PS",
+   "aprendizaje": "Faltaron niveles (~Nv72 vs 135+) y curación; Centro solo antes del Alto Mando si hace falta. Priorizar más entrenadores/objetos en vez de Centros con equipo sano"
   }
  ],
  "observaciones": [
