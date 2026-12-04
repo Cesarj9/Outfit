@@ -37795,6 +37795,39 @@
    "nivel_final": 17,
    "causa_derrota_si_confirmada": "Combate salvaje forzado (Rotom Nv20) en un nodo ? del mapa 2, con Charmeleon ya tocado",
    "aprendizaje": "Un nodo ? puede ser combate salvaje que no se puede huir; con solo 3 Pokemon en mapa 2 conviene un 4o miembro y comprobar PS tras cada nodo."
+  },
+  {
+   "run_id": "Fuego-D91",
+   "modo": "desafio_diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "mapa 2",
+   "resultado": "derrota",
+   "objetivos": [
+    "Darumaka aurora"
+   ],
+   "capturas_pendientes": [
+    "Darumaka aurora (no guardado)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 8313,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Charmander Nv10",
+    "Darumaka Nv10",
+    "Cyndaquil Nv10",
+    "Tepig Nv10"
+   ],
+   "reliquias_finales": [
+    "Cazador Variocolor",
+    "Teralito Fuego",
+    "Baya Chilan"
+   ],
+   "nivel_final": 10,
+   "causa_derrota_si_confirmada": "Combate salvaje en nodo de hierba del mapa 2 contra Druddigon Nv15 (Dragon resiste Fuego)",
+   "aprendizaje": "Los nodos de hierba/? del mapa 2 pueden ser combates salvajes de mas nivel; ir por route.sh (no go.js con salida oculta) y preferir entrenadores/objetos."
   }
  ],
  "observaciones": [
