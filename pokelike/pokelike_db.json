@@ -37234,6 +37234,26 @@
    "nivel_final": 33,
    "causa_derrota_si_confirmada": "Pescador del mapa 5 con Kingdra/Gyarados/Mantine Nv51 (Agua) contra equipo Fuego Nv31-33",
    "aprendizaje": "En Mono-Fuego NUNCA entrar a nodos de Pescador (Agua, +2 niveles y muy por encima del equipo). Charmander no mega-evoluciona hasta Charizard (Nv36)."
+  },
+  {
+   "run_id": "Fuego-D71",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga Kalos completada (Campeona Diantha)",
+   "resultado": "victoria",
+   "objetivos": "Mision Fuego: Ponyta aurora (primer nodo, intento 6866) CONSEGUIDO",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "['Ponyta aurora', 'Heatran', 'Reshiram', 'Ho-Oh']",
+   "intentos_primer_nodo_confirmados": 6866,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Charizard Y aurora (Llamarada)', 'Ho-Oh (Roca del Rey)', 'Heatran (Carbon)', 'Emboar (Metronomo)', 'Rapidash aurora (Cinta Eleccion, Punio Fuego)', 'Reshiram (Lupa)']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Fuego', 'Baya Chilan', 'Tabla Llama', 'Disco Fuego', 'Pirostal Z']",
+   "nivel_final": 85,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Mono-Fuego: evitar Pescadores; Camerupt con Arena Fina/Metronomo cubre Electrico/Fuego; legendarios Heatran (mapa 7), Reshiram (mapa 8) y Ho-Oh (mapa 9) llevan la Liga Kalos. Reshiram abre contra jefes Agua. Charmander mega-evoluciona al llegar a Charizard (Nv36)."
   }
  ],
  "observaciones": [

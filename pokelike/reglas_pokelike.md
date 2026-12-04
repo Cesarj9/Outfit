@@ -281,3 +281,5 @@ Verificar todo en el PC real antes de usarlo.
 - D69 (victoria Liga Johto vs Lance, Nv78): Pidove aurora (intento 6740). Abrir con el Volador (Unfezant) contra Lucha. Normastal Z tras jefe mapa 6; Regigigas (mapa 8) y Arceus (mapa 9) llevaron la Liga.
 
 - Fuego-D70 (4-dic): DERROTA en mapa 5 contra un PESCADOR (Agua Nv51 vs Fuego Nv31). En Mono-Fuego evitar SIEMPRE nodos fisher; preferir excursionista/escupefuegos/bicho/Rocket. Numel aurora perdido.
+
+- Fuego-D71 (4-dic): VICTORIA Liga Kalos (Diantha, Nv85) con Ponyta aurora (intento 6866). Heatran/Reshiram/Ho-Oh capturados en mapas 7-9; Reshiram abre contra Agua; sin Pescadores. Pirostal Z salio tras jefe mapa 7.
