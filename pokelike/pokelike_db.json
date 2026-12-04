@@ -37866,6 +37866,44 @@
    "nivel_final": 103,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Equipo de 4 desde el mapa 2 (5 en mapa 3, 6 en mapa 4) y todos los nodos por route.sh: nunca bajo de PS. Blaziken con Metronomo + A Bocajarro en cabeza contra Agua/Tierra y Campeon Kalos."
+  },
+  {
+   "run_id": "Fuego-D93",
+   "modo": "desafio_diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga (Hoenn)",
+   "resultado": "victoria",
+   "objetivos": [
+    "Darumaka aurora"
+   ],
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Darumaka aurora (#554, evolucionado a Darmanitan)"
+   ],
+   "intentos_primer_nodo_confirmados": 8559,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Ho-Oh Nv92",
+    "Darmanitan Nv92",
+    "Mega Houndoom Nv92",
+    "Mega Charizard Y Nv92",
+    "Heatran Nv92",
+    "Infernape Nv82"
+   ],
+   "reliquias_finales": [
+    "Cazador Variocolor",
+    "Teralito Fuego",
+    "Banda Focus",
+    "Cascabel Alivio",
+    "Pirostal Z",
+    "Guardia Shiny"
+   ],
+   "nivel_final": 92,
+   "causa_derrota_si_confirmada": null,
+   "aprendizaje": "Dos Megas (Charizard Y + Houndoom) y legendarios Ho-Oh y Heatran del mapa 5-6. Campeon Hoenn (Acero) facil para Fuego; Infernape Lucha util vs Siniestro/Dragon."
   }
  ],
  "observaciones": [
