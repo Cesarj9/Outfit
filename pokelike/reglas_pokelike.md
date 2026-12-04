@@ -312,3 +312,4 @@ Verificar todo en el PC real antes de usarlo.
 - D89: derrota en mapa 2 ante Comefuegos (Vulpix Nv16) con Growlithe aurora y equipo Nv13. Con equipo pequeño en mapa 2, ir nodo a nodo revisando PS (no encadenar 3 entrenadores).
 - D90: derrota en mapa 2 por combate salvaje forzado (Rotom Nv20) en nodo ?, equipo de 3 Nv17. Con 3 Pokemon en mapa 2 llevar un 4o miembro y mirar PS tras cada nodo ? (no encadenar).
 - D91: derrota en mapa 2 por Druddigon salvaje Nv15 en nodo de hierba (equipo Nv10). REGLA: no usar go.js con salida oculta; todos los nodos por route.sh para ver combates y PS. En mapa 2 evitar hierba/? si hay alternativa de entrenador/objeto.
+- D92 VICTORIA (Liga de Kalos) con Growlithe aurora (intento 8374). Equipo de 4 en mapa 2, 6 en mapa 4, todos los nodos por route.sh, sin Centros -> Nv100+ en la Liga. Blaziken (Metronomo + A Bocajarro) de lider vs Agua/Roca. Faltan: Darumaka, Heatmor.

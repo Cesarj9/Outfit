@@ -37828,6 +37828,44 @@
    "nivel_final": 10,
    "causa_derrota_si_confirmada": "Combate salvaje en nodo de hierba del mapa 2 contra Druddigon Nv15 (Dragon resiste Fuego)",
    "aprendizaje": "Los nodos de hierba/? del mapa 2 pueden ser combates salvajes de mas nivel; ir por route.sh (no go.js con salida oculta) y preferir entrenadores/objetos."
+  },
+  {
+   "run_id": "Fuego-D92",
+   "modo": "desafio_diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga (Kalos)",
+   "resultado": "victoria",
+   "objetivos": [
+    "Growlithe aurora"
+   ],
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Growlithe aurora (#058, evolucionado a Arcanine)"
+   ],
+   "intentos_primer_nodo_confirmados": 8374,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Blaziken Nv100",
+    "Mega Charizard Y Nv100",
+    "Typhlosion Nv100",
+    "Pyroar Nv100",
+    "Arcanine Nv103",
+    "Darmanitan Nv100"
+   ],
+   "reliquias_finales": [
+    "Cazador Variocolor",
+    "Teralito Fuego",
+    "Tabla Llama",
+    "Brazal Recio",
+    "Cascabel Alivio",
+    "Pirostal Z"
+   ],
+   "nivel_final": 103,
+   "causa_derrota_si_confirmada": null,
+   "aprendizaje": "Equipo de 4 desde el mapa 2 (5 en mapa 3, 6 en mapa 4) y todos los nodos por route.sh: nunca bajo de PS. Blaziken con Metronomo + A Bocajarro en cabeza contra Agua/Tierra y Campeon Kalos."
   }
  ],
  "observaciones": [
