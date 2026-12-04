@@ -308,3 +308,4 @@ Verificar todo en el PC real antes de usarlo.
 - D83 VICTORIA con Numel aurora (intento 7648). Liga entera al 100% de PS con Lente Recia + Gafas Especiales + Cascabel Alivio.
 - D85: derrota ante Campeón Roca/Agua (Aerodactyl, Gyarados, Tyranitar...) con equipo solo Fuego. Llevar Camerupt/Volcanion o similar como cobertura.
 - D86: derrota ante Campeón con Nv73-77. Las victorias (D82, D83) fueron con Nv84-89: en mapas 7-9 priorizar entrenadores para llegar a Nv85+.
+- D88 VICTORIA (Liga de Teselia) con Tepig aurora (intento 8101). Sin pasar por Centros, solo entrenadores en mapas 6-9 -> Nv80-93. Metronomo en Emboar (Fuego/Lucha) da cobertura Lucha. Faltan: Growlithe, Darumaka, Heatmor.

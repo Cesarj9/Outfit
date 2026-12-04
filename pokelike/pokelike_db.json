@@ -37693,6 +37693,44 @@
    "nivel_final": 13,
    "causa_derrota_si_confirmada": "Whitney (Miltank Nv18, Munchlax Nv19) en mapa 2 con equipo Nv11-13 de capturas recientes",
    "aprendizaje": "Llenar el equipo con 3 pokeballs seguidas en el mapa 2 deja todo a Nv13; mejor 1-2 capturas y más entrenadores/grass para subir nivel antes del jefe"
+  },
+  {
+   "run_id": "Fuego-D88",
+   "modo": "desafio_diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga (Teselia)",
+   "resultado": "victoria",
+   "objetivos": [
+    "Tepig aurora"
+   ],
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Tepig aurora (#498, evolucionado a Emboar)"
+   ],
+   "intentos_primer_nodo_confirmados": 8101,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Charizard Y Nv93",
+    "Delphox Nv91",
+    "Pyroar Nv90",
+    "Victini Nv88",
+    "Arcanine Nv86",
+    "Emboar Nv80"
+   ],
+   "reliquias_finales": [
+    "Cazador Variocolor",
+    "Teralito Fuego",
+    "Guardia Shiny",
+    "Incienso Roca",
+    "Bola Ferrea",
+    "Baya Jaboca"
+   ],
+   "nivel_final": 93,
+   "causa_derrota_si_confirmada": null,
+   "aprendizaje": "Ruta por entrenadores sin Centros (equipo al 100%) llevo a Nv80-93 en la Liga; Emboar con Metronomo (Lucha) en 2a posicion vs Campeon Teselia."
   }
  ],
  "observaciones": [
