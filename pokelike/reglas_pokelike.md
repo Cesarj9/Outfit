@@ -299,3 +299,5 @@ Verificar todo en el PC real antes de usarlo.
 - Fuego-D78 (4-dic): DERROTA vs Campeon Alder (Teselia) a Nv82 con Tepig aurora (7345) y Torchic aurora -> perdidas. El Alto Mando no cura: priorizar reliquias de curacion/aguante y multiplicadores del rasgo Fuego antes de la liga.
 
 - Fuego-D79 (4-dic): DERROTA vs Campeona Diantha (Kalos) a Nv80 con Numel aurora (7355). ERROR: un bucle go+flee en nodos ? huyo de un Darmanitan AURORA (Darumaka faltante). Nunca encadenar flee a ciegas en nodos ?/grass: leer si es Aurora y si falta en known_aurora.
+
+- D80: tras aviso LOW HP, NO encadenar más nodos (los ? pueden ser entrenadores). Ir directo al Centro o parar a evaluar.
