@@ -37334,6 +37334,26 @@
    "nivel_final": 87,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Mono-Fuego gana la Liga Teselia a Nv87. Tabla Llama + Cascabel Alivio + Lente Recia multiplican el rasgo Fuego T6 y compensan 40 niveles de diferencia. Dos megas a la vez (Charizard Y + Blaziken) permitidas. Cebo Legendario convierte capturas en legendarios."
+  },
+  {
+   "run_id": "Fuego-D76",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Mapa 8 jefe (Archie, Agua Nv102-106)",
+   "resultado": "derrota",
+   "objetivos": "Mision Fuego: Numel aurora (primer nodo, intento 7108) PERDIDO",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "[]",
+   "intentos_primer_nodo_confirmados": 7108,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Charizard Y aurora', 'Camerupt aurora (Metronomo)', 'Blaziken', 'Emboar (Cinta Eleccion)', 'Darmanitan (Cascabel Concha)', 'Lampent (Carbon)']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Fuego', 'Llamasfera', 'Incienso Roca', 'Lente Recia', 'Pirostal Z']",
+   "nivel_final": 53,
+   "causa_derrota_si_confirmada": "Jefe mapa 8 Archie (Agua Nv102-106) barrio al equipo Nv52: 50 niveles de diferencia y sin legendarios ni cobertura Agua",
+   "aprendizaje": "Mapas sin entrenadores (mapa 3 solo capturas) dejan el equipo muy bajo. Sin legendarios (Volcanion/Heatran) ni Tabla Llama/Cascabel Alivio no se gana a jefes Agua 50 niveles por encima. Ir a por legendarios y reliquias que multiplican el rasgo Fuego."
   }
  ],
  "observaciones": [
