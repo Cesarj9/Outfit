@@ -37587,6 +37587,42 @@
    "nivel_final": 27,
    "causa_derrota_si_confirmada": "Sabrina (Psíquico, Nv28-30) en mapa 3 con solo 4 Pokémon y Charmeleon Nv17 que caía en cada combate",
    "aprendizaje": "Mapas 1-2 con pocos nodos de captura dejan el equipo corto; priorizar pokeballs para tener 6 antes del mapa 3 y no poner a Charmander delante si se queda atrás de nivel"
+  },
+  {
+   "run_id": "Fuego-D85",
+   "modo": "Desafío diario Mono-Fuego",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga - Campeón 5/5",
+   "resultado": "derrota",
+   "objetivos": "Aurora Tepig (misión fuego aurora)",
+   "capturas_pendientes": [
+    "Tepig aurora (no guardado)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 7714,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Charizard Y Nv86",
+    "Entei Nv85",
+    "Arcanine Nv81",
+    "Infernape Nv86",
+    "Mega Blaziken Nv86",
+    "Emboar Nv86"
+   ],
+   "reliquias_finales": [
+    "Cazador Variocolor",
+    "Tabla Llama",
+    "Gafas Especiales",
+    "Cascabel Alivio",
+    "Lente Recia",
+    "Piedra Dura"
+   ],
+   "nivel_final": 86,
+   "causa_derrota_si_confirmada": "Campeón Roca/Agua/Volador (Aerodactyl, Gyarados, Charizard, Tyranitar, Zapdos, Mewtwo Nv135-140) contra equipo 100% Fuego sin Tierra; el Alto Mando se pasó al 100% de PS",
+   "aprendizaje": "Para el Campeón hace falta cobertura Tierra (Camerupt/Numel) o Fuego/Agua (Volcanion) y legendarios; no soltar la línea Numel/Camerupt"
   }
  ],
  "observaciones": [

@@ -306,3 +306,4 @@ Verificar todo en el PC real antes de usarlo.
 - D82 VICTORIA (Liga de Johto) con Torchic aurora (intento 7552). Ruta sin Centros con equipo sano -> Nv80+ en la Liga y llegada al Campeón con todo el equipo. Dos megas: Charizard Y + Blaziken.
 - D83: hui de un nodo de captura con Arcanine AURORA (linea Growlithe, falta) y Pansear aurora por encadenar listar+huir. REGLA: en nodos pokeball usar ballchk.sh flee (no huye si hay aurora); revisar siempre las auroras de nodos intermedios contra la lista de faltantes.
 - D83 VICTORIA con Numel aurora (intento 7648). Liga entera al 100% de PS con Lente Recia + Gafas Especiales + Cascabel Alivio.
+- D85: derrota ante Campeón Roca/Agua (Aerodactyl, Gyarados, Tyranitar...) con equipo solo Fuego. Llevar Camerupt/Volcanion o similar como cobertura.
