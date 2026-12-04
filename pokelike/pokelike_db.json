@@ -37374,6 +37374,26 @@
    "nivel_final": 17,
    "causa_derrota_si_confirmada": "Escupefuego en mapa 2 dejo 2 KO y el Caballero (old-guy, Bibarel Nv20 etc.) remato al equipo Nv13-17 antes del Centro",
    "aprendizaje": "En mapa 2 NO encadenar escupefuego + old-guy sin Centro. Old-guy (Caballero) es peligroso en mapas tempranos. Si hay que elegir, ir por ruta sin Centro pero con entrenadores debiles, o no entrar a combates con el equipo debilitado."
+  },
+  {
+   "run_id": "Fuego-D78",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga Teselia: Campeon Alder (5/5)",
+   "resultado": "derrota",
+   "objetivos": "Mision Fuego: Tepig aurora (primer nodo, intento 7345) + Torchic aurora (mapa 2) PERDIDOS",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "[]",
+   "intentos_primer_nodo_confirmados": 7345,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Charizard Y aurora (Llamarada)', 'Reshiram (Gafas Eleccion)', 'Blaziken aurora (Panuelo Eleccion)', 'Emboar aurora (Chaleco Asalto)', 'Camerupt (Metronomo)', 'Heatran (Garra Rapida)']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Fuego', 'Raiz Grande', 'Tabla Fuerte', 'Baya Chilan', 'Tabla Cielo']",
+   "nivel_final": 82,
+   "causa_derrota_si_confirmada": "Campeon Alder (Nv135-140) con el equipo Nv79-82 ya desgastado por el Alto Mando (Heatran KO, resto a ~60% PS)",
+   "aprendizaje": "Las ligas no curan entre combates: el desgaste del Alto Mando decide el campeon. Hacen falta reliquias de curacion/aguante (Egida Legendaria, Baya Aranja) y que el rasgo Fuego se multiplique (Tabla Llama/Cascabel Alivio/Lente Recia); sin ellas se pierde contra el campeon aun llegando a Nv82."
   }
  ],
  "observaciones": [

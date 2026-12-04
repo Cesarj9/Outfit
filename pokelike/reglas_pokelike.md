@@ -295,3 +295,5 @@ Verificar todo en el PC real antes de usarlo.
 - Fuego-D76 (4-dic): DERROTA en mapa 8 vs Archie (Agua Nv106) con equipo Nv52 y Numel aurora (intento 7108) -> perdida. Sin legendarios ni Tabla Llama/Cascabel Alivio el nivel se queda corto; priorizar rutas con legendario y entrenadores.
 
 - Fuego-D77 (4-dic): DERROTA en mapa 2 (escupefuego + Caballero/old-guy sin pasar por Centro) con Growlithe aurora (intento 7135) -> perdida. No entrar en old-guy con miembros KO; en mapas 1-3 evitar old-guy y escupefuego seguidos.
+
+- Fuego-D78 (4-dic): DERROTA vs Campeon Alder (Teselia) a Nv82 con Tepig aurora (7345) y Torchic aurora -> perdidas. El Alto Mando no cura: priorizar reliquias de curacion/aguante y multiplicadores del rasgo Fuego antes de la liga.
