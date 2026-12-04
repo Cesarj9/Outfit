@@ -37214,6 +37214,26 @@
    "nivel_final": 78,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Liga Johto (Will, Koga, Bruno, Karen, Lance) ganada a Nv~75. Unfezant abre contra jefes Lucha (Bruno, rival mapa 4). Normastal Z salio tras el jefe del mapa 6. Legendarios en mapas 8 y 9 compensan la diferencia de nivel."
+  },
+  {
+   "run_id": "Fuego-D70",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Mapa 5 - Pescador (derrota)",
+   "resultado": "derrota",
+   "objetivos": "Mision Fuego: Numel aurora en primer nodo (intento 6864) PERDIDO por derrota",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "[]",
+   "intentos_primer_nodo_confirmados": 6864,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Charmeleon aurora Nv31', 'Braixen', 'Numel aurora', 'Arcanine (Lupa)', 'Combusken (Cinturon Negro, Onda Certera)', 'Pignite']",
+   "reliquias_finales": "['Cazador Shiny', 'Amuleto Oval', 'Teralito Fuego', 'Cinta Fuerte', 'Tabla Llama', 'Cascabel Alivio']",
+   "nivel_final": 33,
+   "causa_derrota_si_confirmada": "Pescador del mapa 5 con Kingdra/Gyarados/Mantine Nv51 (Agua) contra equipo Fuego Nv31-33",
+   "aprendizaje": "En Mono-Fuego NUNCA entrar a nodos de Pescador (Agua, +2 niveles y muy por encima del equipo). Charmander no mega-evoluciona hasta Charizard (Nv36)."
   }
  ],
  "observaciones": [

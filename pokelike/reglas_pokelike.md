@@ -279,3 +279,5 @@ Verificar todo en el PC real antes de usarlo.
 - D68 (victoria Liga Sinnoh vs Cynthia): Sentret aurora (intento 6451) + Happiny aurora de un nodo ? en mapa 4. No salio Normastal Z; Poke Flauta + Baya Atania + Arceus/Regigigas bastaron.
 
 - D69 (victoria Liga Johto vs Lance, Nv78): Pidove aurora (intento 6740). Abrir con el Volador (Unfezant) contra Lucha. Normastal Z tras jefe mapa 6; Regigigas (mapa 8) y Arceus (mapa 9) llevaron la Liga.
+
+- Fuego-D70 (4-dic): DERROTA en mapa 5 contra un PESCADOR (Agua Nv51 vs Fuego Nv31). En Mono-Fuego evitar SIEMPRE nodos fisher; preferir excursionista/escupefuegos/bicho/Rocket. Numel aurora perdido.
