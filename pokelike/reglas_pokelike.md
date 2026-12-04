@@ -297,3 +297,5 @@ Verificar todo en el PC real antes de usarlo.
 - Fuego-D77 (4-dic): DERROTA en mapa 2 (escupefuego + Caballero/old-guy sin pasar por Centro) con Growlithe aurora (intento 7135) -> perdida. No entrar en old-guy con miembros KO; en mapas 1-3 evitar old-guy y escupefuego seguidos.
 
 - Fuego-D78 (4-dic): DERROTA vs Campeon Alder (Teselia) a Nv82 con Tepig aurora (7345) y Torchic aurora -> perdidas. El Alto Mando no cura: priorizar reliquias de curacion/aguante y multiplicadores del rasgo Fuego antes de la liga.
+
+- Fuego-D79 (4-dic): DERROTA vs Campeona Diantha (Kalos) a Nv80 con Numel aurora (7355). ERROR: un bucle go+flee en nodos ? huyo de un Darmanitan AURORA (Darumaka faltante). Nunca encadenar flee a ciegas en nodos ?/grass: leer si es Aurora y si falta en known_aurora.

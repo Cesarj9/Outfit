@@ -37394,6 +37394,26 @@
    "nivel_final": 82,
    "causa_derrota_si_confirmada": "Campeon Alder (Nv135-140) con el equipo Nv79-82 ya desgastado por el Alto Mando (Heatran KO, resto a ~60% PS)",
    "aprendizaje": "Las ligas no curan entre combates: el desgaste del Alto Mando decide el campeon. Hacen falta reliquias de curacion/aguante (Egida Legendaria, Baya Aranja) y que el rasgo Fuego se multiplique (Tabla Llama/Cascabel Alivio/Lente Recia); sin ellas se pierde contra el campeon aun llegando a Nv82."
+  },
+  {
+   "run_id": "Fuego-D79",
+   "modo": "Desafio diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "Liga Kalos: Campeona Diantha (5/5)",
+   "resultado": "derrota",
+   "objetivos": "Mision Fuego: Numel aurora (primer nodo, intento 7355) PERDIDO; Darmanitan aurora (nodo ?) huido por error del agente",
+   "capturas_pendientes": "[]",
+   "capturas_registradas_pc": "[]",
+   "intentos_primer_nodo_confirmados": 7355,
+   "intentos_inciertos": 0,
+   "equipo_final": "['Mega Charizard Y aurora (Llamarada)', 'Reshiram (Huevo Suerte)', 'Ho-Oh', 'Volcanion (Agua Mistica)', 'Blaziken (Cascabel Concha)', 'Camerupt aurora (Metronomo)']",
+   "reliquias_finales": "['Cazador Shiny', 'Teralito Fuego', 'Banda Focus', 'Baya Aranja', 'Raiz Grande', 'Resonancia']",
+   "nivel_final": 80,
+   "causa_derrota_si_confirmada": "Desgaste del Alto Mando de Kalos (Siebold Agua tumbo a Volcanion, Blaziken y Ho-Oh); a Diantha se llego con 1 Pokemon sano",
+   "aprendizaje": "Tres ligas seguidas perdidas por desgaste del Alto Mando. Error del agente: un bucle de flee en nodos ? huyo de un Darmanitan AURORA (Darumaka faltante). Revisar SIEMPRE el texto de cada nodo ? antes de huir."
   }
  ],
  "observaciones": [
