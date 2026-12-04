@@ -37731,6 +37731,38 @@
    "nivel_final": 93,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Ruta por entrenadores sin Centros (equipo al 100%) llevo a Nv80-93 en la Liga; Emboar con Metronomo (Lucha) en 2a posicion vs Campeon Teselia."
+  },
+  {
+   "run_id": "Fuego-D89",
+   "modo": "desafio_diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "mapa 2",
+   "resultado": "derrota",
+   "objetivos": [
+    "Growlithe aurora"
+   ],
+   "capturas_pendientes": [
+    "Growlithe aurora (no guardado)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 8108,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Charmander Nv13",
+    "Growlithe Nv13",
+    "Fennekin Nv13"
+   ],
+   "reliquias_finales": [
+    "Cazador Variocolor",
+    "Teralito Fuego",
+    "Llamasfera"
+   ],
+   "nivel_final": 13,
+   "causa_derrota_si_confirmada": "Comefuegos (Vulpix Nv16) en mapa 2 tras encadenar entrenadores con equipo Nv13",
+   "aprendizaje": "En mapa 2 los Comefuegos (Fuego vs Fuego) alargan el combate; con 3 Pokemon Nv13 no encadenar entrenadores sin mirar PS."
   }
  ],
  "observaciones": [
