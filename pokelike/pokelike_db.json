@@ -37763,6 +37763,38 @@
    "nivel_final": 13,
    "causa_derrota_si_confirmada": "Comefuegos (Vulpix Nv16) en mapa 2 tras encadenar entrenadores con equipo Nv13",
    "aprendizaje": "En mapa 2 los Comefuegos (Fuego vs Fuego) alargan el combate; con 3 Pokemon Nv13 no encadenar entrenadores sin mirar PS."
+  },
+  {
+   "run_id": "Fuego-D90",
+   "modo": "desafio_diario",
+   "desafio_visible": "Mono-Fuego",
+   "inicial": "Charmander aurora (Charizardita Y)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-04",
+   "mapa_actual": "mapa 2",
+   "resultado": "derrota",
+   "objetivos": [
+    "Darumaka aurora"
+   ],
+   "capturas_pendientes": [
+    "Darumaka aurora (no guardado)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 8293,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Darumaka Nv17",
+    "Quilava Nv17",
+    "Charmeleon Nv17"
+   ],
+   "reliquias_finales": [
+    "Cazador Variocolor",
+    "Teralito Fuego",
+    "Bola Ferrea"
+   ],
+   "nivel_final": 17,
+   "causa_derrota_si_confirmada": "Combate salvaje forzado (Rotom Nv20) en un nodo ? del mapa 2, con Charmeleon ya tocado",
+   "aprendizaje": "Un nodo ? puede ser combate salvaje que no se puede huir; con solo 3 Pokemon en mapa 2 conviene un 4o miembro y comprobar PS tras cada nodo."
   }
  ],
  "observaciones": [
