@@ -293,3 +293,5 @@ Verificar todo en el PC real antes de usarlo.
 - Fuego-D75 (4-dic): VICTORIA Liga Teselia (Nv87) con Slugma aurora (intento 7081). Combo de reliquias Tabla Llama + Cascabel Alivio + Lente Recia (potencia el rasgo Fuego) gana a jefes 40 niveles por encima. Se pueden llevar dos megas (Charizard Y + Blaziken).
 
 - Fuego-D76 (4-dic): DERROTA en mapa 8 vs Archie (Agua Nv106) con equipo Nv52 y Numel aurora (intento 7108) -> perdida. Sin legendarios ni Tabla Llama/Cascabel Alivio el nivel se queda corto; priorizar rutas con legendario y entrenadores.
+
+- Fuego-D77 (4-dic): DERROTA en mapa 2 (escupefuego + Caballero/old-guy sin pasar por Centro) con Growlithe aurora (intento 7135) -> perdida. No entrar en old-guy con miembros KO; en mapas 1-3 evitar old-guy y escupefuego seguidos.
