@@ -1,10 +1,10 @@
 {
   "fecha": "2026-11-27",
   "version_juego": "v3.9",
-  "bloqueo": "El desafio diario cambio a Mono-Fuego (~23:54 UTC 3/12); Kangaskhan no es valido. Pausado a la espera de Cesar.",
+  "bloqueo": "",
   "modo_desafio": "Desafío diario Mono-Roca (César, 2026-11-26 noche)",
   "inicial": "Aron (Mega Aggron)",
-  "objetivo_actual": "3-dic: diario Mono-Normal con Swablu (Mega-Altaria); primer nodo sin limite hasta Kangaskhan aurora (ignorar otras); ganar la partida para que quede en el PC. Despues: siempre Mega-Kangaskhan aurora y aurora NUEVA obligatoria en el primer nodo sin limite.",
+  "objetivo_actual": "4-dic: diario Mono-Fuego con Charmander aurora (Mega-Charizard Y) + Teralito Fuego; mision: auroras de Fuego que faltan (Vulpix, Growlithe, Ponyta, Slugma, Magby, Torchic, Numel, Tepig, Darumaka, Heatmor). Primer nodo: aurora nueva sin limite. Ganar para guardar.",
   "objetivos_registrados_verificados_por_este_agente": [
     "Charmander aurora (PC+Pokédex)",
     "Tentacool aurora (PC+Pokédex)",
@@ -88,5 +88,9 @@
     "meta": 50,
     "fecha": "2026-11-29",
     "nota": "MVP = «Verdugo» del resumen (más daño total). Latias debe hacer más daño que nadie: delante en todo, Huevo Suerte/objetos para ella, compañeros débiles (sin legendarios atacantes). Dragon-16 ganada pero Verdugo Zygarde."
-  }
+  },
+  "auroras_nuevas_detectadas_4dic": [
+    "Torkoal",
+    "Girafarig"
+  ]
 }
