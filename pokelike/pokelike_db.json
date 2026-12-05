@@ -38485,6 +38485,42 @@
    "nivel_final": 96,
    "causa_derrota_si_confirmada": "Campeona Cynthia (Nv135-140): el equipo llegó agotado del Alto Mando y no le hizo ningún daño.",
    "aprendizaje": "Las victorias (A8, A10, A12) llegaron con Kyogre Nv101+ y con Brazal Firme o un combo de curación por turno (Zumo de Baya + Gafas Especiales/Baya Aslac). Sin Brazal Firme ni daño suficiente, el desgaste del Alto Mando deja al equipo sin PS para la Campeona."
+  },
+  {
+   "run_id": "Agua-A16",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga completada",
+   "resultado": "victoria",
+   "objetivos": "Aurora Alomomola + Kyogre MVP (8/50)",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Alomomola aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 10064,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Lanturn",
+    "Kyogre",
+    "Slowbro",
+    "Kingdra",
+    "Alomomola",
+    "Whiscash"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Banda Focus",
+    "Tubérculo",
+    "Roca Suave",
+    "Raíz Grande",
+    "Banda Atadura"
+   ],
+   "nivel_final": 96,
+   "causa_derrota_si_confirmada": null,
+   "aprendizaje": "Tubérculo+Raíz Grande+Restos dieron sostenibilidad; Kyogre Verdugo 117 KO, 39.5k daño."
   }
  ],
  "observaciones": [

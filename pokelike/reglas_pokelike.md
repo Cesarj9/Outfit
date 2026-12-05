@@ -338,3 +338,4 @@ Verificar todo en el PC real antes de usarlo.
 - Agua-A13 (2026-12-05): derrota ante el Campeón Blue (Nv135-140 vs Kyogre Nv102). Wailmer aurora perdido. Faltó nivel (sin Huevo Suerte) y un Tierra contra Zapdos.
 - Agua-A14 (2026-12-05): derrota ante Cynthia (Kyogre Nv93). Clamperl aurora perdido. Falta nivel; en los mapas 7-9 priorizar entrenadores.
 - Agua-A15 (2026-12-05): derrota ante Cynthia (Kyogre Nv96). Alomomola + Seel aurora perdidos. Patrón: con Kyogre por debajo de Nv100 y sin Brazal Firme, el Alto Mando nos deja sin PS para la Campeona.
+- Agua-A16: VICTORIA. Aurora Alomomola guardada. Kyogre Verdugo (8/50). Curación por turno (Tubérculo, Raíz Grande, Restos) clave.
