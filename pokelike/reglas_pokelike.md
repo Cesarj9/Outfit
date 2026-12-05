@@ -351,3 +351,4 @@ Verificar todo en el PC real antes de usarlo.
 - Agua-A26: VICTORIA. Aurora Remoraid guardada. Kyogre Verdugo (14/50). Liga Teselia con Kyogre Nv79; Roca Suave + Banda Atadura + Hidrostal Z.
 - Agua-A27: VICTORIA. Aurora Qwilfish guardada. Kyogre Verdugo (15/50). Liga Johto con Kyogre Nv91; Brazal Firme + Perla Grande + Hidrostal Z + Porcehelado.
 - Agua-A28: DERROTA ante Norman (mapa 5). Aurora Seel perdida. Kyogre Nv32 sin Caramelos, ruta sin Centro tras LOW HP.
+- Agua-A29: DERROTA ante Científico Nv52 (mapa 5). Aurora Seel perdida. Equipo Nv33 sin Huevo Suerte; no encadenar entrenadores en mapa 5 con equipo bajo.

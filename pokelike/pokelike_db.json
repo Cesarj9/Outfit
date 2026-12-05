@@ -38954,6 +38954,42 @@
    "nivel_final": 34,
    "causa_derrota_si_confirmada": "Jefe mapa 5 Norman (Slaking x2 Nv55-56) con 4 Pokémon debilitados: el mapa 5 no tenía Centro accesible tras LOW HP y Kyogre seguía Nv32",
    "aprendizaje": "Kyogre sin Surf/Origin Pulse hasta el mapa 4 y sin Caramelos quedó bajo de nivel. Si aparece LOW HP en el mapa 5, elegir desde el inicio una ruta que pase por el Centro (n7_1)."
+  },
+  {
+   "run_id": "Agua-A29",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Mapa 5 (entrenador Científico)",
+   "resultado": "derrota",
+   "objetivos": "Aurora Seel + Kyogre MVP",
+   "capturas_pendientes": [
+    "Seel aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 10871,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Seel",
+    "Gyarados",
+    "Palpitoad",
+    "Floatzel",
+    "Lanturn"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Gema Agua",
+    "Brazal Recio",
+    "Banda Atadura",
+    "Baya Aranja",
+    "Piedra Dura"
+   ],
+   "nivel_final": 34,
+   "causa_derrota_si_confirmada": "Entrenador Científico Nv52 (Gengar, Electivire, Garbodor) en el mapa 5 con el equipo Nv31-34 tras encadenar tres entrenadores sin curar",
+   "aprendizaje": "Sin Huevo Suerte el equipo llega al mapa 5 con Nv~33 y los entrenadores de ese mapa son Nv52: en el mapa 5 con equipo bajo, priorizar objetos/hierba y el Centro antes que encadenar entrenadores."
   }
  ],
  "observaciones": [
