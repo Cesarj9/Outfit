@@ -38238,6 +38238,40 @@
    "nivel_final": 121,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Reliquias de Agua (Tubérculo, Tabla Linfa, Hidrostal Z) + Brazal Firme (doble ataque) + Baya Zidra = equipo siempre al 100% en el Alto Mando. Huevo Suerte + 2 Caramelos llevaron a Kyogre a Nv111 antes de la Liga. Orden por tipo automático (Hielo: Lanturn; Dragón: Walrein; Eléctrico: Gastrodon)."
+  },
+  {
+   "run_id": "Agua-A9",
+   "modo": "Desafío diario Mono-Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "v3.9+",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga (Campeón)",
+   "resultado": "derrota",
+   "objetivos": "Kyogre Primigenio (MVP 5/50); aurora Agua primer nodo",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 9563,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre Nv112",
+    "Walrein Nv98",
+    "Empoleon Nv96",
+    "Starmie Nv95",
+    "Swampert Nv96",
+    "Quagsire Nv95 (Wooper aurora, perdido)"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Gema Agua",
+    "Incienso Acua",
+    "Hidrostal Z",
+    "Brazal Firme",
+    "Tubérculo"
+   ],
+   "nivel_final": 112,
+   "causa_derrota_si_confirmada": "Campeona Cynthia (Nv135-140): Palkia y Giratina quedaron en pie; equipo sin curación entre combates.",
+   "aprendizaje": "Sin Baya Zidra/Tabla Linfa no hay curación suficiente para la Liga. El Agua Mística no se equipó (clic fallido en la bolsa). Bug del bucle: el regex de rival cogía 'AGUA T4' de nuestro equipo; usar solo 'RIVAL ...'."
   }
  ],
  "observaciones": [
