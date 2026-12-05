@@ -38882,6 +38882,42 @@
    "nivel_final": 89,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Liga de Teselia (sin Dragón en Alto Mando) ganada con Kyogre Nv79 + Agua Mística. Catálogo Rotom permitió elegir Agua Fresca. Roca Suave + Banda Atadura + Hidrostal Z otra vez decisivas. 14/50."
+  },
+  {
+   "run_id": "Agua-A27",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga completada (Johto)",
+   "resultado": "victoria",
+   "objetivos": "Aurora Qwilfish + Kyogre MVP",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Qwilfish aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 10725,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Qwilfish",
+    "Swampert",
+    "Lanturn",
+    "Palkia",
+    "Walrein"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Perla Grande",
+    "Brazal Firme",
+    "Garra Garfio",
+    "Hidrostal Z",
+    "Porcehelado"
+   ],
+   "nivel_final": 101,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Huevo Suerte en mapa 5 + Caramelos: Kyogre Nv91 en Liga Johto. Brazal Firme (doble golpe) + Perla Grande/Hidrostal Z/Porcehelado propagan bajadas. Kyogre aprendió Surf y Origin Pulse por tutor tarde (mapas 4-5). 15/50."
   }
  ],
  "observaciones": [
