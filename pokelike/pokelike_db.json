@@ -38201,6 +38201,43 @@
    "nivel_final": 106,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Alto Mando jugado con César: Lanturn delante contra Hielo, Walrein (Rayo Hielo) delante contra Drake y Kyogre delante contra el Campeón Steven. Llegar a la Liga en Nv95+ con cobertura Hielo/Eléctrico/Tierra fue la clave. Barboach aurora salió en una Pokéball del mapa 3. Kyogre Verdugo 82.387 daño/142 KO."
+  },
+  {
+   "run_id": "Agua-A8",
+   "modo": "Desafío diario Mono-Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "v3.9+ (versión nueva)",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga (completada)",
+   "resultado": "victoria",
+   "objetivos": "Kyogre Primigenio (MVP 5/50); aurora Agua primer nodo",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Shellos aurora",
+    "Feebas shiny (Milotic)"
+   ],
+   "intentos_primer_nodo_confirmados": 9393,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre Nv121",
+    "Gastrodon Nv101",
+    "Whiscash Nv100",
+    "Lanturn Nv101",
+    "Milotic Nv101",
+    "Walrein Nv99"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Tubérculo",
+    "Tabla Linfa",
+    "Hidrostal Z",
+    "Brazal Firme",
+    "Baya Zidra"
+   ],
+   "nivel_final": 121,
+   "causa_derrota_si_confirmada": null,
+   "aprendizaje": "Reliquias de Agua (Tubérculo, Tabla Linfa, Hidrostal Z) + Brazal Firme (doble ataque) + Baya Zidra = equipo siempre al 100% en el Alto Mando. Huevo Suerte + 2 Caramelos llevaron a Kyogre a Nv111 antes de la Liga. Orden por tipo automático (Hielo: Lanturn; Dragón: Walrein; Eléctrico: Gastrodon)."
   }
  ],
  "observaciones": [
