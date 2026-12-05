@@ -347,3 +347,4 @@ Verificar todo en el PC real antes de usarlo.
 - Agua-A22: VICTORIA. Aurora Spheal guardada. Kyogre Verdugo (11/50). Hielo para Dragón + Zumo de Baya/Servicio Raro/Gafas Especiales.
 - Agua-A23: DERROTA en mapa 7 (Barry Nv90). Aurora Piplup perdida. Equipo Nv68-71, sin Huevo Suerte.
 - Agua-A24: VICTORIA. Auroras Wooper y Mudkip guardadas. Kyogre Verdugo (12/50). Palkia legendario + Hidrostal Z/Geostal Z/Porcehelado/Roca Lluvia.
+- Agua-A25: VICTORIA. Aurora Panpour guardada. Kyogre Verdugo (13/50). Huevo Suerte temprano, Kyogre Nv93 en Liga Kalos; Roca Suave + Banda Atadura.

@@ -38810,6 +38810,42 @@
    "nivel_final": 80,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Victoria con Kyogre Nv70 al entrar a la Liga: reliquias de bajada de stats (Hidrostal Z + Geostal Z + Porcehelado + Roca Lluvia) escalan muchísimo. Kyogre Verdugo 69.231 daño, 110 KO. 12/50."
+  },
+  {
+   "run_id": "Agua-A25",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga completada (Kalos)",
+   "resultado": "victoria",
+   "objetivos": "Aurora Panpour + Kyogre MVP",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Panpour aurora (Simipour)"
+   ],
+   "intentos_primer_nodo_confirmados": 10628,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Lapras",
+    "Cloyster",
+    "Volcanion",
+    "Simipour",
+    "Swampert"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Roca Suave",
+    "Banda Focus",
+    "Banda Atadura",
+    "Hidrostal Z",
+    "Baya Chilan"
+   ],
+   "nivel_final": 103,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Huevo Suerte en mapa 2 + 5 Caramelos Raros: Kyogre Nv93 a la Liga. Roca Suave + Banda Atadura + Hidrostal Z inmovilizan rivales. Lapras con Metrónomo y Cloyster con Antiderretir cubren Dragón. 13/50."
   }
  ],
  "observaciones": [
