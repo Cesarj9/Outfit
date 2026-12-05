@@ -38164,6 +38164,43 @@
    "nivel_final": 85,
    "causa_derrota_si_confirmada": "Alto Mando 3 (Acero: Aegislash/Klefki/Scizor/Aggron/Heatran Nv118-122); el equipo llegó a ese combate ya muy dañado tras el Alto Mando 2 (Agua)",
    "aprendizaje": "Nv81 antes de la Liga (en A2 era Nv93). Sin curación entre combates del Alto Mando, el desgaste acumulado nos tumba. Hace falta curación (Tubérculo/Baya Zidra/Cascabel Concha en varios) y más nivel."
+  },
+  {
+   "run_id": "Agua-A7",
+   "modo": "Desafío diario Mono-Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "v3.9+ (versión nueva)",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga (completada)",
+   "resultado": "victoria",
+   "objetivos": "Kyogre Primigenio (MVP 4/50); auroras Agua",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Corphish aurora",
+    "Barboach aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 9288,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre Nv105",
+    "Quagsire Nv106",
+    "Whiscash Nv105",
+    "Lanturn Nv106",
+    "Walrein Nv105",
+    "Crawdaunt Nv106"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Gema Agua",
+    "Baya Chilan",
+    "Disco Tierra",
+    "Hidrostal Z",
+    "Incienso Marino"
+   ],
+   "nivel_final": 106,
+   "causa_derrota_si_confirmada": null,
+   "aprendizaje": "Alto Mando jugado con César: Lanturn delante contra Hielo, Walrein (Rayo Hielo) delante contra Drake y Kyogre delante contra el Campeón Steven. Llegar a la Liga en Nv95+ con cobertura Hielo/Eléctrico/Tierra fue la clave. Barboach aurora salió en una Pokéball del mapa 3. Kyogre Verdugo 82.387 daño/142 KO."
   }
  ],
  "observaciones": [

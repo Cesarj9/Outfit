@@ -328,3 +328,4 @@ Verificar todo en el PC real antes de usarlo.
 - Agua-A4 (2026-12-05): derrota en el Alto Mando 2 con Nv75. Poliwag aurora perdido. Con nivel bajo se pierde: hacer más combates contra entrenadores; no darle Cola Plúmbea a Kyogre.
 - Agua-A5 (2026-12-05): derrota en el Alto Mando 3 con Nv96. Basculin aurora perdido. Priorizar Incienso Acua/Marino y curación (Tubérculo + Baya Zidra), como en A2.
 - Agua-A6 (2026-12-05): derrota en el Alto Mando 3 (Acero) con Nv85. Clamperl aurora perdido. El HP se arrastra entre combates del Alto Mando: priorizar curación y nivel (Nv90+).
+- Agua-A7 (2026-12-05): victoria jugando el Alto Mando con César. Corphish + Barboach aurora. Kyogre Primigenio 4/50. Clave: Nv95+, cobertura Hielo/Eléctrico/Tierra y cambiar el orden en cada combate del Alto Mando.
