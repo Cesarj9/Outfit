@@ -38521,6 +38521,42 @@
    "nivel_final": 96,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Tubérculo+Raíz Grande+Restos dieron sostenibilidad; Kyogre Verdugo 117 KO, 39.5k daño."
+  },
+  {
+   "run_id": "Agua-A17",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga (Campeón Diantha)",
+   "resultado": "derrota",
+   "objetivos": "Aurora Poliwag + Kyogre MVP",
+   "capturas_pendientes": [
+    "Poliwag aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 10066,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Manaphy",
+    "Greninja",
+    "Empoleon",
+    "Lanturn",
+    "Politoed"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Tabla Linfa",
+    "Raíz Grande",
+    "Gafas Especiales",
+    "Porcehelado",
+    "Brazal Recio"
+   ],
+   "nivel_final": 99,
+   "causa_derrota_si_confirmada": "Campeona Diantha Nv135-140; Xerneas intacto, equipo Nv96-99 sin curación suficiente",
+   "aprendizaje": "Kyogre llegó a la liga Nv91: insuficiente. Priorizar caramelos/Huevo Suerte en Kyogre y rutas de entrenadores; buscar Brazal Firme."
   }
  ],
  "observaciones": [
