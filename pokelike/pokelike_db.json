@@ -39096,6 +39096,43 @@
    "nivel_final": 116,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Ruta por entrenadores en todos los mapas + Surf/Origin Pulse por tutor temprano + Huevo Suerte en mapa 3 = Kyogre Nv116 y Verdugo (44.306 daño, 142 KO). Error: liberé a Dewgong (Seel aurora del primer nodo) para capturar Poliwhirl aurora, y la aurora de Seel no se guardó: no liberar nunca la aurora del primer nodo."
+  },
+  {
+   "run_id": "Gym-A33",
+   "modo": "Desafío de Gimnasios",
+   "desafio_visible": "Gimnasios (diario rotó a Mono-Eléctrico)",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga de Johto: Campeón Lance",
+   "resultado": "derrota",
+   "objetivos": "Aurora Petilil + Kyogre MVP",
+   "capturas_pendientes": [
+    "Petilil aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11238,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Lilligant",
+    "Wailord",
+    "Giratina",
+    "Latias",
+    "Typhlosion"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Cebo Legendario",
+    "Gema Agua",
+    "Gafas Especiales",
+    "Tabla Linfa",
+    "Hidrostal Z",
+    "Raíz Grande"
+   ],
+   "nivel_final": 90,
+   "causa_derrota_si_confirmada": "Campeón Lance (Dragón Nv135-140, con Kyurem/Zekrom/Rayquaza) con Kyogre Nv90 y resto Nv88; Alto Mando 4/4 ganado",
+   "aprendizaje": "En Gimnasios hubo pocos caramelos/Huevo Suerte; el mapa 8-9 tuvo pocos entrenadores. Para el Campeón hace falta Kyogre >=100 y control (Roca Suave, Brazal Firme) y un Hielo/Hada contra Dragón."
   }
  ],
  "observaciones": [

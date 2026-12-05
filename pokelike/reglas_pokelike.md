@@ -355,3 +355,4 @@ Verificar todo en el PC real antes de usarlo.
 - Agua-A30: DERROTA ante Campeón Steven (Hoenn). Aurora Poliwag perdida. Kyogre Nv78 al entrar; sin Caramelos ni Roca Suave/Banda Atadura.
 - Agua-A31: DERROTA ante Chuck (mapa 3). Aurora Poliwag perdida. Equipo Nv15: rutas sin entrenadores ni tutor; equilibrar exp en mapas 1-3.
 - Agua-A32: VICTORIA, Kyogre Verdugo Nv116 (16/50). Aurora Poliwag guardada; aurora Seel perdida al liberar Dewgong (no liberar la aurora del primer nodo). Ruta con entrenadores en cada mapa.
+- Gym-A33 (diario rotó a Eléctrico, Gimnasios normal): DERROTA ante el Campeón Lance (Dragón Nv140). Alto Mando 4/4 ganado; Kyogre Nv90. Aurora Petilil perdida. Falta nivel/Huevo Suerte y respuesta a Dragón.
