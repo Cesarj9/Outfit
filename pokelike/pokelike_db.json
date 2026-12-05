@@ -38272,6 +38272,45 @@
    "nivel_final": 112,
    "causa_derrota_si_confirmada": "Campeona Cynthia (Nv135-140): Palkia y Giratina quedaron en pie; equipo sin curación entre combates.",
    "aprendizaje": "Sin Baya Zidra/Tabla Linfa no hay curación suficiente para la Liga. El Agua Mística no se equipó (clic fallido en la bolsa). Bug del bucle: el regex de rival cogía 'AGUA T4' de nuestro equipo; usar solo 'RIVAL ...'."
+  },
+  {
+   "run_id": "Agua-A10",
+   "modo": "Desafío diario Mono-Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "v3.9+",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga (completada)",
+   "resultado": "victoria",
+   "objetivos": "Kyogre Primigenio (MVP 6/50); aurora Agua primer nodo",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Buizel aurora (Floatzel)",
+    "Floatzel shiny",
+    "Panpour shiny (Simipour)",
+    "Alomomola shiny"
+   ],
+   "intentos_primer_nodo_confirmados": 9579,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre Nv105",
+    "Floatzel",
+    "Kingdra",
+    "Floatzel shiny",
+    "Simipour shiny",
+    "Alomomola shiny"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Brazal Firme",
+    "Porcehelado",
+    "Hidrostal Z",
+    "Guardia Shiny",
+    "Raíz Grande"
+   ],
+   "nivel_final": 105,
+   "causa_derrota_si_confirmada": null,
+   "aprendizaje": "Victoria con Kyogre MVP (138 KO). Guardia Shiny + Raíz Grande + Brazal Firme funcionan. ERROR: Piplup aurora del primer nodo evolucionó a Empoleon y lo solté por un Floatzel shiny; NO soltar nunca un Pokémon cuyo origen sea aurora (revisar la marca aurora antes de rel2)."
   }
  ],
  "observaciones": [
