@@ -329,3 +329,4 @@ Verificar todo en el PC real antes de usarlo.
 - Agua-A5 (2026-12-05): derrota en el Alto Mando 3 con Nv96. Basculin aurora perdido. Priorizar Incienso Acua/Marino y curación (Tubérculo + Baya Zidra), como en A2.
 - Agua-A6 (2026-12-05): derrota en el Alto Mando 3 (Acero) con Nv85. Clamperl aurora perdido. El HP se arrastra entre combates del Alto Mando: priorizar curación y nivel (Nv90+).
 - Agua-A7 (2026-12-05): victoria jugando el Alto Mando con César. Corphish + Barboach aurora. Kyogre Primigenio 4/50. Clave: Nv95+, cobertura Hielo/Eléctrico/Tierra y cambiar el orden en cada combate del Alto Mando.
+- César (2026-12-05, tras A7): seguir solo sin detenerse. Ir al Centro solo si hace falta. Priorizar reliquias de Agua (Incienso Acua/Marino, Hidrostal Z, Porcehelado, Agua Fresca, Perla Grande, Roca Lluvia…). Excepción: si llego al Alto Mando con un Blastoise aurora (Squirtle aurora evolucionado), PARAR y esperar a César para jugarlo juntos. Solo en ese caso.
