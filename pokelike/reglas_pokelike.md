@@ -324,3 +324,4 @@ Verificar todo en el PC real antes de usarlo.
 - Kyogre siempre delante con los objetos de daño para que sea el Verdugo.
 - Agua-A1 (5-dic): VICTORIA (Kalos), Kyogre Verdugo -> Primigenio 2/50. Luvdisc aurora (intento 9032). Receta: MT+tutor Origin Pulse temprano, Agua Mistica, no dar objetos de dano a los demas, Incienso Roca + Nerviosfera + Lente Recia. Ludicolo delante solo vs jefe Agua (Kyogre rival).
 - Agua-A2 (2026-12-05): victoria, Lapras aurora (9127 intentos), Kyogre Verdugo → Primigenio 3/50. Contra el rival Kyogre del mapa 8, Lanturn delante.
+- Agua-A3 (2026-12-05): derrota ante el Campeón Alder (dragones/Reshiram Nv135-140). Buizel aurora perdido. Coger Brazal Recio/daño y llevar cobertura Hielo/Eléctrico.

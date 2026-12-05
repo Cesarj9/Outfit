@@ -38018,6 +38018,43 @@
    "nivel_final": 103,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Jefe mapa 8 (rival Kyogre Agua/Tierra): Lanturn delante funcionó sin Ludicolo. Mapa 9 por entrenadores dejó al equipo Nv93 al 100%. Kyogre Verdugo 62.851 daño/145 KO."
+  },
+  {
+   "run_id": "Agua-A3",
+   "modo": "Desafío diario Mono-Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga - Campeón",
+   "resultado": "derrota",
+   "objetivos": "Kyogre Primigenio; aurora Agua primer nodo (Buizel)",
+   "capturas_pendientes": [
+    "Buizel aurora (perdido)",
+    "Seadra shiny (perdido)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 9131,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre Nv100",
+    "Quagsire Nv97",
+    "Kabutops Nv97",
+    "Greninja Nv97",
+    "Floatzel Nv97",
+    "Kingdra Nv98"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Gema Agua",
+    "Poder Legendario",
+    "Blanco",
+    "Cascabel Alivio",
+    "Gafas Especiales"
+   ],
+   "nivel_final": 100,
+   "causa_derrota_si_confirmada": "Campeón Alder (Volcarona/Hydreigon/Haxorus/Terrakion/Landorus/Reshiram Nv135-140, muchos resisten Agua); equipo Nv97-100 sin tipos de cobertura",
+   "aprendizaje": "Sin TM ni Agua Mística para Kyogre y salté Brazal Recio dos veces. Coger Brazal Recio y objetos de daño; llevar cobertura (Eléctrico/Hielo) contra dragones del Campeón."
   }
  ],
  "observaciones": [
