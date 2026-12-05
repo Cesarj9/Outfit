@@ -37942,6 +37942,46 @@
    "nivel_final": 105,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Misma receta que D92: 4-6 Pokemon pronto, todo por route.sh, Blaziken con Cinturon Negro + A Bocajarro de lider. Mision de auroras de Fuego completada."
+  },
+  {
+   "run_id": "Agua-A1",
+   "modo": "desafio_diario",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre (Gema Agua)",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga (Kalos)",
+   "resultado": "victoria",
+   "objetivos": [
+    "Luvdisc aurora",
+    "Kyogre MVP"
+   ],
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Luvdisc aurora (#370)",
+    "Corphish shiny (#341)"
+   ],
+   "intentos_primer_nodo_confirmados": 9032,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre Nv88",
+    "Ludicolo Nv88",
+    "Lanturn Nv88",
+    "Empoleon Nv88",
+    "Crawdaunt Nv88",
+    "Luvdisc Nv88"
+   ],
+   "reliquias_finales": [
+    "Cazador Variocolor",
+    "Incienso Roca",
+    "Guardia Shiny",
+    "Cascabel Alivio",
+    "Nerviosfera",
+    "Lente Recia"
+   ],
+   "nivel_final": 88,
+   "causa_derrota_si_confirmada": null,
+   "aprendizaje": "Kyogre Verdugo (70.638 dano, 133 KO): MT + tutor Origin Pulse en mapa 1, Agua Mistica, Incienso Roca + Nerviosfera + Lente Recia. Ludicolo delante solo contra el jefe Agua del mapa 8. Kyogre Primigenio 2/50."
   }
  ],
  "observaciones": [

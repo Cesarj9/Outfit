@@ -322,3 +322,4 @@ Verificar todo en el PC real antes de usarlo.
 - Primer nodo: aurora NUEVA siempre hasta completar las auroras de Agua no legendarias; luego 20 intentos de aurora nueva y después cualquier shiny/aurora.
 - Auroras de Agua que faltan (PC 5-dic): Alomomola, Barboach, Basculin, Buizel, Clamperl, Corphish, Feebas, Finneon, Lapras, Luvdisc, Magikarp, Mudkip, Panpour, Piplup, Poliwag, Qwilfish, Remoraid, Seel, Shellder, Shellos, Spheal, Squirtle, Wailmer, Wooper.
 - Kyogre siempre delante con los objetos de daño para que sea el Verdugo.
+- Agua-A1 (5-dic): VICTORIA (Kalos), Kyogre Verdugo -> Primigenio 2/50. Luvdisc aurora (intento 9032). Receta: MT+tutor Origin Pulse temprano, Agua Mistica, no dar objetos de dano a los demas, Incienso Roca + Nerviosfera + Lente Recia. Ludicolo delante solo vs jefe Agua (Kyogre rival).
