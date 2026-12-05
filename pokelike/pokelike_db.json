@@ -38629,6 +38629,42 @@
    "nivel_final": 99,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Baya Enigma+Tabla Linfa+Tubérculo (curación por bajadas) y Banda Atadura sostienen al equipo; Kyogre Nv89 en liga bastó. Verdugo 117 KO."
+  },
+  {
+   "run_id": "Agua-A20",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga (Campeón Blue)",
+   "resultado": "derrota",
+   "objetivos": "Aurora Poliwag + Kyogre MVP",
+   "capturas_pendientes": [
+    "Poliwag aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 10413,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Suicune",
+    "Keldeo",
+    "Lanturn",
+    "Whiscash",
+    "Politoed"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Baya Zidra",
+    "Tabla Linfa",
+    "Porcehelado",
+    "Hidrostal Z",
+    "Baya Enigma"
+   ],
+   "nivel_final": 87,
+   "causa_derrota_si_confirmada": "Campeón Blue Nv135-140; Kyogre entró a la liga Nv79, 4 rivales con vida",
+   "aprendizaje": "Pocos entrenadores en mapas 6-9 y Huevo Suerte tardío (mapa 5): Kyogre Nv79 en liga es insuficiente. Las victorias llegan con Kyogre ≥89 y curación por bajadas (Tubérculo)."
   }
  ],
  "observaciones": [
