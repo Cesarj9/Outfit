@@ -327,3 +327,4 @@ Verificar todo en el PC real antes de usarlo.
 - Agua-A3 (2026-12-05): derrota ante el Campeón Alder (dragones/Reshiram Nv135-140). Buizel aurora perdido. Coger Brazal Recio/daño y llevar cobertura Hielo/Eléctrico.
 - Agua-A4 (2026-12-05): derrota en el Alto Mando 2 con Nv75. Poliwag aurora perdido. Con nivel bajo se pierde: hacer más combates contra entrenadores; no darle Cola Plúmbea a Kyogre.
 - Agua-A5 (2026-12-05): derrota en el Alto Mando 3 con Nv96. Basculin aurora perdido. Priorizar Incienso Acua/Marino y curación (Tubérculo + Baya Zidra), como en A2.
+- Agua-A6 (2026-12-05): derrota en el Alto Mando 3 (Acero) con Nv85. Clamperl aurora perdido. El HP se arrastra entre combates del Alto Mando: priorizar curación y nivel (Nv90+).

@@ -38128,6 +38128,42 @@
    "nivel_final": 96,
    "causa_derrota_si_confirmada": "Alto Mando 3 (Infernape Fuego/Lucha Nv118) tras el Alto Mando 2 (Tierra)",
    "aprendizaje": "El nivel fue bueno (Nv92 antes de la Liga), pero perdimos igual. A2 ganó con Incienso Acua + Incienso Marino (potencian el rasgo Agua) y Tubérculo/Baya Zidra para curarse. Hay que priorizar los inciensos Agua y la curación sobre Poder/Guardia."
+  },
+  {
+   "run_id": "Agua-A6",
+   "modo": "Desafío diario Mono-Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "v3.9 (aviso de versión nueva a mitad de partida; recargado)",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga - Alto Mando 3",
+   "resultado": "derrota",
+   "objetivos": "Kyogre Primigenio; aurora Agua primer nodo (Clamperl)",
+   "capturas_pendientes": [
+    "Clamperl aurora (perdido)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 9245,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre Nv85",
+    "Slowbro Nv85",
+    "Empoleon Nv85",
+    "Dewgong Nv85",
+    "Gorebyss Nv85",
+    "Swanna Nv85"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Gema Agua",
+    "Agua Fresca",
+    "Porcehelado",
+    "Cascabel Alivio",
+    "Brazal Recio"
+   ],
+   "nivel_final": 85,
+   "causa_derrota_si_confirmada": "Alto Mando 3 (Acero: Aegislash/Klefki/Scizor/Aggron/Heatran Nv118-122); el equipo llegó a ese combate ya muy dañado tras el Alto Mando 2 (Agua)",
+   "aprendizaje": "Nv81 antes de la Liga (en A2 era Nv93). Sin curación entre combates del Alto Mando, el desgaste acumulado nos tumba. Hace falta curación (Tubérculo/Baya Zidra/Cascabel Concha en varios) y más nivel."
   }
  ],
  "observaciones": [
