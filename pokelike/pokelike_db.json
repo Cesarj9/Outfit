@@ -38701,6 +38701,42 @@
    "nivel_final": 97,
    "causa_derrota_si_confirmada": "Alto Mando Drasna (Dragón Nv124-128): Garchomp y Druddigon con vida; sin Hada ni Hielo",
    "aprendizaje": "Llevar un Hada (Azumarill) para el miembro Dragón del Alto Mando; faltó curación por bajadas (Tubérculo/Tabla Linfa/Baya Enigma)."
+  },
+  {
+   "run_id": "Agua-A22",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga completada",
+   "resultado": "victoria",
+   "objetivos": "Aurora Spheal + Kyogre MVP (11/50)",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Spheal aurora (Walrein)"
+   ],
+   "intentos_primer_nodo_confirmados": 10425,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Walrein",
+    "Milotic",
+    "Starmie",
+    "Cloyster",
+    "Whiscash"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Gafas Especiales",
+    "Servicio Raro",
+    "Tabla Linfa",
+    "Porcehelado",
+    "Zumo de Baya"
+   ],
+   "nivel_final": 102,
+   "causa_derrota_si_confirmada": null,
+   "aprendizaje": "Tres caramelos + Huevo Suerte: Kyogre Nv92 en liga. Hielo (Walrein, Cloyster) cubre Dragón. Sinergia Gafas Especiales+Servicio Raro+Zumo de Baya (curación por mejoras) y Tabla Linfa+Porcehelado."
   }
  ],
  "observaciones": [
