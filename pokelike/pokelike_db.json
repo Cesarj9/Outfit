@@ -38737,6 +38737,42 @@
    "nivel_final": 102,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Tres caramelos + Huevo Suerte: Kyogre Nv92 en liga. Hielo (Walrein, Cloyster) cubre Dragón. Sinergia Gafas Especiales+Servicio Raro+Zumo de Baya (curación por mejoras) y Tabla Linfa+Porcehelado."
+  },
+  {
+   "run_id": "Agua-A23",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Mapa 7 (jefe Barry)",
+   "resultado": "derrota",
+   "objetivos": "Aurora Piplup + Kyogre MVP",
+   "capturas_pendientes": [
+    "Piplup aurora (Empoleon, perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 10444,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Lapras",
+    "Kingdra",
+    "Empoleon",
+    "Kingler",
+    "Whiscash"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Tubérculo",
+    "Servicio Raro",
+    "Toxiestrella",
+    "Hidrostal Z",
+    "Baya Chilan"
+   ],
+   "nivel_final": 71,
+   "causa_derrota_si_confirmada": "Jefe mapa 7 Barry Nv86-90 (Weavile, Garchomp) con equipo Nv68-71; sin legendarios extra ni Huevo Suerte",
+   "aprendizaje": "Sin Huevo Suerte ni legendarios de apoyo el equipo llega corto al mapa 7. Priorizar Huevo Suerte y rutas con más entrenadores en mapas 4-6."
   }
  ],
  "observaciones": [

@@ -345,3 +345,4 @@ Verificar todo en el PC real antes de usarlo.
 - Agua-A20: DERROTA ante Blue (Nv140). Aurora Poliwag perdida otra vez. Kyogre Nv79 en liga: insuficiente.
 - Agua-A21: DERROTA ante Drasna (Alto Mando Dragón). Aurora Piplup perdida. Sin Hada para Dragón.
 - Agua-A22: VICTORIA. Aurora Spheal guardada. Kyogre Verdugo (11/50). Hielo para Dragón + Zumo de Baya/Servicio Raro/Gafas Especiales.
+- Agua-A23: DERROTA en mapa 7 (Barry Nv90). Aurora Piplup perdida. Equipo Nv68-71, sin Huevo Suerte.
