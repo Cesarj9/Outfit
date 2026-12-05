@@ -38990,6 +38990,42 @@
    "nivel_final": 34,
    "causa_derrota_si_confirmada": "Entrenador Científico Nv52 (Gengar, Electivire, Garbodor) en el mapa 5 con el equipo Nv31-34 tras encadenar tres entrenadores sin curar",
    "aprendizaje": "Sin Huevo Suerte el equipo llega al mapa 5 con Nv~33 y los entrenadores de ese mapa son Nv52: en el mapa 5 con equipo bajo, priorizar objetos/hierba y el Centro antes que encadenar entrenadores."
+  },
+  {
+   "run_id": "Agua-A30",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Campeón Steven (Liga Hoenn)",
+   "resultado": "derrota",
+   "objetivos": "Aurora Poliwag + Kyogre MVP",
+   "capturas_pendientes": [
+    "Poliwag aurora (Politoed, perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 10907,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Politoed",
+    "Palkia",
+    "Feraligatr",
+    "Mega Blastoise",
+    "Volcanion"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Agua Fresca",
+    "Hidrostal Z",
+    "Incienso Marino",
+    "Toxiestrella",
+    "Baya Chilan"
+   ],
+   "nivel_final": 86,
+   "causa_derrota_si_confirmada": "Campeón Steven Nv135-140 (Metagross x3, Aggron, Heatran, Jirachi) con Kyogre Nv78-86",
+   "aprendizaje": "Kyogre <90 pierde contra el Campeón Nv140. Faltaron Caramelos Raros y reliquias de control (Roca Suave/Banda Atadura). Pasó las 4 del Alto Mando de Hoenn."
   }
  ],
  "observaciones": [
