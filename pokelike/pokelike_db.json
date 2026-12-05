@@ -38383,6 +38383,40 @@
    "nivel_final": 101,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Liga sin problemas gracias a la curación: Zumo de Baya + Gafas Especiales + Baya Aslac (mejoras que curan cada turno) + Tabla Linfa + Incienso Marino. Kyogre MVP con 110 KO."
+  },
+  {
+   "run_id": "Agua-A13",
+   "modo": "Desafío diario Mono-Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "v3.9+",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga (Campeón)",
+   "resultado": "derrota",
+   "objetivos": "Kyogre Primigenio (MVP 7/50); aurora Agua primer nodo",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 9848,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre Nv102",
+    "Gyarados Nv102",
+    "Empoleon Nv102",
+    "Starmie Nv102",
+    "Jellicent Nv102",
+    "Wailord Nv102 (Wailmer aurora, perdido)"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Incienso Marino",
+    "Resonancia",
+    "Brazal Firme",
+    "Zumo de Baya",
+    "Baya Aslac"
+   ],
+   "nivel_final": 102,
+   "causa_derrota_si_confirmada": "Campeón Blue (Nv135-140): Zapdos (Eléctrico) y Mewtwo quedaron en pie. Sin Tipo Tierra contra Zapdos.",
+   "aprendizaje": "Nv102 es poco para el Campeón; faltó Huevo Suerte y caramelos. Sin Tierra no hay respuesta a Eléctrico. Elegir rutas con objetos (Huevo Suerte, caramelos) en los mapas 5-7 y llevar un Tierra (Whiscash/Quagsire/Swampert)."
   }
  ],
  "observaciones": [

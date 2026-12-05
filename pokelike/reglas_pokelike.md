@@ -335,3 +335,4 @@ Verificar todo en el PC real antes de usarlo.
 - Agua-A10 (2026-12-05): victoria, Kyogre MVP (138 KO). Kyogre Primigenio 6/50. Buizel aurora guardado. Piplup aurora PERDIDO: lo solté ya evolucionado a Empoleon. Regla: antes de soltar, comprobar que no sea aurora.
 - Agua-A11 (2026-12-05): derrota en el Alto Mando 4/5 (Drake). Feebas aurora perdido. Sin reliquias de curación el equipo no aguanta; priorizar curación.
 - Agua-A12 (2026-12-05): victoria, Kyogre MVP (110 KO). Kyogre Primigenio 7/50. Basculin aurora guardado. Combo de curación: Zumo de Baya + Gafas Especiales + Baya Aslac + Tabla Linfa + Incienso Marino.
+- Agua-A13 (2026-12-05): derrota ante el Campeón Blue (Nv135-140 vs Kyogre Nv102). Wailmer aurora perdido. Faltó nivel (sin Huevo Suerte) y un Tierra contra Zapdos.
