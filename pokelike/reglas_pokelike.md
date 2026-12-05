@@ -343,3 +343,4 @@ Verificar todo en el PC real antes de usarlo.
 - Agua-A18: VICTORIA. Aurora Clamperl guardada. Kyogre Verdugo (9/50), Nv96 en liga gracias a Huevo Suerte temprano.
 - Agua-A19: VICTORIA. Aurora Feebas guardada. Kyogre Verdugo (10/50). Sinergia bajadas+curación (Baya Enigma, Tabla Linfa, Tubérculo, Banda Atadura).
 - Agua-A20: DERROTA ante Blue (Nv140). Aurora Poliwag perdida otra vez. Kyogre Nv79 en liga: insuficiente.
+- Agua-A21: DERROTA ante Drasna (Alto Mando Dragón). Aurora Piplup perdida. Sin Hada para Dragón.

@@ -38665,6 +38665,42 @@
    "nivel_final": 87,
    "causa_derrota_si_confirmada": "Campeón Blue Nv135-140; Kyogre entró a la liga Nv79, 4 rivales con vida",
    "aprendizaje": "Pocos entrenadores en mapas 6-9 y Huevo Suerte tardío (mapa 5): Kyogre Nv79 en liga es insuficiente. Las victorias llegan con Kyogre ≥89 y curación por bajadas (Tubérculo)."
+  },
+  {
+   "run_id": "Agua-A21",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga (Alto Mando 4/5 Drasna)",
+   "resultado": "derrota",
+   "objetivos": "Aurora Piplup + Kyogre MVP",
+   "capturas_pendientes": [
+    "Piplup aurora (Empoleon, perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 10421,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Suicune",
+    "Empoleon",
+    "Feraligatr",
+    "Swampert",
+    "Ludicolo"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Cascabel Alivio",
+    "Incienso Marino",
+    "Baya Zidra",
+    "Poder Legendario",
+    "Banda Focus"
+   ],
+   "nivel_final": 97,
+   "causa_derrota_si_confirmada": "Alto Mando Drasna (Dragón Nv124-128): Garchomp y Druddigon con vida; sin Hada ni Hielo",
+   "aprendizaje": "Llevar un Hada (Azumarill) para el miembro Dragón del Alto Mando; faltó curación por bajadas (Tubérculo/Tabla Linfa/Baya Enigma)."
   }
  ],
  "observaciones": [
