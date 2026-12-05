@@ -38846,6 +38846,42 @@
    "nivel_final": 103,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Huevo Suerte en mapa 2 + 5 Caramelos Raros: Kyogre Nv93 a la Liga. Roca Suave + Banda Atadura + Hidrostal Z inmovilizan rivales. Lapras con Metrónomo y Cloyster con Antiderretir cubren Dragón. 13/50."
+  },
+  {
+   "run_id": "Agua-A26",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga completada (Teselia)",
+   "resultado": "victoria",
+   "objetivos": "Aurora Remoraid + Kyogre MVP",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Remoraid aurora (Octillery)"
+   ],
+   "intentos_primer_nodo_confirmados": 10716,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Octillery",
+    "Greninja",
+    "Cloyster",
+    "Starmie",
+    "Volcanion"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Agua Fresca",
+    "Incienso Marino",
+    "Hidrostal Z",
+    "Roca Suave",
+    "Banda Atadura"
+   ],
+   "nivel_final": 89,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Liga de Teselia (sin Dragón en Alto Mando) ganada con Kyogre Nv79 + Agua Mística. Catálogo Rotom permitió elegir Agua Fresca. Roca Suave + Banda Atadura + Hidrostal Z otra vez decisivas. 14/50."
   }
  ],
  "observaciones": [
