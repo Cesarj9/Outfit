@@ -39026,6 +39026,40 @@
    "nivel_final": 86,
    "causa_derrota_si_confirmada": "Campeón Steven Nv135-140 (Metagross x3, Aggron, Heatran, Jirachi) con Kyogre Nv78-86",
    "aprendizaje": "Kyogre <90 pierde contra el Campeón Nv140. Faltaron Caramelos Raros y reliquias de control (Roca Suave/Banda Atadura). Pasó las 4 del Alto Mando de Hoenn."
+  },
+  {
+   "run_id": "Agua-A31",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Mapa 3 (jefe Chuck)",
+   "resultado": "derrota",
+   "objetivos": "Aurora Poliwag + Kyogre MVP",
+   "capturas_pendientes": [
+    "Poliwag aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11167,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Poliwag",
+    "Buizel",
+    "Spheal",
+    "Staryu",
+    "Piplup"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Gema Agua",
+    "Roca Lluvia",
+    "Garra Garfio"
+   ],
+   "nivel_final": 16,
+   "causa_derrota_si_confirmada": "Jefe mapa 3 Chuck (Lucha Nv28-30) con equipo Nv15-16: rutas de los mapas 1-3 casi sin entrenadores (objetos y capturas), Kyogre solo con Burbuja",
+   "aprendizaje": "Equilibrar ruta: al menos 2-3 entrenadores por mapa en mapas 1-3 y un tutor para Surf antes del mapa 3. No ir solo por objetos/capturas."
   }
  ],
  "observaciones": [
