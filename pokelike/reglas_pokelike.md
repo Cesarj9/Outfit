@@ -315,3 +315,10 @@ Verificar todo en el PC real antes de usarlo.
 - D92 VICTORIA (Liga de Kalos) con Growlithe aurora (intento 8374). Equipo de 4 en mapa 2, 6 en mapa 4, todos los nodos por route.sh, sin Centros -> Nv100+ en la Liga. Blaziken (Metronomo + A Bocajarro) de lider vs Agua/Roca. Faltan: Darumaka, Heatmor.
 - D93 VICTORIA (Liga de Hoenn) con Darumaka aurora (intento 8559). Legendarios Ho-Oh y Heatran sustituyen a los mas flojos; Mega Houndoom como segunda Mega. Falta solo Heatmor.
 - D94 VICTORIA (Liga de Kalos) con Heatmor aurora (intento 9012). MISION FUEGO COMPLETADA: todas las auroras de Fuego del primer nodo guardadas (Vulpix, Ponyta, Slugma, Magby, Torchic, Numel, Tepig, Growlithe, Darumaka, Heatmor).
+
+**Agua / Kyogre Primigenio (César 2026-12-05)**
+- Meta: Kyogre Primigenio = 50 victorias con Kyogre MVP (Verdugo). Estado inicial: 1/50.
+- Desafío diario Mono-Agua con Kyogre de inicial + reliquia Gema Agua (opciones: Agua Fresca, Gema Agua, Perla Grande). Scripts: startwater.sh, waterloop.sh.
+- Primer nodo: aurora NUEVA siempre hasta completar las auroras de Agua no legendarias; luego 20 intentos de aurora nueva y después cualquier shiny/aurora.
+- Auroras de Agua que faltan (PC 5-dic): Alomomola, Barboach, Basculin, Buizel, Clamperl, Corphish, Feebas, Finneon, Lapras, Luvdisc, Magikarp, Mudkip, Panpour, Piplup, Poliwag, Qwilfish, Remoraid, Seel, Shellder, Shellos, Spheal, Squirtle, Wailmer, Wooper.
+- Kyogre siempre delante con los objetos de daño para que sea el Verdugo.
