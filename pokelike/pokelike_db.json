@@ -37982,6 +37982,42 @@
    "nivel_final": 88,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Kyogre Verdugo (70.638 dano, 133 KO): MT + tutor Origin Pulse en mapa 1, Agua Mistica, Incienso Roca + Nerviosfera + Lente Recia. Ludicolo delante solo contra el jefe Agua del mapa 8. Kyogre Primigenio 2/50."
+  },
+  {
+   "run_id": "Agua-A2",
+   "modo": "Desafío diario Mono-Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "v3.9",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga (completada)",
+   "resultado": "victoria",
+   "objetivos": "Kyogre Primigenio (MVP 3/50); aurora Agua primer nodo",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Lapras aurora"
+   ],
+   "intentos_primer_nodo_confirmados": 9127,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre Nv103",
+    "Quagsire Nv102",
+    "Lanturn Nv102",
+    "Empoleon Nv102",
+    "Lapras Nv100",
+    "Pelipper Nv102"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Tubérculo",
+    "Blanco",
+    "Baya Zidra",
+    "Incienso Acua",
+    "Incienso Marino"
+   ],
+   "nivel_final": 103,
+   "causa_derrota_si_confirmada": null,
+   "aprendizaje": "Jefe mapa 8 (rival Kyogre Agua/Tierra): Lanturn delante funcionó sin Ludicolo. Mapa 9 por entrenadores dejó al equipo Nv93 al 100%. Kyogre Verdugo 62.851 daño/145 KO."
   }
  ],
  "observaciones": [
