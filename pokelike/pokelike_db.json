@@ -39060,6 +39060,42 @@
    "nivel_final": 16,
    "causa_derrota_si_confirmada": "Jefe mapa 3 Chuck (Lucha Nv28-30) con equipo Nv15-16: rutas de los mapas 1-3 casi sin entrenadores (objetos y capturas), Kyogre solo con Burbuja",
    "aprendizaje": "Equilibrar ruta: al menos 2-3 entrenadores por mapa en mapas 1-3 y un tutor para Surf antes del mapa 3. No ir solo por objetos/capturas."
+  },
+  {
+   "run_id": "Agua-A32",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga Sinnoh completada",
+   "resultado": "victoria",
+   "objetivos": "Aurora Seel + Kyogre MVP",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Poliwag aurora (Politoed, nodo ? mapa 6)"
+   ],
+   "intentos_primer_nodo_confirmados": 11210,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Keldeo",
+    "Seismitoad",
+    "Politoed",
+    "Greninja",
+    "Starmie"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Gema Agua",
+    "Brazal Firme",
+    "Poder Legendario",
+    "Roca Lluvia",
+    "Roca Suave"
+   ],
+   "nivel_final": 116,
+   "causa_derrota_si_confirmada": null,
+   "aprendizaje": "Ruta por entrenadores en todos los mapas + Surf/Origin Pulse por tutor temprano + Huevo Suerte en mapa 3 = Kyogre Nv116 y Verdugo (44.306 daño, 142 KO). Error: liberé a Dewgong (Seel aurora del primer nodo) para capturar Poliwhirl aurora, y la aurora de Seel no se guardó: no liberar nunca la aurora del primer nodo."
   }
  ],
  "observaciones": [

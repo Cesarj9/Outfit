@@ -354,3 +354,4 @@ Verificar todo en el PC real antes de usarlo.
 - Agua-A29: DERROTA ante Científico Nv52 (mapa 5). Aurora Seel perdida. Equipo Nv33 sin Huevo Suerte; no encadenar entrenadores en mapa 5 con equipo bajo.
 - Agua-A30: DERROTA ante Campeón Steven (Hoenn). Aurora Poliwag perdida. Kyogre Nv78 al entrar; sin Caramelos ni Roca Suave/Banda Atadura.
 - Agua-A31: DERROTA ante Chuck (mapa 3). Aurora Poliwag perdida. Equipo Nv15: rutas sin entrenadores ni tutor; equilibrar exp en mapas 1-3.
+- Agua-A32: VICTORIA, Kyogre Verdugo Nv116 (16/50). Aurora Poliwag guardada; aurora Seel perdida al liberar Dewgong (no liberar la aurora del primer nodo). Ruta con entrenadores en cada mapa.
