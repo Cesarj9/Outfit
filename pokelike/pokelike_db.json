@@ -38918,6 +38918,42 @@
    "nivel_final": 101,
    "causa_derrota_si_confirmada": "",
    "aprendizaje": "Huevo Suerte en mapa 5 + Caramelos: Kyogre Nv91 en Liga Johto. Brazal Firme (doble golpe) + Perla Grande/Hidrostal Z/Porcehelado propagan bajadas. Kyogre aprendió Surf y Origin Pulse por tutor tarde (mapas 4-5). 15/50."
+  },
+  {
+   "run_id": "Agua-A28",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Mapa 5 (jefe Norman)",
+   "resultado": "derrota",
+   "objetivos": "Aurora Seel + Kyogre MVP",
+   "capturas_pendientes": [
+    "Seel aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 10817,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Seel",
+    "Feraligatr",
+    "Sealeo",
+    "Lapras",
+    "Wartortle"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Gema Agua",
+    "Roca Suave",
+    "Baya Chilan",
+    "Incienso Acua",
+    "Roca Helada"
+   ],
+   "nivel_final": 34,
+   "causa_derrota_si_confirmada": "Jefe mapa 5 Norman (Slaking x2 Nv55-56) con 4 Pokémon debilitados: el mapa 5 no tenía Centro accesible tras LOW HP y Kyogre seguía Nv32",
+   "aprendizaje": "Kyogre sin Surf/Origin Pulse hasta el mapa 4 y sin Caramelos quedó bajo de nivel. Si aparece LOW HP en el mapa 5, elegir desde el inicio una ruta que pase por el Centro (n7_1)."
   }
  ],
  "observaciones": [
