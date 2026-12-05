@@ -341,3 +341,4 @@ Verificar todo en el PC real antes de usarlo.
 - Agua-A16: VICTORIA. Aurora Alomomola guardada. Kyogre Verdugo (8/50). Curación por turno (Tubérculo, Raíz Grande, Restos) clave.
 - Agua-A17: DERROTA ante Diantha (Xerneas Nv140). Aurora Poliwag perdida. Kyogre Nv91 al entrar en liga: falta nivel.
 - Agua-A18: VICTORIA. Aurora Clamperl guardada. Kyogre Verdugo (9/50), Nv96 en liga gracias a Huevo Suerte temprano.
+- Agua-A19: VICTORIA. Aurora Feebas guardada. Kyogre Verdugo (10/50). Sinergia bajadas+curación (Baya Enigma, Tabla Linfa, Tubérculo, Banda Atadura).

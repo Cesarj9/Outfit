@@ -38593,6 +38593,42 @@
    "nivel_final": 109,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Huevo Suerte en Kyogre desde mapa 3 + rutas de entrenadores: Kyogre Nv96 en liga, Nv109 final. Verdugo 145 KO, 87k daño. Raíz Grande+Baya Zidra y Égida Legendaria con 3 legendarios."
+  },
+  {
+   "run_id": "Agua-A19",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga completada",
+   "resultado": "victoria",
+   "objetivos": "Aurora Feebas + Kyogre MVP (10/50)",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Feebas aurora (Milotic)"
+   ],
+   "intentos_primer_nodo_confirmados": 10160,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Manaphy",
+    "Azumarill",
+    "Greninja",
+    "Milotic",
+    "Seismitoad"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Poder Legendario",
+    "Tabla Linfa",
+    "Baya Enigma",
+    "Tubérculo",
+    "Banda Atadura"
+   ],
+   "nivel_final": 99,
+   "causa_derrota_si_confirmada": null,
+   "aprendizaje": "Baya Enigma+Tabla Linfa+Tubérculo (curación por bajadas) y Banda Atadura sostienen al equipo; Kyogre Nv89 en liga bastó. Verdugo 117 KO."
   }
  ],
  "observaciones": [
