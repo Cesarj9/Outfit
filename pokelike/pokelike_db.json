@@ -38773,6 +38773,43 @@
    "nivel_final": 71,
    "causa_derrota_si_confirmada": "Jefe mapa 7 Barry Nv86-90 (Weavile, Garchomp) con equipo Nv68-71; sin legendarios extra ni Huevo Suerte",
    "aprendizaje": "Sin Huevo Suerte ni legendarios de apoyo el equipo llega corto al mapa 7. Priorizar Huevo Suerte y rutas con más entrenadores en mapas 4-6."
+  },
+  {
+   "run_id": "Agua-A24",
+   "modo": "Desafío Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga completada",
+   "resultado": "victoria",
+   "objetivos": "Aurora Wooper + Kyogre MVP",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [
+    "Wooper aurora (Quagsire)",
+    "Mudkip aurora (Swampert, capturado en mapa 7)"
+   ],
+   "intentos_primer_nodo_confirmados": 10519,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre",
+    "Quagsire",
+    "Swampert",
+    "Mega Blastoise",
+    "Palkia",
+    "Empoleon"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Servicio Raro",
+    "Roca Lluvia",
+    "Hidrostal Z",
+    "Geostal Z",
+    "Porcehelado"
+   ],
+   "nivel_final": 80,
+   "causa_derrota_si_confirmada": "",
+   "aprendizaje": "Victoria con Kyogre Nv70 al entrar a la Liga: reliquias de bajada de stats (Hidrostal Z + Geostal Z + Porcehelado + Roca Lluvia) escalan muchísimo. Kyogre Verdugo 69.231 daño, 110 KO. 12/50."
   }
  ],
  "observaciones": [
