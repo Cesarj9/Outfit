@@ -38451,6 +38451,40 @@
    "nivel_final": 93,
    "causa_derrota_si_confirmada": "Campeona Cynthia (Nv135-140) sin recibir daño: el equipo llegó agotado del Alto Mando.",
    "aprendizaje": "Nv93 es poco para la Campeona. Se alcanzan niveles más altos con rutas de entrenadores en los mapas 7-9 y el Huevo Suerte desde antes. Sin Brazal Firme el daño se queda corto."
+  },
+  {
+   "run_id": "Agua-A15",
+   "modo": "Desafío diario Mono-Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "v3.9+",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga (Campeón)",
+   "resultado": "derrota",
+   "objetivos": "Kyogre Primigenio (MVP 7/50); aurora Agua primer nodo",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 9902,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre Nv96",
+    "Dewgong Nv85 (Seel aurora, perdido)",
+    "Whiscash Nv86",
+    "Slowbro Nv87",
+    "Alomomola Nv87 (aurora, perdido)",
+    "Sharpedo Nv89 (shiny)"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Agua Fresca",
+    "Tubérculo",
+    "Banda Focus",
+    "Baya Aranja",
+    "Baya Zidra"
+   ],
+   "nivel_final": 96,
+   "causa_derrota_si_confirmada": "Campeona Cynthia (Nv135-140): el equipo llegó agotado del Alto Mando y no le hizo ningún daño.",
+   "aprendizaje": "Las victorias (A8, A10, A12) llegaron con Kyogre Nv101+ y con Brazal Firme o un combo de curación por turno (Zumo de Baya + Gafas Especiales/Baya Aslac). Sin Brazal Firme ni daño suficiente, el desgaste del Alto Mando deja al equipo sin PS para la Campeona."
   }
  ],
  "observaciones": [
