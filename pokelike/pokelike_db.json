@@ -38311,6 +38311,40 @@
    "nivel_final": 105,
    "causa_derrota_si_confirmada": null,
    "aprendizaje": "Victoria con Kyogre MVP (138 KO). Guardia Shiny + Raíz Grande + Brazal Firme funcionan. ERROR: Piplup aurora del primer nodo evolucionó a Empoleon y lo solté por un Floatzel shiny; NO soltar nunca un Pokémon cuyo origen sea aurora (revisar la marca aurora antes de rel2)."
+  },
+  {
+   "run_id": "Agua-A11",
+   "modo": "Desafío diario Mono-Agua",
+   "desafio_visible": "Mono-Agua",
+   "inicial": "Kyogre",
+   "version_juego": "v3.9+",
+   "fecha_inicio": "2026-12-05",
+   "mapa_actual": "Liga (Alto Mando 4/5)",
+   "resultado": "derrota",
+   "objetivos": "Kyogre Primigenio (MVP 6/50); aurora Agua primer nodo",
+   "capturas_pendientes": [],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 9769,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Kyogre Nv98",
+    "Dewgong Nv94 (shiny)",
+    "Lapras Nv93",
+    "Kingdra Nv93",
+    "Milotic Nv93 (Feebas aurora, perdido)",
+    "Quagsire Nv93"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Baya Arabol",
+    "Banda Atadura",
+    "Porcehelado",
+    "Brazal Firme",
+    "Roca Lluvia"
+   ],
+   "nivel_final": 98,
+   "causa_derrota_si_confirmada": "Alto Mando Drake (dragones Nv124-128): el equipo llegó desgastado sin reliquias de curación.",
+   "aprendizaje": "Sin curación (Tubérculo, Baya Zidra, Raíz Grande, Tabla Linfa) el desgaste entre combates del Alto Mando es letal. Priorizar curación sobre daño en las reliquias. Huí sin querer de un Tirtouga shiny: leer siempre las marcas de las cartas antes de huir."
   }
  ],
  "observaciones": [

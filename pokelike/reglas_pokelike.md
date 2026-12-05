@@ -333,3 +333,4 @@ Verificar todo en el PC real antes de usarlo.
 - Agua-A8 (2026-12-05): victoria aplastante (equipo al 100% en todo el Alto Mando). Shellos aurora. Kyogre Primigenio 5/50. Receta: Tubérculo + Baya Zidra + Tabla Linfa + Hidrostal Z + Brazal Firme; Huevo Suerte en Kyogre hasta la Liga y luego Agua Mística.
 - Agua-A9 (2026-12-05): derrota ante Cynthia (Nv135-140 vs Kyogre Nv112). Wooper aurora perdido. Faltó curación (Baya Zidra/Tabla Linfa) y el Agua Mística no llegó a equiparse.
 - Agua-A10 (2026-12-05): victoria, Kyogre MVP (138 KO). Kyogre Primigenio 6/50. Buizel aurora guardado. Piplup aurora PERDIDO: lo solté ya evolucionado a Empoleon. Regla: antes de soltar, comprobar que no sea aurora.
+- Agua-A11 (2026-12-05): derrota en el Alto Mando 4/5 (Drake). Feebas aurora perdido. Sin reliquias de curación el equipo no aguanta; priorizar curación.
