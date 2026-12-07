@@ -396,3 +396,4 @@ Verificar todo en el PC real antes de usarlo.
 - P38: Cacnea aurora (Cacturne); Bugsy m2 de nuevo; Tropius+Metrónomo no bastó a Nv15.
 - P39: Cacnea aurora; ganó m1; perdió vs viejo (Tauros Nv17) en m2 con equipo Nv12.
 - P40: Pansage aurora; ganó m1; perdió vs Janine (Veneno) m2 con Nv15. Jefes m2 Bicho/Veneno = muro.
+- P41: Pansage aurora; ganó m1; perdió vs Whitney m2 (Nv16, equipo 4).

@@ -40241,6 +40241,26 @@
    "nivel_final": "16",
    "causa_derrota_si_confirmada": "Janine mapa 2 (Zubat/Grimer Nv18-19, Veneno)",
    "aprendizaje": "Los jefes de m2 Bicho/Veneno (Bugsy, Janine) son el muro para mono-planta con equipo Nv15. Solo se ha ganado m2 vs Grant/Normal/Electrike."
+  },
+  {
+   "run_id": "Planta-P41",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "2",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "12984",
+   "intentos_inciertos": "0",
+   "equipo_final": "Ferroseed, Grovyle, Pansage(aurora), Budew (Nv16)",
+   "reliquias_finales": "Shiny Hunter, Energy Root, Soothe Bell",
+   "nivel_final": "16",
+   "causa_derrota_si_confirmada": "Whitney mapa 2 (Miltank/Munchlax Nv18-19)",
+   "aprendizaje": "Equipo de 4 a Nv16 no basta contra Whitney; la hierba de m2 volvió a debilitar a 3 antes del Centro."
   }
  ],
  "observaciones": [
