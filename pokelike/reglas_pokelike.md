@@ -407,3 +407,5 @@ Verificar todo en el PC real antes de usarlo.
 ## Regla (7-dic, partida conjunta Bulbasaur aurora): no dar información sin verificar
 - El panel de ficha muestra textos sueltos de otros elementos (p. ej. "Objeto | Metrónomo" aparece aunque el Pokémon no lo lleve). Verificar objetos equipados leyendo los iconos de cada `.team-slot` (alt/title de las imágenes), nunca deducirlos del texto del panel.
 - Si un dato no está claro, decir "no lo sé / lo compruebo" en vez de afirmarlo.
+- (7-dic) Si una orden de ruta con varios pasos es ambigua (p. ej. a qué nodo se refiere "pon primero a X"), preguntar ANTES de empezar. Error real: "pones primero a mega sceptile montañero" se aplicó a los cazabichos → Sceptile y Abomasnow debilitados.
+- Avisar a César en cuanto un Pokémon se debilite durante una ruta, antes de seguir.
