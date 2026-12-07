@@ -399,3 +399,4 @@ Verificar todo en el PC real antes de usarlo.
 - P41: Pansage aurora; ganó m1; perdió vs Whitney m2 (Nv16, equipo 4).
 - P42: Budew aurora (Roselia); ganó m1-m3; perdió en m4 vs Entrenador Guay (Heracross Nv38) en un ?.
 - P43: Chikorita aurora; 6 Pokémon Nv20-21 y aún así perdió vs Bugsy m2. Bugsy ≈ imbatible en mono-planta.
+- P44: Skiddo aurora; ganó m1 (Agua) con 2 Pokémon; perdió vs montañero (Gligar Nv18) en m2 con equipo Nv8-13.

@@ -40301,6 +40301,26 @@
    "nivel_final": "21",
    "causa_derrota_si_confirmada": "Bugsy mapa 2 (Beedrill/Butterfree Nv18-19)",
    "aprendizaje": "Tercer Bugsy: incluso con 6 Pokémon a Nv20-21 (Tropius/Snover/Weepinbell) se pierde. Bugsy es prácticamente imbatible para mono-planta."
+  },
+  {
+   "run_id": "Planta-P44",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "2",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "13097",
+   "intentos_inciertos": "0",
+   "equipo_final": "Treecko Nv8, Skiddo(aurora) Nv13, Lileep Nv11, Turtwig Nv11",
+   "reliquias_finales": "Shiny Hunter, Energy Root, Ring Target",
+   "nivel_final": "13",
+   "causa_derrota_si_confirmada": "Montañero mapa 2 (Gligar Nv18)",
+   "aprendizaje": "M1 sin Pokéball deja solo 2 Pokémon; Treecko se debilitó pronto y no subió nivel. Equipo Nv8-13 no aguanta un Gligar Nv18."
   }
  ],
  "observaciones": [
