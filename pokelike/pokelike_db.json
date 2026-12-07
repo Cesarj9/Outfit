@@ -40121,6 +40121,26 @@
    "nivel_final": "17",
    "causa_derrota_si_confirmada": "Tangela salvaje Nv20 en hierba m2, tras nodo ? con combate que debilitó a 3",
    "aprendizaje": "Ganado jefe Agua m1. En m2 la combinación hierba + ? sin Centro intermedio desgasta al equipo; preferir rutas con Centro accesible sin hierba."
+  },
+  {
+   "run_id": "Planta-P35",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "2",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "12821",
+   "intentos_inciertos": "0",
+   "equipo_final": "Treecko, Abomasnow(aurora), Trevenant, Foongus (Nv13)",
+   "reliquias_finales": "Shiny Hunter, Energy Root, Big Root",
+   "nivel_final": "13",
+   "causa_derrota_si_confirmada": "Científico mapa 2 (Grimer Nv20, Veneno)",
+   "aprendizaje": "Ruta de objetos en m2 deja Nv13 frente a entrenadores Nv20. Veneno es el gran enemigo: incluir montañeros/pescadores (Roca/Agua) para subir nivel y evitar científicos."
   }
  ],
  "observaciones": [

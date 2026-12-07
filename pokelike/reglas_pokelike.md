@@ -390,3 +390,4 @@ Verificar todo en el PC real antes de usarlo.
 - P32: Petilil aurora; perdió en m1 vs Entrenador Guay (Heracross) con solo 2 Pokémon. Tener 3 antes de entrenadores en m1.
 - P33: Chikorita aurora (Bayleef con Piedra Lunar); perdió vs Stunky salvaje Nv16 en hierba m2 (forzada) con equipo Nv10 de 3.
 - P34: Tangela aurora; ganó m1 (Agua); en m2 hierba + ? (combate) desgastaron y perdió vs Tangela salvaje Nv20.
+- P35: Snover aurora (Abomasnow con Piedra Lunar); ganó m1; perdió vs Científico (Grimer Nv20) en m2 con Nv13. Evitar científicos (Veneno).
