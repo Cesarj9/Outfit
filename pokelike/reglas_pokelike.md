@@ -387,3 +387,4 @@ Verificar todo en el PC real antes de usarlo.
 - P29: Cacnea aurora; ganó Grant m2; perdió vs Team Rocket Nv26 (Veneno) en m3 con equipo Nv14. REGLA: Team Rocket ≈ +12 niveles y Veneno, evitarlo.
 - P30: Snover aurora; perdió vs Oddish salvaje Nv17 en hierba m2 (equipo Nv12). Evitar hierba en m2.
 - P31: Pansage aurora (Simisage con Piedra Lunar); ganó m1 y Grant m2; perdió vs Morty (3 Haunter Nv28-30) en m3 con Nv23, por un Haunter.
+- P32: Petilil aurora; perdió en m1 vs Entrenador Guay (Heracross) con solo 2 Pokémon. Tener 3 antes de entrenadores en m1.

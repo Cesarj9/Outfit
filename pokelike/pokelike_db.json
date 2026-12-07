@@ -40061,6 +40061,26 @@
    "nivel_final": "23",
    "causa_derrota_si_confirmada": "Morty mapa 3 (3x Haunter Nv28-30), quedó 1 Haunter",
    "aprendizaje": "Piedra Lunar en m1 evoluciona aurora al instante. Morty con Haunter Nv28-30 vs equipo Nv23: hace falta ~+5 niveles (más entrenadores en m3)."
+  },
+  {
+   "run_id": "Planta-P32",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "1",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "12763",
+   "intentos_inciertos": "0",
+   "equipo_final": "Treecko Nv6, Petilil(aurora) Nv6",
+   "reliquias_finales": "Shiny Hunter",
+   "nivel_final": "6",
+   "causa_derrota_si_confirmada": "Entrenador Guay mapa 1 (Heracross)",
+   "aprendizaje": "El nodo de hierba no capturó; con solo 2 Pokémon un Heracross (Bicho/Lucha) barre. En m1 priorizar Pokéball antes de entrenadores; evitar ace-trainer con equipo de 2."
   }
  ],
  "observaciones": [
