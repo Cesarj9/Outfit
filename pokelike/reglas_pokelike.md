@@ -386,3 +386,4 @@ Verificar todo en el PC real antes de usarlo.
 - P28: Tangela aurora; perdió vs Cazabichos (Butterfree Nv17) en m2. REGLA: nunca elegir bug-catcher con equipo planta.
 - P29: Cacnea aurora; ganó Grant m2; perdió vs Team Rocket Nv26 (Veneno) en m3 con equipo Nv14. REGLA: Team Rocket ≈ +12 niveles y Veneno, evitarlo.
 - P30: Snover aurora; perdió vs Oddish salvaje Nv17 en hierba m2 (equipo Nv12). Evitar hierba en m2.
+- P31: Pansage aurora (Simisage con Piedra Lunar); ganó m1 y Grant m2; perdió vs Morty (3 Haunter Nv28-30) en m3 con Nv23, por un Haunter.

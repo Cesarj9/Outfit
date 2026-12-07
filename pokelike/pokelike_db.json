@@ -40041,6 +40041,26 @@
    "nivel_final": "12",
    "causa_derrota_si_confirmada": "Oddish salvaje Nv17 en nodo hierba mapa 2",
    "aprendizaje": "Nodos de hierba en m2 traen salvajes Planta/Veneno Nv17 que resisten Planta; con Nv12 evitar hierba en m2 y priorizar entrenadores débiles (pescador)."
+  },
+  {
+   "run_id": "Planta-P31",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "3",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "12752",
+   "intentos_inciertos": "0",
+   "equipo_final": "Exeggcute, Simisage(aurora, Gafas Elección), Grovyle, Snover, Cacnea, Breloom (Nv21-23)",
+   "reliquias_finales": "Shiny Hunter, Energy Root, Wise Glasses, Destiny Knot",
+   "nivel_final": "23",
+   "causa_derrota_si_confirmada": "Morty mapa 3 (3x Haunter Nv28-30), quedó 1 Haunter",
+   "aprendizaje": "Piedra Lunar en m1 evoluciona aurora al instante. Morty con Haunter Nv28-30 vs equipo Nv23: hace falta ~+5 niveles (más entrenadores en m3)."
   }
  ],
  "observaciones": [
