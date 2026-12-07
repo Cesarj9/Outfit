@@ -364,3 +364,4 @@ Verificar todo en el PC real antes de usarlo.
 - Planta-P6: DERROTA ante Bugsy (mapa 2) con 5 miembros Nv18-19. Aurora Chespin perdida. Bugsy necesita Nv25+.
 - Planta-P7: DERROTA en mapa 2 (Croagunk salvaje Nv15) con equipo Nv9. Aurora Cacnea perdida. Mapa 1: entrenadores/hierba, no capturas.
 - Planta-P8: DERROTA en mapa 3 ante Durant salvaje Nv25 (hierba). Aurora Cherubi perdida. Evitar hierba al empezar un mapa; preferir excursionista/pescador.
+- Planta-P9: DERROTA en mapa 2 (Entrenador Guay en nodo ?) tras hierba que dejó KO a Treecko. Aurora Chikorita perdida. Rutas de un nodo cada vez en mapa 2.

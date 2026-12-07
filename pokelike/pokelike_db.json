@@ -39385,6 +39385,37 @@
    "nivel_final": 22,
    "causa_derrota_si_confirmada": "Durant salvaje Nv25 (Bicho/Acero) en la primera hierba del mapa 3 con equipo Nv20-22",
    "aprendizaje": "Los nodos de hierba también son peligrosos (Pokémon Bicho/Acero/Fuego más altos). Superado el jefe del mapa 2 (Amaura). Preferir entrenadores con ventaja de tipo (excursionista, pescador) y evitar hierba al empezar un mapa nuevo."
+  },
+  {
+   "run_id": "Planta-P9",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 2 (nodo ?, Entrenador Guay)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Chikorita aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11626,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Treecko",
+    "Chikorita",
+    "Tropius",
+    "Budew"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Zumo de Baya"
+   ],
+   "nivel_final": 14,
+   "causa_derrota_si_confirmada": "Tras la hierba del mapa 2 Treecko quedó KO y Chikorita al 19%; el nodo ? fue un Entrenador Guay (Kadabra Nv18)",
+   "aprendizaje": "Tras un combate con LOW HP no seguir la ruta encadenada: parar y valorar el Centro. Los nodos ? pueden ser entrenadores fuertes."
   }
  ],
  "observaciones": [
