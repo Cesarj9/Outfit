@@ -39225,6 +39225,35 @@
    "nivel_final": 18,
    "causa_derrota_si_confirmada": "Jefe Bugsy (Beedrill Nv18, Butterfree Nv19) con equipo Nv18 de 3 miembros; Planta débil a Bicho",
    "aprendizaje": "Mapa 2 con jefe Bicho: llegar con 4 miembros y nivel 20+; priorizar Planta/Veneno o Planta/Acero (resisten Bicho), objetos de daño y Caramelos."
+  },
+  {
+   "run_id": "Planta-P4",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 1 (Policía)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Cacnea aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11520,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Treecko",
+    "Cacnea",
+    "Ferroseed"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía"
+   ],
+   "nivel_final": 8,
+   "causa_derrota_si_confirmada": "Policía (nodo policeman) en mapa 1 con equipo Nv8 y Treecko al 50%",
+   "aprendizaje": "Policía y Entrenador Guay (ace-trainer) son muy fuertes en mapa 1: evitarlos; usar hierba/excursionista/científico para subir y pasar por el Centro antes de combates duros."
   }
  ],
  "observaciones": [
