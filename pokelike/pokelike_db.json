@@ -40081,6 +40081,26 @@
    "nivel_final": "6",
    "causa_derrota_si_confirmada": "Entrenador Guay mapa 1 (Heracross)",
    "aprendizaje": "El nodo de hierba no capturó; con solo 2 Pokémon un Heracross (Bicho/Lucha) barre. En m1 priorizar Pokéball antes de entrenadores; evitar ace-trainer con equipo de 2."
+  },
+  {
+   "run_id": "Planta-P33",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "2",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "12797",
+   "intentos_inciertos": "0",
+   "equipo_final": "Treecko Nv10, Bayleef(aurora) Nv10, Tangela Nv10",
+   "reliquias_finales": "Shiny Hunter, Energy Root, Booster Energy",
+   "nivel_final": "10",
+   "causa_derrota_si_confirmada": "Stunky salvaje Nv16 en hierba mapa 2",
+   "aprendizaje": "Mapa 1 con solo items/pescador deja equipo Nv10 y de 2-3 miembros; hierba m2 (Veneno Nv16) lo barre. Necesario más XP en m1."
   }
  ],
  "observaciones": [
