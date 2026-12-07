@@ -39509,6 +39509,37 @@
    "nivel_final": 31,
    "causa_derrota_si_confirmada": "Jefe Blaine (Arcanine Nv40, Charizard Nv41, Ninetales Nv42) contra equipo Planta Nv27-31",
    "aprendizaje": "Mejor partida de Planta (mapa 4): hay que llegar al jefe Fuego con más nivel; priorizar entrenadores y Caramelos Raros antes del mapa 4."
+  },
+  {
+   "run_id": "Planta-P13",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 2 (jefe Whitney)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Cacnea aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11748,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Cacnea",
+    "Skiddo",
+    "Budew",
+    "Treecko"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Raíz Grande"
+   ],
+   "nivel_final": 19,
+   "causa_derrota_si_confirmada": "Jefe Whitney (Miltank Nv18 con curación, Munchlax Nv19) barrió al equipo Nv13-19 sin que Miltank perdiera PS",
+   "aprendizaje": "Whitney (Miltank) es un muro para Planta débil: llegar al jefe del mapa 2 con nivel ≥22 y algún objeto ofensivo; usar 1-2 entrenadores más en el mapa 2."
   }
  ],
  "observaciones": [
