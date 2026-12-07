@@ -376,3 +376,4 @@ Verificar todo en el PC real antes de usarlo.
 - Planta-P18: DERROTA ante Bugsy (mapa 2) con 4 miembros Nv23 (Butterfree quedó a 40/51). Aurora Skiddo perdida.
 - Planta-P19: DERROTA ante Grant (mapa 2, Amaura Nv18-19) con equipo Nv11-14. Auroras Bellsprout y Cacnea perdidas.
 - Planta-P20: DERROTA en jefe del mapa 5 (Clair, dragones Nv55-58) con equipo Nv36-38 (Mega Sceptile). Aurora Maractus perdida. Hace falta mucha más exp en mapas 3-5.
+- Planta-P21: DERROTA ante Valerie (mapa 6, Hada Nv70-73) con equipo Nv53-56; solo quedó Togekiss. Aurora Bellsprout perdida. Ancianos/montañeros dan mucha exp.

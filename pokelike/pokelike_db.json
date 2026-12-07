@@ -39769,6 +39769,42 @@
    "nivel_final": 38,
    "causa_derrota_si_confirmada": "Jefe Clair (Dragonite Nv55/56/58, Kingdra Nv57) contra equipo Nv36-38",
    "aprendizaje": "Mejor partida de esta tanda (mapa 5). Ruta del mapa 2 con anciano+montañero funcionó; jefes 2-4 fueron Eléctrico/Normal, Lucha y Planta. El jefe del mapa 5 está ~+18 niveles: hace falta acumular mucha más exp en mapas 3-5 (todos los entrenadores seguros)."
+  },
+  {
+   "run_id": "Planta-P21",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 6 (gran jefe Valerie)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Bellsprout aurora (Victreebel, perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 12175,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Victreebel",
+    "Trevenant",
+    "Cacturne",
+    "Ludicolo",
+    "Exeggutor",
+    "Mega Sceptile"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Banda Focus",
+    "Brazal Recio",
+    "Porcehelado",
+    "Cascabel Alivio"
+   ],
+   "nivel_final": 56,
+   "causa_derrota_si_confirmada": "Gran jefe Valerie (Hada Nv70-73): KO a Sylveon, Florges y Mawile; Togekiss quedó a 153/207",
+   "aprendizaje": "Mejor partida de esta tanda (mapa 6, a un Pokémon de ganar). Ancianos y montañeros dan mucha exp (Nv35→56 en mapas 4-6). Para Valerie: poner Metrónomo en Victreebel (ataques Veneno) y llegar con ~Nv60."
   }
  ],
  "observaciones": [
