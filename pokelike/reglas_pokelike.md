@@ -367,3 +367,4 @@ Verificar todo en el PC real antes de usarlo.
 - Planta-P9: DERROTA en mapa 2 (Entrenador Guay en nodo ?) tras hierba que dejó KO a Treecko. Aurora Chikorita perdida. Rutas de un nodo cada vez en mapa 2.
 - Planta-P10: DERROTA ante Misty (mapa 1) con 2 miembros Nv7: ruta sin combates. Aurora Pansage perdida.
 - Planta-P11: DERROTA en mapa 2 ante Yanma salvaje Nv18 (hierba). Aurora Chespin perdida. Evitar hierba desde el mapa 2.
+- Planta-P12: DERROTA en jefe del mapa 4 (Blaine, Fuego Nv40-42) con equipo Nv27-31. Aurora Bulbasaur perdida. Llegar al mapa 4 con más nivel.

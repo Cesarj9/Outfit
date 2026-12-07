@@ -39474,6 +39474,41 @@
    "nivel_final": 15,
    "causa_derrota_si_confirmada": "Yanma salvaje Nv18 (Bicho/Volador) en hierba del mapa 2 con 3 miembros Nv15",
    "aprendizaje": "Los Pokémon salvajes de hierba en Mono-Planta suelen ser Bicho/Volador/Fuego y +3 niveles: desde el mapa 2 evitar nodos de hierba salvo con ventaja clara."
+  },
+  {
+   "id": "Planta-P12",
+   "modo": "Desafío Planta",
+   "reto": "Mono-Planta",
+   "inicial": "Treecko",
+   "version": "actual",
+   "fecha": "2026-12-07",
+   "alcanzado": "Mapa 4 (jefe Blaine)",
+   "resultado": "derrota",
+   "objetivo": "Auroras Planta",
+   "auroras": [
+    "Bulbasaur aurora (Ivysaur, perdida)",
+    "Pumpkaboo aurora (ya conocida)"
+   ],
+   "shinies": [],
+   "intento": 11717,
+   "bajas": 0,
+   "equipo": [
+    "Pumpkaboo",
+    "Breloom",
+    "Ivysaur",
+    "Weepinbell",
+    "Grovyle"
+   ],
+   "reliquias": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Porcehelado",
+    "Semilla Milagro",
+    "Cascabel Alivio"
+   ],
+   "nivel_max": 31,
+   "causa": "Jefe Blaine (Arcanine Nv40, Charizard Nv41, Ninetales Nv42) contra equipo Planta Nv27-31",
+   "leccion": "Mejor partida de Planta hasta el mapa 4: llegar al jefe Fuego con nivel ~38+ o con un tipo Agua/Roca no es posible en mono; priorizar exp (entrenadores) y Caramelos Raros antes del mapa 4."
   }
  ],
  "observaciones": [
