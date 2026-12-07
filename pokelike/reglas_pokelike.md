@@ -418,3 +418,6 @@ Verificar todo en el PC real antes de usarlo.
 ## Lección P46 (Bulbasaur aurora, derrota en mapa 3)
 - NUNCA entrar en un combate de entrenador (Team Rocket, etc.) con el líder por debajo del ~50% de PS: reordenar antes para poner delante a un Pokémon sano y sin daño.
 - Tras un combate con bajas, no meterse en hierba con 1 solo Pokémon vivo si hay alternativa; priorizar rutas con Centro Pokémon justo después de los Team Rocket.
+
+## Lección P48-P49 (Mono-Planta, mapa 2)
+- En el mapa 2 los Pokémon salvajes de la hierba son Nv16 y el equipo llega a Nv10-12: dos derrotas seguidas (Sigilyph, Pinsir). EVITAR la hierba al principio del mapa 2; preferir entrenadores, objetos, capturas y ? hasta tener ventaja de nivel.
