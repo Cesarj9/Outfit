@@ -375,3 +375,4 @@ Verificar todo en el PC real antes de usarlo.
 - Planta-P17: DERROTA ante Team Rocket (Grimer Nv17, Veneno) en mapa 2 con 4 miembros Nv15 al 100%. Auroras Pansage y Snover perdidas. Evitar Rocket/Cazabichos/Escupefuegos/Hierba en mapa 2.
 - Planta-P18: DERROTA ante Bugsy (mapa 2) con 4 miembros Nv23 (Butterfree quedó a 40/51). Aurora Skiddo perdida.
 - Planta-P19: DERROTA ante Grant (mapa 2, Amaura Nv18-19) con equipo Nv11-14. Auroras Bellsprout y Cacnea perdidas.
+- Planta-P20: DERROTA en jefe del mapa 5 (Clair, dragones Nv55-58) con equipo Nv36-38 (Mega Sceptile). Aurora Maractus perdida. Hace falta mucha más exp en mapas 3-5.

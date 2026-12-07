@@ -39733,6 +39733,42 @@
    "nivel_final": 14,
    "causa_derrota_si_confirmada": "Jefe Grant (2 Amaura Roca/Hielo Nv18-19) contra equipo Nv11-14",
    "aprendizaje": "El mapa 1 con solo 1 combate deja el equipo bajo (Nv10) y en el mapa 2 no se recupera; elegir rutas del mapa 1 con 3+ combates aunque haya menos objetos."
+  },
+  {
+   "run_id": "Planta-P20",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 5 (jefe Clair)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Maractus aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 12119,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Mega Sceptile",
+    "Breloom",
+    "Venusaur",
+    "Ludicolo",
+    "Maractus",
+    "Jumpluff"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Gafas Especiales",
+    "Garra Afilada",
+    "Raíz Grande",
+    "Colmillo Dragón"
+   ],
+   "nivel_final": 38,
+   "causa_derrota_si_confirmada": "Jefe Clair (Dragonite Nv55/56/58, Kingdra Nv57) contra equipo Nv36-38",
+   "aprendizaje": "Mejor partida de esta tanda (mapa 5). Ruta del mapa 2 con anciano+montañero funcionó; jefes 2-4 fueron Eléctrico/Normal, Lucha y Planta. El jefe del mapa 5 está ~+18 niveles: hace falta acumular mucha más exp en mapas 3-5 (todos los entrenadores seguros)."
   }
  ],
  "observaciones": [
