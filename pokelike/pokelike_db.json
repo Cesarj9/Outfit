@@ -40321,6 +40321,26 @@
    "nivel_final": "13",
    "causa_derrota_si_confirmada": "Montañero mapa 2 (Gligar Nv18)",
    "aprendizaje": "M1 sin Pokéball deja solo 2 Pokémon; Treecko se debilitó pronto y no subió nivel. Equipo Nv8-13 no aguanta un Gligar Nv18."
+  },
+  {
+   "run_id": "Planta-P45",
+   "modo": "Desafío diario Mono-Planta (partida conjunta con César)",
+   "desafio_visible": "Planta",
+   "inicial": "Bulbasaur aurora",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Liga (Campeón 5/5)",
+   "resultado": "derrota",
+   "objetivos": "Ganar con Bulbasaur aurora (obtenido en el intento 13408 del primer nodo)",
+   "capturas_pendientes": "Bulbasaur aurora (no guardado: requiere victoria)",
+   "capturas_registradas_pc": "Oddish shiny, Snover shiny (ya en PC)",
+   "intentos_primer_nodo_confirmados": "13408",
+   "intentos_inciertos": "0",
+   "equipo_final": "Venusaur(aurora) Nv106, Mega Sceptile(aurora) Nv94, Abomasnow(shiny) Nv95, Cacturne Nv103, Vileplume(shiny) Nv105, Roserade Nv105",
+   "reliquias_finales": "Cazador Shiny, Semilla Milagro, Banda Focus, Fitostal Z, Porcehelado, Nerviosfera",
+   "nivel_final": "106",
+   "causa_derrota_si_confirmada": "Campeona Diantha (Nv135-140): quedaron Goodra 374/396, Hawlucha y Xerneas intactos",
+   "aprendizaje": "Mejor partida Mono-Planta: 9 jefes + 3 del Alto Mando. César decide ruta/orden/objetos. Puntuación 1015. Faltó nivel (~30 por debajo del Campeón) y daño contra Hada/Dragón."
   }
  ],
  "observaciones": [

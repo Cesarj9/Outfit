@@ -410,3 +410,7 @@ Verificar todo en el PC real antes de usarlo.
 - (7-dic) Si una orden de ruta con varios pasos es ambigua (p. ej. a qué nodo se refiere "pon primero a X"), preguntar ANTES de empezar. Error real: "pones primero a mega sceptile montañero" se aplicó a los cazabichos → Sceptile y Abomasnow debilitados.
 - Avisar a César en cuanto un Pokémon se debilite durante una ruta, antes de seguir.
 - Al ganar a un jefe (que no sea Alto Mando) el equipo se cura entero. Comprobar PS con las barras .hp-bar-fill del mapa antes de afirmar que alguien está debilitado.
+
+## P45 (7-dic, conjunta con César, Bulbasaur aurora): derrota contra la Campeona Diantha
+- Llegamos a la Liga de Kalos: ganamos Alto Mando 1-4, perdimos con Diantha (Nv135-140) con equipo Nv94-106. Puntuación 1015.
+- En el Alto Mando no hay curación entre combates; las bajas se arrastran.
