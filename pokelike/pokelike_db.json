@@ -40201,6 +40201,26 @@
    "nivel_final": "17",
    "causa_derrota_si_confirmada": "Bugsy mapa 2 (Beedrill/Butterfree Nv18-19)",
    "aprendizaje": "Segundo Bugsy seguido: incluso con Tropius+Metrónomo (Volador) no basta a Nv15. Bugsy requiere equipo de 6 a Nv22+."
+  },
+  {
+   "run_id": "Planta-P39",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "2",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "12973",
+   "intentos_inciertos": "0",
+   "equipo_final": "Treecko, Cacnea(aurora), Lileep, Exeggcute, Phantump (Nv12)",
+   "reliquias_finales": "Shiny Hunter, Energy Root, Wise Glasses",
+   "nivel_final": "12",
+   "causa_derrota_si_confirmada": "Viejo mapa 2 (Tauros Nv17)",
+   "aprendizaje": "Mapa 1 con dos ? y pocas peleas deja el equipo en Nv8-12; los entrenadores de m2 (Nv17+) lo barren. Prioridad absoluta: XP en m1."
   }
  ],
  "observaciones": [
