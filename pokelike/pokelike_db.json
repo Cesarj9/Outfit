@@ -40021,6 +40021,26 @@
    "nivel_final": "14",
    "causa_derrota_si_confirmada": "Team Rocket mapa 3 (Croagunk/Skorupi Nv26)",
    "aprendizaje": "Ganado Grant (Amaura) en m2. Team Rocket va ~+12 niveles y con Veneno: evitar Rocket si el equipo está bajo de nivel."
+  },
+  {
+   "run_id": "Planta-P30",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "2",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "12751",
+   "intentos_inciertos": "0",
+   "equipo_final": "Treecko, Snover(aurora), Turtwig, Shroomish, Budew (Nv12)",
+   "reliquias_finales": "Shiny Hunter, Energy Root, Prism Scale",
+   "nivel_final": "12",
+   "causa_derrota_si_confirmada": "Oddish salvaje Nv17 en nodo hierba mapa 2",
+   "aprendizaje": "Nodos de hierba en m2 traen salvajes Planta/Veneno Nv17 que resisten Planta; con Nv12 evitar hierba en m2 y priorizar entrenadores débiles (pescador)."
   }
  ],
  "observaciones": [
