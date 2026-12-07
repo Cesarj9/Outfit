@@ -39133,6 +39133,37 @@
    "nivel_final": 90,
    "causa_derrota_si_confirmada": "Campeón Lance (Dragón Nv135-140, con Kyurem/Zekrom/Rayquaza) con Kyogre Nv90 y resto Nv88; Alto Mando 4/4 ganado",
    "aprendizaje": "En Gimnasios hubo pocos caramelos/Huevo Suerte; el mapa 8-9 tuvo pocos entrenadores. Para el Campeón hace falta Kyogre >=100 y control (Roca Suave, Brazal Firme) y un Hielo/Hada contra Dragón."
+  },
+  {
+   "run_id": "Planta-P1",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-06",
+   "mapa_actual": "Mapa 2 (Cazabichos)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Bellsprout aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11371,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Grovyle",
+    "Bellsprout",
+    "Budew",
+    "Lombre"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Energía Potenciadora"
+   ],
+   "nivel_final": 17,
+   "causa_derrota_si_confirmada": "Cazabichos (Pinsir Nv18, Bicho) en mapa 2 con Grovyle al 27% tras el montañero",
+   "aprendizaje": "Planta es débil a Bicho/Fuego/Volador: evitar bug-catcher y fire-spitter si la salud es baja; tras un combate con LOW HP ir al Centro o a nodos sin combate."
   }
  ],
  "observaciones": [
