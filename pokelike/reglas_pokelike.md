@@ -360,3 +360,4 @@ Verificar todo en el PC real antes de usarlo.
 - Planta-P2: DERROTA en mapa 2 ante Caballero (old-guy, Aipom Nv17) con equipo Nv11. Aurora Budew perdida. Subir nivel en mapa 1 y evitar old-guy con equipo bajo.
 - Planta-P3: DERROTA ante Bugsy (Bicho) en mapa 2 con 3 miembros Nv18. Aurora Petilil perdida. Llegar con 4 y Nv20+, Planta/Veneno o Acero.
 - Planta-P4: DERROTA en mapa 1 ante Policía (equipo Nv8). Aurora Cacnea perdida. Evitar policeman/ace-trainer al principio.
+- Planta-P5: DERROTA ante Lysandre (mapa 8, Nv102-106) con equipo Nv66-71. Mejor partida Planta: Mega Sceptile, Virizion, Disco Planta+Raíz Grande+Baya Zidra. Falta nivel para mapa 8.

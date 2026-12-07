@@ -39254,6 +39254,42 @@
    "nivel_final": 8,
    "causa_derrota_si_confirmada": "Policía (nodo policeman) en mapa 1 con equipo Nv8 y Treecko al 50%",
    "aprendizaje": "Policía y Entrenador Guay (ace-trainer) son muy fuertes en mapa 1: evitarlos; usar hierba/excursionista/científico para subir y pasar por el Centro antes de combates duros."
+  },
+  {
+   "run_id": "Planta-P5",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 8 (jefe Lysandre)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Chikorita aurora (Meganium, perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11523,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Virizion",
+    "Mega Sceptile",
+    "Roserade",
+    "Tropius",
+    "Meganium",
+    "Torterra"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Disco Planta",
+    "Raíz Grande",
+    "Baya Zidra",
+    "Incienso Puro",
+    "Zumo de Baya"
+   ],
+   "nivel_final": 71,
+   "causa_derrota_si_confirmada": "Jefe mapa 8 Lysandre (Yveltal Nv102, Siniestro/Volador, Pyroar fuego) con equipo Nv66-71; solo bajó a Yveltal un 30%",
+   "aprendizaje": "Mejor partida Planta hasta ahora (Piedra Lunar en mapa 1 -> Grovyle, Sceptilita -> Mega Sceptile, Disco Planta por Catálogo Rotom). Falta nivel: llegar al mapa 8 con 80+; usar Huevo Suerte/Caramelos y más entrenadores en mapas 5-7; reliquias de daño."
   }
  ],
  "observaciones": [
