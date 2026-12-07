@@ -39981,6 +39981,26 @@
    "nivel_final": "40",
    "causa_derrota_si_confirmada": "Team Rocket mapa 6 (Skuntank/Raticate/Arbok Nv61)",
    "aprendizaje": "Ganado jefe Psíquico mapa 5 (Nv55-58). En mapa 6 los trainers Nv61 superan a equipo Nv40: evitar combates opcionales en mapa 6 si hay gran diferencia de nivel."
+  },
+  {
+   "run_id": "Planta-P28",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "2",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "12579",
+   "intentos_inciertos": "0",
+   "equipo_final": "Treecko Nv9, Tangela(aurora) Nv13, Turtwig Nv13, Bulbasaur Nv12, Sewaddle Nv12",
+   "reliquias_finales": "Shiny Hunter, Energy Root, Razor Claw",
+   "nivel_final": "13",
+   "causa_derrota_si_confirmada": "Cazabichos mapa 2 (Butterfree Nv17)",
+   "aprendizaje": "Cazabichos en mapa 2 con Butterfree barre a equipo planta: no elegir nodos bug-catcher."
   }
  ],
  "observaciones": [
