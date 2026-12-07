@@ -40101,6 +40101,26 @@
    "nivel_final": "10",
    "causa_derrota_si_confirmada": "Stunky salvaje Nv16 en hierba mapa 2",
    "aprendizaje": "Mapa 1 con solo items/pescador deja equipo Nv10 y de 2-3 miembros; hierba m2 (Veneno Nv16) lo barre. Necesario más XP en m1."
+  },
+  {
+   "run_id": "Planta-P34",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "2",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "12803",
+   "intentos_inciertos": "0",
+   "equipo_final": "Grovyle, Tangela(aurora, Gafas Elección), Lombre, Bayleef (Nv16-17)",
+   "reliquias_finales": "Shiny Hunter, Energy Root, Prism Scale",
+   "nivel_final": "17",
+   "causa_derrota_si_confirmada": "Tangela salvaje Nv20 en hierba m2, tras nodo ? con combate que debilitó a 3",
+   "aprendizaje": "Ganado jefe Agua m1. En m2 la combinación hierba + ? sin Centro intermedio desgasta al equipo; preferir rutas con Centro accesible sin hierba."
   }
  ],
  "observaciones": [
