@@ -39540,6 +39540,39 @@
    "nivel_final": 19,
    "causa_derrota_si_confirmada": "Jefe Whitney (Miltank Nv18 con curación, Munchlax Nv19) barrió al equipo Nv13-19 sin que Miltank perdiera PS",
    "aprendizaje": "Whitney (Miltank) es un muro para Planta débil: llegar al jefe del mapa 2 con nivel ≥22 y algún objeto ofensivo; usar 1-2 entrenadores más en el mapa 2."
+  },
+  {
+   "run_id": "Planta-P14",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 2 (hierba, Braixen salvaje)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Bulbasaur aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11770,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Treecko",
+    "Bulbasaur",
+    "Pumpkaboo",
+    "Chikorita",
+    "Turtwig",
+    "Lotad"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Baya Chilan"
+   ],
+   "nivel_final": 13,
+   "causa_derrota_si_confirmada": "Braixen salvaje Nv21 (Fuego) en el último nodo de hierba del mapa 2 contra 6 miembros Nv13",
+   "aprendizaje": "Confirmado: en Mono-Planta la hierba del mapa 2 trae Fuego +8 niveles. Nunca entrar en hierba desde el mapa 2; con 6 miembros la exp se reparte y el equipo queda bajo (Nv13)."
   }
  ],
  "observaciones": [
