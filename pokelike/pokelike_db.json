@@ -40261,6 +40261,26 @@
    "nivel_final": "16",
    "causa_derrota_si_confirmada": "Whitney mapa 2 (Miltank/Munchlax Nv18-19)",
    "aprendizaje": "Equipo de 4 a Nv16 no basta contra Whitney; la hierba de m2 volvió a debilitar a 3 antes del Centro."
+  },
+  {
+   "run_id": "Planta-P42",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "4",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "13027",
+   "intentos_inciertos": "0",
+   "equipo_final": "Roselia(aurora), Foongus, Lileep, Ludicolo, Servine, Grovyle (Nv29-30)",
+   "reliquias_finales": "Shiny Hunter, Energy Root, Hard Stone, Chilan Berry, Miracle Seed",
+   "nivel_final": "30",
+   "causa_derrota_si_confirmada": "Entrenador Guay en nodo ? mapa 4 (Heracross/Unown Nv38)",
+   "aprendizaje": "Ganados m1 (Eléctrico), m2 (Electrike/Eevee) y m3 (Planta). En m4 los ? pueden ser Entrenador Guay +8 niveles con Heracross: evitar ? en m4 con equipo bajo."
   }
  ],
  "observaciones": [

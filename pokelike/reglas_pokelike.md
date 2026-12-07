@@ -397,3 +397,4 @@ Verificar todo en el PC real antes de usarlo.
 - P39: Cacnea aurora; ganó m1; perdió vs viejo (Tauros Nv17) en m2 con equipo Nv12.
 - P40: Pansage aurora; ganó m1; perdió vs Janine (Veneno) m2 con Nv15. Jefes m2 Bicho/Veneno = muro.
 - P41: Pansage aurora; ganó m1; perdió vs Whitney m2 (Nv16, equipo 4).
+- P42: Budew aurora (Roselia); ganó m1-m3; perdió en m4 vs Entrenador Guay (Heracross Nv38) en un ?.
