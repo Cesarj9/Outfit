@@ -372,3 +372,4 @@ Verificar todo en el PC real antes de usarlo.
 - Planta-P14: DERROTA en hierba del mapa 2 (Braixen salvaje Nv21) con 6 miembros Nv13. Regla firme: NO hierba desde el mapa 2; no llenar el equipo a 6 tan pronto (reparte exp).
 - Planta-P15: DERROTA ante Whitney (mapa 2) con equipo Nv13-15; Miltank a 6 PS. Auroras Carnivine y Budew perdidas.
 - Planta-P16: DERROTA ante Cazabichos (Volbeat Nv16) en mapa 2. Aurora Sunkern perdida. Nunca Cazabichos; no saltar Centro con debilitados.
+- Planta-P17: DERROTA ante Team Rocket (Grimer Nv17, Veneno) en mapa 2 con 4 miembros Nv15 al 100%. Auroras Pansage y Snover perdidas. Evitar Rocket/Cazabichos/Escupefuegos/Hierba en mapa 2.

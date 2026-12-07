@@ -39637,6 +39637,38 @@
    "nivel_final": 17,
    "causa_derrota_si_confirmada": "Cazabichos del mapa 2 (Volbeat Nv16) con Treecko debilitado sin curar (me salté el Centro del mapa 1)",
    "aprendizaje": "No saltarse el Centro del mapa 1 si hay un miembro debilitado; nunca elegir Cazabichos en Mono-Planta (Bicho es supereficaz)."
+  },
+  {
+   "run_id": "Planta-P17",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 2 (Team Rocket)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Pansage aurora (perdida)",
+    "Snover aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11973,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Treecko",
+    "Pansage",
+    "Sewaddle",
+    "Snover"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Gafas Especiales"
+   ],
+   "nivel_final": 15,
+   "causa_derrota_si_confirmada": "Team Rocket del mapa 2 (Grimer Nv17, Veneno) barrió al equipo Nv15 al 100%",
+   "aprendizaje": "Team Rocket (Veneno) es supereficaz contra Planta: evitarlo igual que Cazabichos y Escupefuegos. En el mapa 2 solo son seguros pescador/montañero/anciano."
   }
  ],
  "observaciones": [
