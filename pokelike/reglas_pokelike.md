@@ -362,3 +362,4 @@ Verificar todo en el PC real antes de usarlo.
 - Planta-P4: DERROTA en mapa 1 ante Policía (equipo Nv8). Aurora Cacnea perdida. Evitar policeman/ace-trainer al principio.
 - Planta-P5: DERROTA ante Lysandre (mapa 8, Nv102-106) con equipo Nv66-71. Mejor partida Planta: Mega Sceptile, Virizion, Disco Planta+Raíz Grande+Baya Zidra. Falta nivel para mapa 8.
 - Planta-P6: DERROTA ante Bugsy (mapa 2) con 5 miembros Nv18-19. Aurora Chespin perdida. Bugsy necesita Nv25+.
+- Planta-P7: DERROTA en mapa 2 (Croagunk salvaje Nv15) con equipo Nv9. Aurora Cacnea perdida. Mapa 1: entrenadores/hierba, no capturas.

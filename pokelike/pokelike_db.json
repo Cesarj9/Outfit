@@ -39322,6 +39322,37 @@
    "nivel_final": 19,
    "causa_derrota_si_confirmada": "Jefe Bugsy (Beedrill Nv18, Butterfree Nv19 Bicho/Volador) con 5 miembros Nv18-19; Butterfree sin daño",
    "aprendizaje": "Bugsy es el muro de Planta: 2 derrotas. Hace falta Nv25+ al llegar o reliquias defensivas; quizá ir más por entrenadores/hierba en mapa 2 y no por capturas."
+  },
+  {
+   "run_id": "Planta-P7",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 2 (hierba, Croagunk salvaje)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Cacnea aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11595,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Treecko",
+    "Cacnea",
+    "Deerling",
+    "Snover"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Polvo Estelar"
+   ],
+   "nivel_final": 9,
+   "causa_derrota_si_confirmada": "Croagunk salvaje Nv15 (Veneno/Lucha) en la primera hierba del mapa 2 con equipo Nv9",
+   "aprendizaje": "En mapa 1 hice 4 capturas y solo 1 entrenador: el equipo llegó a Nv9 al mapa 2 (rivales Nv14-15). En Planta el mapa 1 debe ser de entrenadores/hierba (Nv13+ antes del jefe) y capturar en el mapa 2."
   }
  ],
  "observaciones": [
