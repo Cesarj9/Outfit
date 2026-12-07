@@ -39573,6 +39573,39 @@
    "nivel_final": 13,
    "causa_derrota_si_confirmada": "Braixen salvaje Nv21 (Fuego) en el último nodo de hierba del mapa 2 contra 6 miembros Nv13",
    "aprendizaje": "Confirmado: en Mono-Planta la hierba del mapa 2 trae Fuego +8 niveles. Nunca entrar en hierba desde el mapa 2; con 6 miembros la exp se reparte y el equipo queda bajo (Nv13)."
+  },
+  {
+   "run_id": "Planta-P15",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 2 (jefe Whitney)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Carnivine aurora (perdida)",
+    "Budew aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11834,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Phantump",
+    "Shroomish",
+    "Carnivine",
+    "Budew",
+    "Treecko"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Abono Brote"
+   ],
+   "nivel_final": 15,
+   "causa_derrota_si_confirmada": "Jefe Whitney (Miltank Nv18 quedó a 6 PS, Munchlax Nv19 intacto) contra equipo Nv13-15",
+   "aprendizaje": "Whitney sigue siendo el muro del mapa 2: con Nv13-15 no basta. Hace falta ~Nv20; el mapa 2 en Mono-Planta tiene pocos combates seguros (hiker barrió a 2)."
   }
  ],
  "observaciones": [

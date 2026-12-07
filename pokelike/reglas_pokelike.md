@@ -370,3 +370,4 @@ Verificar todo en el PC real antes de usarlo.
 - Planta-P12: DERROTA en jefe del mapa 4 (Blaine, Fuego Nv40-42) con equipo Nv27-31. Aurora Bulbasaur perdida. Llegar al mapa 4 con más nivel.
 - Planta-P13: DERROTA en jefe del mapa 2 (Whitney, Miltank Nv18) con equipo Nv13-19; Miltank quedó intacto. Aurora Cacnea perdida.
 - Planta-P14: DERROTA en hierba del mapa 2 (Braixen salvaje Nv21) con 6 miembros Nv13. Regla firme: NO hierba desde el mapa 2; no llenar el equipo a 6 tan pronto (reparte exp).
+- Planta-P15: DERROTA ante Whitney (mapa 2) con equipo Nv13-15; Miltank a 6 PS. Auroras Carnivine y Budew perdidas.
