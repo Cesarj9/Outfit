@@ -39866,6 +39866,35 @@
    "nivel_final": 13,
    "causa_derrota_si_confirmada": "Anciano del mapa 2 (Zangoose Nv16, quedó a 6 PS) contra 4 miembros Nv13",
    "aprendizaje": "El anciano no siempre es seguro: también combate. Con Nv13 al empezar el mapa 2 cualquier entrenador +3 es peligroso; el mapa 1 necesita más combates (objetivo Nv15+)."
+  },
+  {
+   "run_id": "Planta-P24",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 1 (hierba, Larvesta)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Cacnea aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 12321,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Treecko",
+    "Cacnea",
+    "Bellsprout"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía"
+   ],
+   "nivel_final": 7,
+   "causa_derrota_si_confirmada": "Larvesta salvaje Nv5 (Bicho/Fuego, 4x contra Planta) en la hierba del mapa 1",
+   "aprendizaje": "Incluso en el mapa 1 la hierba puede traer Bicho/Fuego (Larvesta) que barre a Planta; los entrenadores dan más exp (la hierba subía solo 1 nivel por combate). Preferir entrenadores también en el mapa 1."
   }
  ],
  "observaciones": [
