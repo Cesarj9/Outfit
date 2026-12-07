@@ -358,3 +358,4 @@ Verificar todo en el PC real antes de usarlo.
 - Gym-A33 (diario rotó a Eléctrico, Gimnasios normal): DERROTA ante el Campeón Lance (Dragón Nv140). Alto Mando 4/4 ganado; Kyogre Nv90. Aurora Petilil perdida. Falta nivel/Huevo Suerte y respuesta a Dragón.
 - Planta-P1 (nueva misión: todas las auroras Planta, Treecko): DERROTA en mapa 2 ante Cazabichos (Pinsir). Aurora Bellsprout perdida. Evitar Bicho/Fuego con poca vida.
 - Planta-P2: DERROTA en mapa 2 ante Caballero (old-guy, Aipom Nv17) con equipo Nv11. Aurora Budew perdida. Subir nivel en mapa 1 y evitar old-guy con equipo bajo.
+- Planta-P3: DERROTA ante Bugsy (Bicho) en mapa 2 con 3 miembros Nv18. Aurora Petilil perdida. Llegar con 4 y Nv20+, Planta/Veneno o Acero.

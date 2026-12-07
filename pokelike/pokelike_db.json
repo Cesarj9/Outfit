@@ -39195,6 +39195,36 @@
    "nivel_final": 11,
    "causa_derrota_si_confirmada": "Caballero (nodo old-guy) con Aipom Nv17 contra equipo Nv11 en mapa 2",
    "aprendizaje": "El nodo old-guy es un Caballero fuerte (+6 niveles). En Planta el mapa 1 sin entrenadores deja el equipo bajo: hacer más nodos de hierba/entrenadores en mapa 1 y evitar old-guy si el equipo va bajo."
+  },
+  {
+   "run_id": "Planta-P3",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 2 (jefe Bugsy)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Petilil aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11485,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Grovyle",
+    "Petilil",
+    "Ferroseed"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Bola Férrea"
+   ],
+   "nivel_final": 18,
+   "causa_derrota_si_confirmada": "Jefe Bugsy (Beedrill Nv18, Butterfree Nv19) con equipo Nv18 de 3 miembros; Planta débil a Bicho",
+   "aprendizaje": "Mapa 2 con jefe Bicho: llegar con 4 miembros y nivel 20+; priorizar Planta/Veneno o Planta/Acero (resisten Bicho), objetos de daño y Caramelos."
   }
  ],
  "observaciones": [
