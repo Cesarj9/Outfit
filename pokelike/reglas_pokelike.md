@@ -414,3 +414,7 @@ Verificar todo en el PC real antes de usarlo.
 ## P45 (7-dic, conjunta con César, Bulbasaur aurora): derrota contra la Campeona Diantha
 - Llegamos a la Liga de Kalos: ganamos Alto Mando 1-4, perdimos con Diantha (Nv135-140) con equipo Nv94-106. Puntuación 1015.
 - En el Alto Mando no hay curación entre combates; las bajas se arrastran.
+
+## Lección P46 (Bulbasaur aurora, derrota en mapa 3)
+- NUNCA entrar en un combate de entrenador (Team Rocket, etc.) con el líder por debajo del ~50% de PS: reordenar antes para poner delante a un Pokémon sano y sin daño.
+- Tras un combate con bajas, no meterse en hierba con 1 solo Pokémon vivo si hay alternativa; priorizar rutas con Centro Pokémon justo después de los Team Rocket.
