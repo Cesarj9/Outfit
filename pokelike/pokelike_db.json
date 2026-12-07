@@ -39961,6 +39961,26 @@
    "nivel_final": 14,
    "causa_derrota_si_confirmada": "Jefe Janine (Veneno: Zubat Nv18 a 1 PS, Grimer Nv19 intacto) contra equipo Nv14",
    "aprendizaje": "El mapa 2 con un solo combate deja el equipo en Nv14; sin al menos 3 combates en el mapa 2 no se llega al jefe con nivel."
+  },
+  {
+   "run_id": "Planta-P27",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "6",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "12528",
+   "intentos_inciertos": "0",
+   "equipo_final": "Mega Sceptile Nv40, Leafeon Nv39, Meganium(aurora) Nv38, Ludicolo Nv40, Virizion Nv39, Roserade Nv40",
+   "reliquias_finales": "Shiny Hunter, Energy Root, Chilan Berry, Miracle Seed, Razor Claw, Booster Energy",
+   "nivel_final": "40",
+   "causa_derrota_si_confirmada": "Team Rocket mapa 6 (Skuntank/Raticate/Arbok Nv61)",
+   "aprendizaje": "Ganado jefe Psíquico mapa 5 (Nv55-58). En mapa 6 los trainers Nv61 superan a equipo Nv40: evitar combates opcionales en mapa 6 si hay gran diferencia de nivel."
   }
  ],
  "observaciones": [
