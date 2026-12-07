@@ -39669,6 +39669,37 @@
    "nivel_final": 15,
    "causa_derrota_si_confirmada": "Team Rocket del mapa 2 (Grimer Nv17, Veneno) barrió al equipo Nv15 al 100%",
    "aprendizaje": "Team Rocket (Veneno) es supereficaz contra Planta: evitarlo igual que Cazabichos y Escupefuegos. En el mapa 2 solo son seguros pescador/montañero/anciano."
+  },
+  {
+   "run_id": "Planta-P18",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 2 (jefe Bugsy)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Skiddo aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 12077,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Exeggcute",
+    "Pumpkaboo",
+    "Skiddo",
+    "Grovyle"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Garra Afilada"
+   ],
+   "nivel_final": 23,
+   "causa_derrota_si_confirmada": "Jefe Bugsy (Beedrill Nv18 KO, Butterfree Nv19 a 40/51) contra 4 miembros Nv23",
+   "aprendizaje": "Incluso con +4 niveles, Bugsy (Bicho/Volador) gana a Planta. Para jefes Bicho hace falta un tipo Roca/Fuego/Volador, imposible en mono; considerar objetos defensivos (Tarjeta Roja) y más nivel."
   }
  ],
  "observaciones": [
