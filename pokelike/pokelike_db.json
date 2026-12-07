@@ -39444,6 +39444,36 @@
    "nivel_final": 7,
    "causa_derrota_si_confirmada": "Jefe Misty (Staryu Nv10, Lapras Nv11) con equipo Nv7 de 2 miembros: el mapa solo tuvo 1 combate (nodos ? con shinies repetidos, captura con huida)",
    "aprendizaje": "Elegir ruta del mapa 1 con al menos 3 combates garantizados (hierba/entrenadores); los ? no son fiables para exp."
+  },
+  {
+   "run_id": "Planta-P11",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 2 (hierba, Yanma salvaje)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Chespin aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11695,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Grovyle",
+    "Chespin",
+    "Snover"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Baya Enigma"
+   ],
+   "nivel_final": 15,
+   "causa_derrota_si_confirmada": "Yanma salvaje Nv18 (Bicho/Volador) en hierba del mapa 2 con 3 miembros Nv15",
+   "aprendizaje": "Los Pokémon salvajes de hierba en Mono-Planta suelen ser Bicho/Volador/Fuego y +3 niveles: desde el mapa 2 evitar nodos de hierba salvo con ventaja clara."
   }
  ],
  "observaciones": [

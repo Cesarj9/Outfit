@@ -366,3 +366,4 @@ Verificar todo en el PC real antes de usarlo.
 - Planta-P8: DERROTA en mapa 3 ante Durant salvaje Nv25 (hierba). Aurora Cherubi perdida. Evitar hierba al empezar un mapa; preferir excursionista/pescador.
 - Planta-P9: DERROTA en mapa 2 (Entrenador Guay en nodo ?) tras hierba que dejó KO a Treecko. Aurora Chikorita perdida. Rutas de un nodo cada vez en mapa 2.
 - Planta-P10: DERROTA ante Misty (mapa 1) con 2 miembros Nv7: ruta sin combates. Aurora Pansage perdida.
+- Planta-P11: DERROTA en mapa 2 ante Yanma salvaje Nv18 (hierba). Aurora Chespin perdida. Evitar hierba desde el mapa 2.
