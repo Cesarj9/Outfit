@@ -39805,6 +39805,36 @@
    "nivel_final": 56,
    "causa_derrota_si_confirmada": "Gran jefe Valerie (Hada Nv70-73): KO a Sylveon, Florges y Mawile; Togekiss quedó a 153/207",
    "aprendizaje": "Mejor partida de esta tanda (mapa 6, a un Pokémon de ganar). Ancianos y montañeros dan mucha exp (Nv35→56 en mapas 4-6). Para Valerie: poner Metrónomo en Victreebel (ataques Veneno) y llegar con ~Nv60."
+  },
+  {
+   "run_id": "Planta-P22",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 2 (Team Rocket)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Sunkern aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 12250,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Exeggcute",
+    "Sunkern",
+    "Treecko"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Baya Aranja"
+   ],
+   "nivel_final": 15,
+   "causa_derrota_si_confirmada": "Team Rocket del mapa 2 (Roselia Nv18) contra 3 miembros Nv15",
+   "aprendizaje": "Con solo 3 miembros Nv15 el Team Rocket del mapa 2 sigue siendo letal; si el mapa obliga a pasar por Rocket, llegar con 4 miembros y Nv18+."
   }
  ],
  "observaciones": [
