@@ -39164,6 +39164,37 @@
    "nivel_final": 17,
    "causa_derrota_si_confirmada": "Cazabichos (Pinsir Nv18, Bicho) en mapa 2 con Grovyle al 27% tras el montañero",
    "aprendizaje": "Planta es débil a Bicho/Fuego/Volador: evitar bug-catcher y fire-spitter si la salud es baja; tras un combate con LOW HP ir al Centro o a nodos sin combate."
+  },
+  {
+   "run_id": "Planta-P2",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 2 (Caballero, nodo old-guy)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Budew aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11426,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Treecko",
+    "Budew",
+    "Lotad",
+    "Seedot"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Repartir Exp"
+   ],
+   "nivel_final": 11,
+   "causa_derrota_si_confirmada": "Caballero (nodo old-guy) con Aipom Nv17 contra equipo Nv11 en mapa 2",
+   "aprendizaje": "El nodo old-guy es un Caballero fuerte (+6 niveles). En Planta el mapa 1 sin entrenadores deja el equipo bajo: hacer más nodos de hierba/entrenadores en mapa 1 y evitar old-guy si el equipo va bajo."
   }
  ],
  "observaciones": [
