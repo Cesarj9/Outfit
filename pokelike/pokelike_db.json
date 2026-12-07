@@ -39476,39 +39476,39 @@
    "aprendizaje": "Los Pokémon salvajes de hierba en Mono-Planta suelen ser Bicho/Volador/Fuego y +3 niveles: desde el mapa 2 evitar nodos de hierba salvo con ventaja clara."
   },
   {
-   "id": "Planta-P12",
+   "run_id": "Planta-P12",
    "modo": "Desafío Planta",
-   "reto": "Mono-Planta",
+   "desafio_visible": "Mono-Planta",
    "inicial": "Treecko",
-   "version": "actual",
-   "fecha": "2026-12-07",
-   "alcanzado": "Mapa 4 (jefe Blaine)",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 4 (jefe Blaine)",
    "resultado": "derrota",
-   "objetivo": "Auroras Planta",
-   "auroras": [
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
     "Bulbasaur aurora (Ivysaur, perdida)",
     "Pumpkaboo aurora (ya conocida)"
    ],
-   "shinies": [],
-   "intento": 11717,
-   "bajas": 0,
-   "equipo": [
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11717,
+   "intentos_inciertos": 0,
+   "equipo_final": [
     "Pumpkaboo",
     "Breloom",
     "Ivysaur",
     "Weepinbell",
     "Grovyle"
    ],
-   "reliquias": [
+   "reliquias_finales": [
     "Cazador Shiny",
     "Raíz Energía",
     "Porcehelado",
     "Semilla Milagro",
     "Cascabel Alivio"
    ],
-   "nivel_max": 31,
-   "causa": "Jefe Blaine (Arcanine Nv40, Charizard Nv41, Ninetales Nv42) contra equipo Planta Nv27-31",
-   "leccion": "Mejor partida de Planta hasta el mapa 4: llegar al jefe Fuego con nivel ~38+ o con un tipo Agua/Roca no es posible en mono; priorizar exp (entrenadores) y Caramelos Raros antes del mapa 4."
+   "nivel_final": 31,
+   "causa_derrota_si_confirmada": "Jefe Blaine (Arcanine Nv40, Charizard Nv41, Ninetales Nv42) contra equipo Planta Nv27-31",
+   "aprendizaje": "Mejor partida de Planta (mapa 4): hay que llegar al jefe Fuego con más nivel; priorizar entrenadores y Caramelos Raros antes del mapa 4."
   }
  ],
  "observaciones": [
