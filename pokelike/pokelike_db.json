@@ -39895,6 +39895,40 @@
    "nivel_final": 7,
    "causa_derrota_si_confirmada": "Larvesta salvaje Nv5 (Bicho/Fuego, 4x contra Planta) en la hierba del mapa 1",
    "aprendizaje": "Incluso en el mapa 1 la hierba puede traer Bicho/Fuego (Larvesta) que barre a Planta; los entrenadores dan más exp (la hierba subía solo 1 nivel por combate). Preferir entrenadores también en el mapa 1."
+  },
+  {
+   "run_id": "Planta-P25",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 4 (Escupefuegos)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Carnivine aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 12367,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Carnivine",
+    "Tropius",
+    "Breloom",
+    "Grovyle",
+    "Venusaur"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Banda Focus",
+    "Piedra Hoja",
+    "Polvo Estelar"
+   ],
+   "nivel_final": 33,
+   "causa_derrota_si_confirmada": "Escupefuegos del mapa 4 (Magmortar Nv40, Arcanine Nv40 a 27/122) obligatorio en la ruta, equipo Nv29-33",
+   "aprendizaje": "En el mapa 4 los Escupefuegos llevan Nv40: no elegir una ruta que termine forzando un Escupefuegos; mirar la ruta completa hasta el Centro antes de elegir rama."
   }
  ],
  "observaciones": [

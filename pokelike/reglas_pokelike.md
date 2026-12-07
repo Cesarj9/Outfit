@@ -380,3 +380,4 @@ Verificar todo en el PC real antes de usarlo.
 - Planta-P22: DERROTA ante Team Rocket (Roselia Nv18) en mapa 2 con 3 miembros Nv15. Aurora Sunkern perdida.
 - Planta-P23: DERROTA ante anciano (Zangoose Nv16) en mapa 2 con 4 miembros Nv13. Aurora Chespin perdida.
 - Planta-P24: DERROTA ante Larvesta salvaje Nv5 en hierba del mapa 1 (equipo Nv7). Aurora Cacnea perdida. La hierba da poca exp y puede traer Bicho/Fuego: preferir entrenadores.
+- Planta-P25: DERROTA ante Escupefuegos del mapa 4 (Magmortar/Arcanine Nv40) forzado por la ruta, equipo Nv29-33. Aurora Carnivine perdida. Planificar la ruta completa evitando ramas que obliguen a Escupefuegos.
