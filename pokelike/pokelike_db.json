@@ -39416,6 +39416,34 @@
    "nivel_final": 14,
    "causa_derrota_si_confirmada": "Tras la hierba del mapa 2 Treecko quedó KO y Chikorita al 19%; el nodo ? fue un Entrenador Guay (Kadabra Nv18)",
    "aprendizaje": "Tras un combate con LOW HP no seguir la ruta encadenada: parar y valorar el Centro. Los nodos ? pueden ser entrenadores fuertes."
+  },
+  {
+   "run_id": "Planta-P10",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 1 (jefe Misty)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Pansage aurora (Simisage, perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11628,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Simisage",
+    "Treecko"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía"
+   ],
+   "nivel_final": 7,
+   "causa_derrota_si_confirmada": "Jefe Misty (Staryu Nv10, Lapras Nv11) con equipo Nv7 de 2 miembros: el mapa solo tuvo 1 combate (nodos ? con shinies repetidos, captura con huida)",
+   "aprendizaje": "Elegir ruta del mapa 1 con al menos 3 combates garantizados (hierba/entrenadores); los ? no son fiables para exp."
   }
  ],
  "observaciones": [
