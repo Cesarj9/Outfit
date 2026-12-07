@@ -384,3 +384,4 @@ Verificar todo en el PC real antes de usarlo.
 - Planta-P26: DERROTA ante Janine (mapa 2, Veneno Nv18-19) con equipo Nv14. Aurora Tangela perdida.
 - P27: Chikorita aurora llegó a mapa 6; ganó jefe Psíquico m5; perdió vs Team Rocket Nv61 en m6. Con desventaja de ~20 niveles, evitar trainers opcionales en m6.
 - P28: Tangela aurora; perdió vs Cazabichos (Butterfree Nv17) en m2. REGLA: nunca elegir bug-catcher con equipo planta.
+- P29: Cacnea aurora; ganó Grant m2; perdió vs Team Rocket Nv26 (Veneno) en m3 con equipo Nv14. REGLA: Team Rocket ≈ +12 niveles y Veneno, evitarlo.

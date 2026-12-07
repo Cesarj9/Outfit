@@ -40001,6 +40001,26 @@
    "nivel_final": "13",
    "causa_derrota_si_confirmada": "Cazabichos mapa 2 (Butterfree Nv17)",
    "aprendizaje": "Cazabichos en mapa 2 con Butterfree barre a equipo planta: no elegir nodos bug-catcher."
+  },
+  {
+   "run_id": "Planta-P29",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "3",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "12746",
+   "intentos_inciertos": "0",
+   "equipo_final": "Treecko, Cacnea(aurora), Tangela, Turtwig, Shroomish, Tropius (todos Nv14)",
+   "reliquias_finales": "Shiny Hunter, Energy Root, Focus Sash, Power Bracer",
+   "nivel_final": "14",
+   "causa_derrota_si_confirmada": "Team Rocket mapa 3 (Croagunk/Skorupi Nv26)",
+   "aprendizaje": "Ganado Grant (Amaura) en m2. Team Rocket va ~+12 niveles y con Veneno: evitar Rocket si el equipo está bajo de nivel."
   }
  ],
  "observaciones": [
