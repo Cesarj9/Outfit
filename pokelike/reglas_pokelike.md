@@ -403,3 +403,7 @@ Verificar todo en el PC real antes de usarlo.
 - REGLA (César, 7-dic): el juego se centra en como máximo 3 Pokémon del equipo, no en los 6. Caramelo Raro SIEMPRE al Pokémon principal (el carry), nunca a los de nivel bajo. Objetos y orden de combate también para los 3 principales. Ruta con el máximo de entrenadores posible.
 - REGLA (7-dic): NUNCA dejar una pantalla de elección (reliquia, Catálogo Rotom, objeto) abierta esperando a César: si el navegador/contenedor cae, al recargar la elección se pierde (se perdió Abono Brote del Catálogo Rotom). Pedir la decisión completa ANTES de coger algo que abre otra elección; si hay una elección pendiente y cae el navegador, avisar antes de recargar.
 - REGLA (César, recordada 7-dic): en TODOS los nodos de captura (Pokéball, hierba con captura, ?), si no sale shiny ni aurora, refrescar (reroll) las cartas antes de elegir. No refrescar encima de un shiny/aurora. No usar NOREROLL en capturas.
+
+## Regla (7-dic, partida conjunta Bulbasaur aurora): no dar información sin verificar
+- El panel de ficha muestra textos sueltos de otros elementos (p. ej. "Objeto | Metrónomo" aparece aunque el Pokémon no lo lleve). Verificar objetos equipados leyendo los iconos de cada `.team-slot` (alt/title de las imágenes), nunca deducirlos del texto del panel.
+- Si un dato no está claro, decir "no lo sé / lo compruebo" en vez de afirmarlo.
