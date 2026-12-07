@@ -393,3 +393,4 @@ Verificar todo en el PC real antes de usarlo.
 - P35: Snover aurora (Abomasnow con Piedra Lunar); ganó m1; perdió vs Científico (Grimer Nv20) en m2 con Nv13. Evitar científicos (Veneno).
 - P36: Chespin aurora; ganó m1 y Grant m2 (equipo 6, Nv20); perdió vs Jasmine (Acero) m3 por poco. Hierba en m3 desgasta mucho.
 - P37: Petilil aurora (Lilligant); 3 entrenadores en m2 con éxito; Bugsy (Bicho) barrió al equipo Nv19 sin apenas daño.
+- P38: Cacnea aurora (Cacturne); Bugsy m2 de nuevo; Tropius+Metrónomo no bastó a Nv15.

@@ -40181,6 +40181,26 @@
    "nivel_final": "19",
    "causa_derrota_si_confirmada": "Bugsy mapa 2 (Beedrill/Butterfree Nv18-19) sin apenas daño",
    "aprendizaje": "Bugsy (Bicho) es prácticamente imbatible para mono-planta a Nv19; si el jefe de m2 es Bugsy, hace falta Volador/Fuego/Roca atacante o mucho más nivel."
+  },
+  {
+   "run_id": "Planta-P38",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "2",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "12952",
+   "intentos_inciertos": "0",
+   "equipo_final": "Tropius (Metrónomo), Snover, Cacturne(aurora), Treecko (Nv13-17)",
+   "reliquias_finales": "Shiny Hunter, Energy Root, Exp. Share",
+   "nivel_final": "17",
+   "causa_derrota_si_confirmada": "Bugsy mapa 2 (Beedrill/Butterfree Nv18-19)",
+   "aprendizaje": "Segundo Bugsy seguido: incluso con Tropius+Metrónomo (Volador) no basta a Nv15. Bugsy requiere equipo de 6 a Nv22+."
   }
  ],
  "observaciones": [
