@@ -39835,6 +39835,37 @@
    "nivel_final": 15,
    "causa_derrota_si_confirmada": "Team Rocket del mapa 2 (Roselia Nv18) contra 3 miembros Nv15",
    "aprendizaje": "Con solo 3 miembros Nv15 el Team Rocket del mapa 2 sigue siendo letal; si el mapa obliga a pasar por Rocket, llegar con 4 miembros y Nv18+."
+  },
+  {
+   "run_id": "Planta-P23",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 2 (anciano)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Chespin aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 12267,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Treecko",
+    "Chespin",
+    "Sewaddle",
+    "Tropius"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Gema Planta"
+   ],
+   "nivel_final": 13,
+   "causa_derrota_si_confirmada": "Anciano del mapa 2 (Zangoose Nv16, quedó a 6 PS) contra 4 miembros Nv13",
+   "aprendizaje": "El anciano no siempre es seguro: también combate. Con Nv13 al empezar el mapa 2 cualquier entrenador +3 es peligroso; el mapa 1 necesita más combates (objetivo Nv15+)."
   }
  ],
  "observaciones": [
