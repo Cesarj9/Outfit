@@ -40141,6 +40141,26 @@
    "nivel_final": "13",
    "causa_derrota_si_confirmada": "Científico mapa 2 (Grimer Nv20, Veneno)",
    "aprendizaje": "Ruta de objetos en m2 deja Nv13 frente a entrenadores Nv20. Veneno es el gran enemigo: incluir montañeros/pescadores (Roca/Agua) para subir nivel y evitar científicos."
+  },
+  {
+   "run_id": "Planta-P36",
+   "modo": "Desafío diario Mono-Planta",
+   "desafio_visible": "Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "3",
+   "resultado": "derrota",
+   "objetivos": "Aurora planta del primer nodo",
+   "capturas_pendientes": "",
+   "capturas_registradas_pc": "",
+   "intentos_primer_nodo_confirmados": "12861",
+   "intentos_inciertos": "0",
+   "equipo_final": "Bayleef, Phantump, Ferroseed, Grovyle, Quilladin(aurora), Gloom (Nv21-25)",
+   "reliquias_finales": "Shiny Hunter, Energy Root, Jaboca Berry, Big Root",
+   "nivel_final": "25",
+   "causa_derrota_si_confirmada": "Jasmine mapa 3 (Onix/Pineco/Skarmory Nv28-30), quedó Skarmory 33/79",
+   "aprendizaje": "Ganado m1 (Agua) y Grant m2 con equipo completo Nv18-20 (3 entrenadores en m2). En m3 la hierba debilitó a 3; mejor entrenadores. Jasmine (Acero) requiere más nivel/Fuego-Lucha."
   }
  ],
  "observaciones": [

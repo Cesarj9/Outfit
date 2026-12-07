@@ -391,3 +391,4 @@ Verificar todo en el PC real antes de usarlo.
 - P33: Chikorita aurora (Bayleef con Piedra Lunar); perdió vs Stunky salvaje Nv16 en hierba m2 (forzada) con equipo Nv10 de 3.
 - P34: Tangela aurora; ganó m1 (Agua); en m2 hierba + ? (combate) desgastaron y perdió vs Tangela salvaje Nv20.
 - P35: Snover aurora (Abomasnow con Piedra Lunar); ganó m1; perdió vs Científico (Grimer Nv20) en m2 con Nv13. Evitar científicos (Veneno).
+- P36: Chespin aurora; ganó m1 y Grant m2 (equipo 6, Nv20); perdió vs Jasmine (Acero) m3 por poco. Hierba en m3 desgasta mucho.
