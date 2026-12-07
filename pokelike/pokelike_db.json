@@ -39353,6 +39353,38 @@
    "nivel_final": 9,
    "causa_derrota_si_confirmada": "Croagunk salvaje Nv15 (Veneno/Lucha) en la primera hierba del mapa 2 con equipo Nv9",
    "aprendizaje": "En mapa 1 hice 4 capturas y solo 1 entrenador: el equipo llegó a Nv9 al mapa 2 (rivales Nv14-15). En Planta el mapa 1 debe ser de entrenadores/hierba (Nv13+ antes del jefe) y capturar en el mapa 2."
+  },
+  {
+   "run_id": "Planta-P8",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 3 (hierba, Durant salvaje)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Cherubi aurora (perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11614,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Grovyle",
+    "Snover",
+    "Ivysaur",
+    "Cherubi"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Repartir Exp",
+    "Semilla Milagro"
+   ],
+   "nivel_final": 22,
+   "causa_derrota_si_confirmada": "Durant salvaje Nv25 (Bicho/Acero) en la primera hierba del mapa 3 con equipo Nv20-22",
+   "aprendizaje": "Los nodos de hierba también son peligrosos (Pokémon Bicho/Acero/Fuego más altos). Superado el jefe del mapa 2 (Amaura). Preferir entrenadores con ventaja de tipo (excursionista, pescador) y evitar hierba al empezar un mapa nuevo."
   }
  ],
  "observaciones": [
