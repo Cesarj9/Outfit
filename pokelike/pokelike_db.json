@@ -39290,6 +39290,38 @@
    "nivel_final": 71,
    "causa_derrota_si_confirmada": "Jefe mapa 8 Lysandre (Yveltal Nv102, Siniestro/Volador, Pyroar fuego) con equipo Nv66-71; solo bajó a Yveltal un 30%",
    "aprendizaje": "Mejor partida Planta hasta ahora (Piedra Lunar en mapa 1 -> Grovyle, Sceptilita -> Mega Sceptile, Disco Planta por Catálogo Rotom). Falta nivel: llegar al mapa 8 con 80+; usar Huevo Suerte/Caramelos y más entrenadores en mapas 5-7; reliquias de daño."
+  },
+  {
+   "run_id": "Planta-P6",
+   "modo": "Desafío Planta",
+   "desafio_visible": "Mono-Planta",
+   "inicial": "Treecko",
+   "version_juego": "actual",
+   "fecha_inicio": "2026-12-07",
+   "mapa_actual": "Mapa 2 (jefe Bugsy)",
+   "resultado": "derrota",
+   "objetivos": "Auroras Planta",
+   "capturas_pendientes": [
+    "Chespin aurora (Quilladin, perdida)"
+   ],
+   "capturas_registradas_pc": [],
+   "intentos_primer_nodo_confirmados": 11543,
+   "intentos_inciertos": 0,
+   "equipo_final": [
+    "Tropius",
+    "Roselia",
+    "Bellsprout",
+    "Grovyle",
+    "Quilladin"
+   ],
+   "reliquias_finales": [
+    "Cazador Shiny",
+    "Raíz Energía",
+    "Brazal Recio"
+   ],
+   "nivel_final": 19,
+   "causa_derrota_si_confirmada": "Jefe Bugsy (Beedrill Nv18, Butterfree Nv19 Bicho/Volador) con 5 miembros Nv18-19; Butterfree sin daño",
+   "aprendizaje": "Bugsy es el muro de Planta: 2 derrotas. Hace falta Nv25+ al llegar o reliquias defensivas; quizá ir más por entrenadores/hierba en mapa 2 y no por capturas."
   }
  ],
  "observaciones": [
