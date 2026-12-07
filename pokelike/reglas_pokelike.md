@@ -422,3 +422,4 @@ Verificar todo en el PC real antes de usarlo.
 ## Lección P48-P49 (Mono-Planta, mapa 2)
 - En el mapa 2 los Pokémon salvajes de la hierba son Nv16 y el equipo llega a Nv10-12: dos derrotas seguidas (Sigilyph, Pinsir). EVITAR la hierba al principio del mapa 2; preferir entrenadores, objetos, capturas y ? hasta tener ventaja de nivel.
 - P51: en el mapa 2 del diario Mono-Planta todas las rutas pasaban por hierba; Farfetch'd Nv17 (Volador) barrió al equipo Nv13. Antes de esa hierba, el líder debe llegar a ~Nv16 o más y llevar un movimiento que no sea Planta si hay tutor.
+- P52 (mejor Mono-Planta, mapa 5): ruta sin hierba en el mapa 2 funcionó. Intercambiar Pokémon debilitados en nodos de intercambio (vuelven +3 niveles y con PS llenos). En el mapa 5 el Team Rocket es Nv52 contra equipo Nv24-29: evitarlo. Mirar siempre las cartas antes de rerollear (rr3.sh ya conserva shiny/aurora).
