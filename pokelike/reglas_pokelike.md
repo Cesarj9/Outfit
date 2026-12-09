@@ -424,3 +424,6 @@ Verificar todo en el PC real antes de usarlo.
 - P51: en el mapa 2 del diario Mono-Planta todas las rutas pasaban por hierba; Farfetch'd Nv17 (Volador) barrió al equipo Nv13. Antes de esa hierba, el líder debe llegar a ~Nv16 o más y llevar un movimiento que no sea Planta si hay tutor.
 - P52 (mejor Mono-Planta, mapa 5): ruta sin hierba en el mapa 2 funcionó. Intercambiar Pokémon debilitados en nodos de intercambio (vuelven +3 niveles y con PS llenos). En el mapa 5 el Team Rocket es Nv52 contra equipo Nv24-29: evitarlo. Mirar siempre las cartas antes de rerollear (rr3.sh ya conserva shiny/aurora).
 - P53 (Mono-Lucha, Heracross): no mejorar nunca el movimiento de Mega Heracross (pega 3 veces con el inicial). Primer nodo: refrescar hasta aurora nuevo; resto de capturas: si no hay aurora nuevo, refrescar los 3 y elegir aurora > shiny > normal (César, 9-dic). El Alto Mando del mapa 9 son 5 combates seguidos sin curar (Nv106-116+).
+
+- (P60) Los nodos 'old-guy' (Caballero) son combates duros (~+9 niveles, Staraptor/Porygon-Z). No entrar con el MVP bajo de PS ni sin margen de nivel; preferir hierba/entrenadores normales antes del Centro.
+- (P60) cap.sh solo detecta aurora nuevo en la primera lectura: tras refrescar, revisar si alguna carta aurora no tiene 'Ya está en tu PC' (Machop y Hitmonchan aurora eran nuevos).
