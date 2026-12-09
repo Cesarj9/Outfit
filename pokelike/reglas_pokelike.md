@@ -427,3 +427,8 @@ Verificar todo en el PC real antes de usarlo.
 
 - (P60) Los nodos 'old-guy' (Caballero) son combates duros (~+9 niveles, Staraptor/Porygon-Z). No entrar con el MVP bajo de PS ni sin margen de nivel; preferir hierba/entrenadores normales antes del Centro.
 - (P60) cap.sh solo detecta aurora nuevo en la primera lectura: tras refrescar, revisar si alguna carta aurora no tiene 'Ya está en tu PC' (Machop y Hitmonchan aurora eran nuevos).
+
+## Reglas de César para el diario Mono-Lucha (9-dic)
+- No ir nunca a por nodos legendarios. Si la ruta obliga a pasar por uno, capturar solo si hay hueco libre en el equipo o si el legendario es shiny/aurora; si el equipo está lleno, no capturar.
+- No capturar el tercer Pokémon hasta el mapa 3, salvo que sea obligatorio (por ejemplo, un shiny o aurora, que sí se captura).
+- Primer nodo: refrescar siempre hasta conseguir un aurora nuevo.
