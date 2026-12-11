@@ -1,0 +1,5318 @@
+{
+ "desc": "311 / 313 líneas: los Pokémon con los que puedes empezar una partida",
+ "arr": [
+  {
+   "num": "#001",
+   "name": "Bulbasaur",
+   "types": [
+    "PLANTA",
+    "VENENO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/1.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#004",
+   "name": "Charmander",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/4.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#007",
+   "name": "Squirtle",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/7.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#010",
+   "name": "Caterpie",
+   "types": [
+    "BICHO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/10.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#013",
+   "name": "Weedle",
+   "types": [
+    "BICHO",
+    "VENENO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/13.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#016",
+   "name": "Pidgey",
+   "types": [
+    "NORMAL",
+    "VOLADOR"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/16.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#019",
+   "name": "Rattata",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/19.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#021",
+   "name": "Spearow",
+   "types": [
+    "NORMAL",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/21.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#023",
+   "name": "Ekans",
+   "types": [
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/23.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#027",
+   "name": "Sandshrew",
+   "types": [
+    "TIERRA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/27.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#029",
+   "name": "Nidoran♀",
+   "types": [
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/29.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#032",
+   "name": "Nidoran♂",
+   "types": [
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/32.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#037",
+   "name": "Vulpix",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/37.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#041",
+   "name": "Zubat",
+   "types": [
+    "VENENO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/41.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#043",
+   "name": "Oddish",
+   "types": [
+    "PLANTA",
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/43.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#046",
+   "name": "Paras",
+   "types": [
+    "BICHO",
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/46.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#048",
+   "name": "Venonat",
+   "types": [
+    "BICHO",
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/48.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#050",
+   "name": "Diglett",
+   "types": [
+    "TIERRA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/50.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#052",
+   "name": "Meowth",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/52.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#054",
+   "name": "Psyduck",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/54.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#056",
+   "name": "Mankey",
+   "types": [
+    "LUCHA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/56.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#058",
+   "name": "Growlithe",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/58.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#060",
+   "name": "Poliwag",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/60.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#063",
+   "name": "Abra",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/63.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#066",
+   "name": "Machop",
+   "types": [
+    "LUCHA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/66.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#069",
+   "name": "Bellsprout",
+   "types": [
+    "PLANTA",
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/69.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#072",
+   "name": "Tentacool",
+   "types": [
+    "AGUA",
+    "VENENO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/72.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#074",
+   "name": "Geodude",
+   "types": [
+    "ROCA",
+    "TIERRA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/74.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#077",
+   "name": "Ponyta",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/77.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#079",
+   "name": "Slowpoke",
+   "types": [
+    "AGUA",
+    "PSÍQUICO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/79.png",
+   "fav": "pc-fav-btn active",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#081",
+   "name": "Magnemite",
+   "types": [
+    "ELÉCTRICO",
+    "ACERO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/81.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#083",
+   "name": "Farfetch’d",
+   "types": [
+    "NORMAL",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/83.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#084",
+   "name": "Doduo",
+   "types": [
+    "NORMAL",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/84.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#086",
+   "name": "Seel",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/86.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#088",
+   "name": "Grimer",
+   "types": [
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/88.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#090",
+   "name": "Shellder",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/90.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#092",
+   "name": "Gastly",
+   "types": [
+    "FANTASMA",
+    "VENENO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/92.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#095",
+   "name": "Onix",
+   "types": [
+    "ROCA",
+    "TIERRA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/95.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#096",
+   "name": "Drowzee",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/96.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#098",
+   "name": "Krabby",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/98.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#100",
+   "name": "Voltorb",
+   "types": [
+    "ELÉCTRICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/100.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#102",
+   "name": "Exeggcute",
+   "types": [
+    "PLANTA",
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/102.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#104",
+   "name": "Cubone",
+   "types": [
+    "TIERRA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/104.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#108",
+   "name": "Lickitung",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/108.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#109",
+   "name": "Koffing",
+   "types": [
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/109.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#111",
+   "name": "Rhyhorn",
+   "types": [
+    "TIERRA",
+    "ROCA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/111.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#114",
+   "name": "Tangela",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/114.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#115",
+   "name": "Kangaskhan",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/115.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#116",
+   "name": "Horsea",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/116.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#118",
+   "name": "Goldeen",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/118.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#120",
+   "name": "Staryu",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/120.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#123",
+   "name": "Scyther",
+   "types": [
+    "BICHO",
+    "VOLADOR"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/123.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#127",
+   "name": "Pinsir",
+   "types": [
+    "BICHO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/127.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#128",
+   "name": "Tauros",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/128.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#129",
+   "name": "Magikarp",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/129.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#131",
+   "name": "Lapras",
+   "types": [
+    "AGUA",
+    "HIELO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/131.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#132",
+   "name": "Ditto",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/132.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#133",
+   "name": "Eevee",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/133.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#137",
+   "name": "Porygon",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/137.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#138",
+   "name": "Omanyte",
+   "types": [
+    "ROCA",
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/138.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#140",
+   "name": "Kabuto",
+   "types": [
+    "ROCA",
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/140.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#142",
+   "name": "Aerodactyl",
+   "types": [
+    "ROCA",
+    "VOLADOR"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/142.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#144",
+   "name": "Articuno",
+   "types": [
+    "HIELO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/144.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#145",
+   "name": "Zapdos",
+   "types": [
+    "ELÉCTRICO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/145.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#146",
+   "name": "Moltres",
+   "types": [
+    "FUEGO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/146.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#147",
+   "name": "Dratini",
+   "types": [
+    "DRAGÓN"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/147.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#150",
+   "name": "Mewtwo",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/150.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#151",
+   "name": "Mew",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/151.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#152",
+   "name": "Chikorita",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/152.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#155",
+   "name": "Cyndaquil",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/155.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#158",
+   "name": "Totodile",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/158.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#161",
+   "name": "Sentret",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/161.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#163",
+   "name": "Hoothoot",
+   "types": [
+    "NORMAL",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/163.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#165",
+   "name": "Ledyba",
+   "types": [
+    "BICHO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/165.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#167",
+   "name": "Spinarak",
+   "types": [
+    "BICHO",
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/167.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#170",
+   "name": "Chinchou",
+   "types": [
+    "AGUA",
+    "ELÉCTRICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/170.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#172",
+   "name": "Pichu",
+   "types": [
+    "ELÉCTRICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/172.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#173",
+   "name": "Cleffa",
+   "types": [
+    "HADA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/173.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#174",
+   "name": "Igglybuff",
+   "types": [
+    "NORMAL",
+    "HADA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/174.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#175",
+   "name": "Togepi",
+   "types": [
+    "HADA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/175.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#177",
+   "name": "Natu",
+   "types": [
+    "PSÍQUICO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/177.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#179",
+   "name": "Mareep",
+   "types": [
+    "ELÉCTRICO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/179.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#187",
+   "name": "Hoppip",
+   "types": [
+    "PLANTA",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/187.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#190",
+   "name": "Aipom",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/190.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#191",
+   "name": "Sunkern",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/191.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#193",
+   "name": "Yanma",
+   "types": [
+    "BICHO",
+    "VOLADOR"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/193.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#194",
+   "name": "Wooper",
+   "types": [
+    "AGUA",
+    "TIERRA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/194.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#198",
+   "name": "Murkrow",
+   "types": [
+    "SINIESTRO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/198.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#200",
+   "name": "Misdreavus",
+   "types": [
+    "FANTASMA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/200.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#201",
+   "name": "Unown",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/201.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#203",
+   "name": "Girafarig",
+   "types": [
+    "NORMAL",
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/203.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#204",
+   "name": "Pineco",
+   "types": [
+    "BICHO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/204.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#206",
+   "name": "Dunsparce",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/206.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#207",
+   "name": "Gligar",
+   "types": [
+    "TIERRA",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/207.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#209",
+   "name": "Snubbull",
+   "types": [
+    "HADA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/209.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#211",
+   "name": "Qwilfish",
+   "types": [
+    "AGUA",
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/211.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#213",
+   "name": "Shuckle",
+   "types": [
+    "BICHO",
+    "ROCA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/213.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#214",
+   "name": "Heracross",
+   "types": [
+    "BICHO",
+    "LUCHA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/214.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#215",
+   "name": "Sneasel",
+   "types": [
+    "SINIESTRO",
+    "HIELO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/215.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#216",
+   "name": "Teddiursa",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/216.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#218",
+   "name": "Slugma",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/218.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#220",
+   "name": "Swinub",
+   "types": [
+    "HIELO",
+    "TIERRA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/220.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#222",
+   "name": "Corsola",
+   "types": [
+    "AGUA",
+    "ROCA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/222.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#223",
+   "name": "Remoraid",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/223.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#225",
+   "name": "Delibird",
+   "types": [
+    "HIELO",
+    "VOLADOR"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/225.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#227",
+   "name": "Skarmory",
+   "types": [
+    "ACERO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/227.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#228",
+   "name": "Houndour",
+   "types": [
+    "SINIESTRO",
+    "FUEGO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/228.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#231",
+   "name": "Phanpy",
+   "types": [
+    "TIERRA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/231.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#234",
+   "name": "Stantler",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/234.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#235",
+   "name": "Smeargle",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/235.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#236",
+   "name": "Tyrogue",
+   "types": [
+    "LUCHA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/236.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#238",
+   "name": "Smoochum",
+   "types": [
+    "HIELO",
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/238.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#239",
+   "name": "Elekid",
+   "types": [
+    "ELÉCTRICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/239.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#240",
+   "name": "Magby",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/240.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#241",
+   "name": "Miltank",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/241.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#243",
+   "name": "Raikou",
+   "types": [
+    "ELÉCTRICO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/243.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#244",
+   "name": "Entei",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/244.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#245",
+   "name": "Suicune",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/245.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#246",
+   "name": "Larvitar",
+   "types": [
+    "ROCA",
+    "TIERRA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/246.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#249",
+   "name": "Lugia",
+   "types": [
+    "PSÍQUICO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/249.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#250",
+   "name": "Ho-Oh",
+   "types": [
+    "FUEGO",
+    "VOLADOR"
+   ],
+   "buff": "50",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/250.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#251",
+   "name": "Celebi",
+   "types": [
+    "PSÍQUICO",
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/251.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#252",
+   "name": "Treecko",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/252.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#255",
+   "name": "Torchic",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/255.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#258",
+   "name": "Mudkip",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/258.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#261",
+   "name": "Poochyena",
+   "types": [
+    "SINIESTRO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/261.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#263",
+   "name": "Zigzagoon",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/263.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#265",
+   "name": "Wurmple",
+   "types": [
+    "BICHO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/265.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#270",
+   "name": "Lotad",
+   "types": [
+    "AGUA",
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/270.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#273",
+   "name": "Seedot",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/273.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#276",
+   "name": "Taillow",
+   "types": [
+    "NORMAL",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/276.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#278",
+   "name": "Wingull",
+   "types": [
+    "AGUA",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/278.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#280",
+   "name": "Ralts",
+   "types": [
+    "PSÍQUICO",
+    "HADA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/280.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#283",
+   "name": "Surskit",
+   "types": [
+    "BICHO",
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/283.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#285",
+   "name": "Shroomish",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/285.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#287",
+   "name": "Slakoth",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/287.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#290",
+   "name": "Nincada",
+   "types": [
+    "BICHO",
+    "TIERRA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/290.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#292",
+   "name": "Shedinja",
+   "types": [
+    "BICHO",
+    "FANTASMA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/292.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#293",
+   "name": "Whismur",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/293.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#296",
+   "name": "Makuhita",
+   "types": [
+    "LUCHA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/296.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#298",
+   "name": "Azurill",
+   "types": [
+    "NORMAL",
+    "HADA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/298.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#299",
+   "name": "Nosepass",
+   "types": [
+    "ROCA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/299.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#300",
+   "name": "Skitty",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/300.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#302",
+   "name": "Sableye",
+   "types": [
+    "SINIESTRO",
+    "FANTASMA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/302.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#303",
+   "name": "Mawile",
+   "types": [
+    "ACERO",
+    "HADA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/303.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#304",
+   "name": "Aron",
+   "types": [
+    "ACERO",
+    "ROCA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/304.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#307",
+   "name": "Meditite",
+   "types": [
+    "LUCHA",
+    "PSÍQUICO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/307.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#309",
+   "name": "Electrike",
+   "types": [
+    "ELÉCTRICO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/309.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#311",
+   "name": "Plusle",
+   "types": [
+    "ELÉCTRICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/311.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#312",
+   "name": "Minun",
+   "types": [
+    "ELÉCTRICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/312.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#313",
+   "name": "Volbeat",
+   "types": [
+    "BICHO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/313.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#314",
+   "name": "Illumise",
+   "types": [
+    "BICHO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/314.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#316",
+   "name": "Gulpin",
+   "types": [
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/316.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#318",
+   "name": "Carvanha",
+   "types": [
+    "AGUA",
+    "SINIESTRO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/318.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#320",
+   "name": "Wailmer",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/320.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#322",
+   "name": "Numel",
+   "types": [
+    "FUEGO",
+    "TIERRA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/322.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#324",
+   "name": "Torkoal",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/324.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#325",
+   "name": "Spoink",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/325.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#327",
+   "name": "Spinda",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/327.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#328",
+   "name": "Trapinch",
+   "types": [
+    "TIERRA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/328.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#331",
+   "name": "Cacnea",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/331.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#333",
+   "name": "Swablu",
+   "types": [
+    "NORMAL",
+    "VOLADOR"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/333.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#335",
+   "name": "Zangoose",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/335.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#336",
+   "name": "Seviper",
+   "types": [
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/336.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#337",
+   "name": "Lunatone",
+   "types": [
+    "ROCA",
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/337.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#338",
+   "name": "Solrock",
+   "types": [
+    "ROCA",
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/338.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#339",
+   "name": "Barboach",
+   "types": [
+    "AGUA",
+    "TIERRA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/339.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#341",
+   "name": "Corphish",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/341.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#343",
+   "name": "Baltoy",
+   "types": [
+    "TIERRA",
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/343.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#345",
+   "name": "Lileep",
+   "types": [
+    "ROCA",
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/345.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#347",
+   "name": "Anorith",
+   "types": [
+    "ROCA",
+    "BICHO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/347.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#349",
+   "name": "Feebas",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/349.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#351",
+   "name": "Castform",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/351.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#352",
+   "name": "Kecleon",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/352.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#353",
+   "name": "Shuppet",
+   "types": [
+    "FANTASMA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/353.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#355",
+   "name": "Duskull",
+   "types": [
+    "FANTASMA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/355.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#357",
+   "name": "Tropius",
+   "types": [
+    "PLANTA",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/357.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#359",
+   "name": "Absol",
+   "types": [
+    "SINIESTRO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/359.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#360",
+   "name": "Wynaut",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/360.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#361",
+   "name": "Snorunt",
+   "types": [
+    "HIELO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/361.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#363",
+   "name": "Spheal",
+   "types": [
+    "HIELO",
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/363.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#366",
+   "name": "Clamperl",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/366.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#369",
+   "name": "Relicanth",
+   "types": [
+    "AGUA",
+    "ROCA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/369.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#370",
+   "name": "Luvdisc",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/370.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#371",
+   "name": "Bagon",
+   "types": [
+    "DRAGÓN"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/371.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#374",
+   "name": "Beldum",
+   "types": [
+    "ACERO",
+    "PSÍQUICO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/374.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#377",
+   "name": "Regirock",
+   "types": [
+    "ROCA"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/377.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#378",
+   "name": "Regice",
+   "types": [
+    "HIELO"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/378.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#380",
+   "name": "Latias",
+   "types": [
+    "DRAGÓN",
+    "PSÍQUICO"
+   ],
+   "buff": "50",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/380.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#381",
+   "name": "Latios",
+   "types": [
+    "DRAGÓN",
+    "PSÍQUICO"
+   ],
+   "buff": "50",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/381.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#382",
+   "name": "Kyogre",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "50",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/382.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#383",
+   "name": "Groudon",
+   "types": [
+    "TIERRA"
+   ],
+   "buff": "50",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/383.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#384",
+   "name": "Rayquaza",
+   "types": [
+    "DRAGÓN",
+    "VOLADOR"
+   ],
+   "buff": "50",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/384.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#386",
+   "name": "Deoxys",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/386.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#387",
+   "name": "Turtwig",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/387.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#390",
+   "name": "Chimchar",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/390.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#393",
+   "name": "Piplup",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/393.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#396",
+   "name": "Starly",
+   "types": [
+    "NORMAL",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/396.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#399",
+   "name": "Bidoof",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/399.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#401",
+   "name": "Kricketot",
+   "types": [
+    "BICHO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/401.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#403",
+   "name": "Shinx",
+   "types": [
+    "ELÉCTRICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/403.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#406",
+   "name": "Budew",
+   "types": [
+    "PLANTA",
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/406.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#408",
+   "name": "Cranidos",
+   "types": [
+    "ROCA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/408.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#410",
+   "name": "Shieldon",
+   "types": [
+    "ROCA",
+    "ACERO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/410.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#412",
+   "name": "Burmy",
+   "types": [
+    "BICHO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/412.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#415",
+   "name": "Combee",
+   "types": [
+    "BICHO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/415.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#417",
+   "name": "Pachirisu",
+   "types": [
+    "ELÉCTRICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/417.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#418",
+   "name": "Buizel",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/418.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#420",
+   "name": "Cherubi",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/420.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#422",
+   "name": "Shellos",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/422.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#425",
+   "name": "Drifloon",
+   "types": [
+    "FANTASMA",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/425.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#427",
+   "name": "Buneary",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/427.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#431",
+   "name": "Glameow",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/431.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#433",
+   "name": "Chingling",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/433.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#434",
+   "name": "Stunky",
+   "types": [
+    "VENENO",
+    "SINIESTRO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/434.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#436",
+   "name": "Bronzor",
+   "types": [
+    "ACERO",
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/436.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#438",
+   "name": "Bonsly",
+   "types": [
+    "ROCA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/438.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#439",
+   "name": "Mime Jr.",
+   "types": [
+    "PSÍQUICO",
+    "HADA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/439.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#440",
+   "name": "Happiny",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/440.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#441",
+   "name": "Chatot",
+   "types": [
+    "NORMAL",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/441.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#442",
+   "name": "Spiritomb",
+   "types": [
+    "FANTASMA",
+    "SINIESTRO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/442.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#443",
+   "name": "Gible",
+   "types": [
+    "DRAGÓN",
+    "TIERRA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/443.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#446",
+   "name": "Munchlax",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/446.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#447",
+   "name": "Riolu",
+   "types": [
+    "LUCHA"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/447.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#449",
+   "name": "Hippopotas",
+   "types": [
+    "TIERRA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/449.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#451",
+   "name": "Skorupi",
+   "types": [
+    "VENENO",
+    "BICHO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/451.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#453",
+   "name": "Croagunk",
+   "types": [
+    "VENENO",
+    "LUCHA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/453.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#456",
+   "name": "Finneon",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/456.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#458",
+   "name": "Mantyke",
+   "types": [
+    "AGUA",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/458.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#459",
+   "name": "Snover",
+   "types": [
+    "PLANTA",
+    "HIELO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/459.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#479",
+   "name": "Rotom",
+   "types": [
+    "ELÉCTRICO",
+    "FANTASMA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/479.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#480",
+   "name": "Uxie",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/480.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#481",
+   "name": "Mesprit",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/481.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#482",
+   "name": "Azelf",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/482.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#483",
+   "name": "Dialga",
+   "types": [
+    "ACERO",
+    "DRAGÓN"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/483.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#484",
+   "name": "Palkia",
+   "types": [
+    "AGUA",
+    "DRAGÓN"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/484.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#485",
+   "name": "Heatran",
+   "types": [
+    "FUEGO",
+    "ACERO"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/485.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#486",
+   "name": "Regigigas",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "50",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/486.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#487",
+   "name": "Giratina",
+   "types": [
+    "FANTASMA",
+    "DRAGÓN"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/487.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#488",
+   "name": "Cresselia",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/488.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#489",
+   "name": "Phione",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/489.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#490",
+   "name": "Manaphy",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/490.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#491",
+   "name": "Darkrai",
+   "types": [
+    "SINIESTRO"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/491.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#493",
+   "name": "Arceus",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/493.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#495",
+   "name": "Snivy",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/495.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#498",
+   "name": "Tepig",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/498.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#501",
+   "name": "Oshawott",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/501.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#504",
+   "name": "Patrat",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/504.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#506",
+   "name": "Lillipup",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/506.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#509",
+   "name": "Purrloin",
+   "types": [
+    "SINIESTRO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/509.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#511",
+   "name": "Pansage",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/511.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#513",
+   "name": "Pansear",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/513.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#515",
+   "name": "Panpour",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/515.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#517",
+   "name": "Munna",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/517.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#519",
+   "name": "Pidove",
+   "types": [
+    "NORMAL",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/519.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#522",
+   "name": "Blitzle",
+   "types": [
+    "ELÉCTRICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/522.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#524",
+   "name": "Roggenrola",
+   "types": [
+    "ROCA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/524.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#527",
+   "name": "Woobat",
+   "types": [
+    "PSÍQUICO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/527.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#529",
+   "name": "Drilbur",
+   "types": [
+    "TIERRA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/529.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#531",
+   "name": "Audino",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/531.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#532",
+   "name": "Timburr",
+   "types": [
+    "LUCHA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/532.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#535",
+   "name": "Tympole",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/535.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#538",
+   "name": "Throh",
+   "types": [
+    "LUCHA"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/538.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#539",
+   "name": "Sawk",
+   "types": [
+    "LUCHA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/539.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#540",
+   "name": "Sewaddle",
+   "types": [
+    "BICHO",
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/540.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#543",
+   "name": "Venipede",
+   "types": [
+    "BICHO",
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/543.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#546",
+   "name": "Cottonee",
+   "types": [
+    "PLANTA",
+    "HADA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/546.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#548",
+   "name": "Petilil",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/548.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#550",
+   "name": "Basculin",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/550.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#551",
+   "name": "Sandile",
+   "types": [
+    "TIERRA",
+    "SINIESTRO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/551.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#554",
+   "name": "Darumaka",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/554.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#556",
+   "name": "Maractus",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/556.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#557",
+   "name": "Dwebble",
+   "types": [
+    "BICHO",
+    "ROCA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/557.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#559",
+   "name": "Scraggy",
+   "types": [
+    "SINIESTRO",
+    "LUCHA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/559.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#561",
+   "name": "Sigilyph",
+   "types": [
+    "PSÍQUICO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/561.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#562",
+   "name": "Yamask",
+   "types": [
+    "FANTASMA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/562.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#564",
+   "name": "Tirtouga",
+   "types": [
+    "AGUA",
+    "ROCA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/564.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#566",
+   "name": "Archen",
+   "types": [
+    "ROCA",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/566.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#568",
+   "name": "Trubbish",
+   "types": [
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/568.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#570",
+   "name": "Zorua",
+   "types": [
+    "SINIESTRO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/570.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#572",
+   "name": "Minccino",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/572.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#574",
+   "name": "Gothita",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/574.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#577",
+   "name": "Solosis",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/577.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#580",
+   "name": "Ducklett",
+   "types": [
+    "AGUA",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/580.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#585",
+   "name": "Deerling",
+   "types": [
+    "NORMAL",
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/585.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#587",
+   "name": "Emolga",
+   "types": [
+    "ELÉCTRICO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/587.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#588",
+   "name": "Karrablast",
+   "types": [
+    "BICHO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/588.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#590",
+   "name": "Foongus",
+   "types": [
+    "PLANTA",
+    "VENENO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/590.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#592",
+   "name": "Frillish",
+   "types": [
+    "AGUA",
+    "FANTASMA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/592.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#594",
+   "name": "Alomomola",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/594.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#595",
+   "name": "Joltik",
+   "types": [
+    "BICHO",
+    "ELÉCTRICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/595.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#597",
+   "name": "Ferroseed",
+   "types": [
+    "PLANTA",
+    "ACERO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/597.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#599",
+   "name": "Klink",
+   "types": [
+    "ACERO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/599.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#602",
+   "name": "Tynamo",
+   "types": [
+    "ELÉCTRICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/602.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#605",
+   "name": "Elgyem",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/605.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#607",
+   "name": "Litwick",
+   "types": [
+    "FANTASMA",
+    "FUEGO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/607.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#610",
+   "name": "Axew",
+   "types": [
+    "DRAGÓN"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/610.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#613",
+   "name": "Cubchoo",
+   "types": [
+    "HIELO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/613.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#615",
+   "name": "Cryogonal",
+   "types": [
+    "HIELO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/615.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#616",
+   "name": "Shelmet",
+   "types": [
+    "BICHO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/616.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#618",
+   "name": "Stunfisk",
+   "types": [
+    "TIERRA",
+    "ELÉCTRICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/618.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#619",
+   "name": "Mienfoo",
+   "types": [
+    "LUCHA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/619.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#621",
+   "name": "Druddigon",
+   "types": [
+    "DRAGÓN"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/621.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#622",
+   "name": "Golett",
+   "types": [
+    "TIERRA",
+    "FANTASMA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/622.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#624",
+   "name": "Pawniard",
+   "types": [
+    "SINIESTRO",
+    "ACERO"
+   ],
+   "buff": "50",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/624.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#626",
+   "name": "Bouffalant",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/626.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#627",
+   "name": "Rufflet",
+   "types": [
+    "NORMAL",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/627.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#629",
+   "name": "Vullaby",
+   "types": [
+    "SINIESTRO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/629.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#631",
+   "name": "Heatmor",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/631.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#632",
+   "name": "Durant",
+   "types": [
+    "BICHO",
+    "ACERO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/632.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#633",
+   "name": "Deino",
+   "types": [
+    "SINIESTRO",
+    "DRAGÓN"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/633.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#636",
+   "name": "Larvesta",
+   "types": [
+    "BICHO",
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/636.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#639",
+   "name": "Terrakion",
+   "types": [
+    "ROCA",
+    "LUCHA"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/639.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#640",
+   "name": "Virizion",
+   "types": [
+    "PLANTA",
+    "LUCHA"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/640.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#641",
+   "name": "Tornadus",
+   "types": [
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/641.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#642",
+   "name": "Thundurus",
+   "types": [
+    "ELÉCTRICO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/642.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#643",
+   "name": "Reshiram",
+   "types": [
+    "DRAGÓN",
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/643.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#644",
+   "name": "Zekrom",
+   "types": [
+    "DRAGÓN",
+    "ELÉCTRICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/644.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#645",
+   "name": "Landorus",
+   "types": [
+    "TIERRA",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/645.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#646",
+   "name": "Kyurem",
+   "types": [
+    "DRAGÓN",
+    "HIELO"
+   ],
+   "buff": "50",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/646.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#647",
+   "name": "Keldeo",
+   "types": [
+    "AGUA",
+    "LUCHA"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/647.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#648",
+   "name": "Meloetta",
+   "types": [
+    "NORMAL",
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/648.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#649",
+   "name": "Genesect",
+   "types": [
+    "BICHO",
+    "ACERO"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/649.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#650",
+   "name": "Chespin",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/650.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#653",
+   "name": "Fennekin",
+   "types": [
+    "FUEGO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/653.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#656",
+   "name": "Froakie",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/656.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#659",
+   "name": "Bunnelby",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/659.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#661",
+   "name": "Fletchling",
+   "types": [
+    "NORMAL",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/661.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#664",
+   "name": "Scatterbug",
+   "types": [
+    "BICHO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/664.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#667",
+   "name": "Litleo",
+   "types": [
+    "FUEGO",
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/667.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#669",
+   "name": "Flabébé",
+   "types": [
+    "HADA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/669.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#672",
+   "name": "Skiddo",
+   "types": [
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/672.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#674",
+   "name": "Pancham",
+   "types": [
+    "LUCHA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/674.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#676",
+   "name": "Furfrou",
+   "types": [
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/676.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#677",
+   "name": "Espurr",
+   "types": [
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/677.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#679",
+   "name": "Honedge",
+   "types": [
+    "ACERO",
+    "FANTASMA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/679.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#682",
+   "name": "Spritzee",
+   "types": [
+    "HADA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/682.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#684",
+   "name": "Swirlix",
+   "types": [
+    "HADA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/684.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#686",
+   "name": "Inkay",
+   "types": [
+    "SINIESTRO",
+    "PSÍQUICO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/686.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#688",
+   "name": "Binacle",
+   "types": [
+    "ROCA",
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/688.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#690",
+   "name": "Skrelp",
+   "types": [
+    "VENENO",
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/690.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#692",
+   "name": "Clauncher",
+   "types": [
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/692.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#694",
+   "name": "Helioptile",
+   "types": [
+    "ELÉCTRICO",
+    "NORMAL"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/694.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#696",
+   "name": "Tyrunt",
+   "types": [
+    "ROCA",
+    "DRAGÓN"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/696.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#698",
+   "name": "Amaura",
+   "types": [
+    "ROCA",
+    "HIELO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/698.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#701",
+   "name": "Hawlucha",
+   "types": [
+    "LUCHA",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/701.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#702",
+   "name": "Dedenne",
+   "types": [
+    "ELÉCTRICO",
+    "HADA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/702.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#703",
+   "name": "Carbink",
+   "types": [
+    "ROCA",
+    "HADA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/703.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#704",
+   "name": "Goomy",
+   "types": [
+    "DRAGÓN"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/704.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#707",
+   "name": "Klefki",
+   "types": [
+    "ACERO",
+    "HADA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/707.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#708",
+   "name": "Phantump",
+   "types": [
+    "FANTASMA",
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/708.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#710",
+   "name": "Pumpkaboo",
+   "types": [
+    "FANTASMA",
+    "PLANTA"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/710.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#712",
+   "name": "Bergmite",
+   "types": [
+    "HIELO"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny",
+   "sprite": "img/sprites/pokemon/shiny/712.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "¡Variocolor!",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#714",
+   "name": "Noibat",
+   "types": [
+    "VOLADOR",
+    "DRAGÓN"
+   ],
+   "buff": "0",
+   "cls": "dex-card pc-dex-card--shiny pc-dex-card--aurora",
+   "sprite": "img/sprites/pokemon/aurora/714.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#716",
+   "name": "Xerneas",
+   "types": [
+    "HADA"
+   ],
+   "buff": "10",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/716.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "10 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#717",
+   "name": "Yveltal",
+   "types": [
+    "SINIESTRO",
+    "VOLADOR"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/717.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#718",
+   "name": "Zygarde",
+   "types": [
+    "DRAGÓN",
+    "TIERRA"
+   ],
+   "buff": "50",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/718.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#719",
+   "name": "Diancie",
+   "types": [
+    "ROCA",
+    "HADA"
+   ],
+   "buff": "50",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/719.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "50 puntos de mejora",
+    "Favorito"
+   ]
+  },
+  {
+   "num": "#721",
+   "name": "Volcanion",
+   "types": [
+    "FUEGO",
+    "AGUA"
+   ],
+   "buff": "0",
+   "cls": "dex-card",
+   "sprite": "img/sprites/pokemon/721.png",
+   "fav": "pc-fav-btn",
+   "extra": [
+    "Favorito"
+   ]
+  }
+ ]
+}

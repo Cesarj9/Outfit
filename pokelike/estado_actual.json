@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-11-27",
+  "fecha": "2026-12-11",
   "version_juego": "v3.9",
   "bloqueo": "",
-  "modo_desafio": "Desafío diario Mono-Roca (César, 2026-11-26 noche)",
+  "modo_desafio": "Desafío diario Mono-Tierra con Groudon (César, 11-dic)",
   "inicial": "Aron (Mega Aggron)",
-  "objetivo_actual": "4-dic: diario Mono-Fuego con Charmander aurora (Mega-Charizard Y) + Teralito Fuego; mision: auroras de Fuego que faltan (Vulpix, Growlithe, Ponyta, Slugma, Magby, Torchic, Numel, Tepig, Darumaka, Heatmor). Primer nodo: aurora nueva sin limite. Ganar para guardar.",
+  "objetivo_actual": "11-dic: diario Mono-Tierra con Groudon (siempre primero hasta el Alto Mando). Meta: Groudon Primigenio (18/50 MVP). Primer nodo: 20 intentos de aurora nuevo; si no, el siguiente aurora o shiny. Legendario extra solo con reliquia Resonancia. Objetos: Arena Fina, Campana Concha, Restos.",
   "objetivos_registrados_verificados_por_este_agente": [
     "Charmander aurora (PC+Pokédex)",
     "Tentacool aurora (PC+Pokédex)",
@@ -92,5 +92,21 @@
   "auroras_nuevas_detectadas_4dic": [
     "Torkoal",
     "Girafarig"
-  ]
+  ],
+  "refresco_2026_12_11": {
+    "dinero": 222309,
+    "groudon_primigenio_mvp": "18/50",
+    "pc": "311/313 líneas (faltan Carnivine, Vanillite)",
+    "pokedex": "721/721, shiny 694/721, aurora 597/721",
+    "tierra_sin_aurora_pokedex": [
+      "Rhydon",
+      "Groudon",
+      "Sandile",
+      "Krokorok",
+      "Krookodile",
+      "Stunfisk",
+      "Landorus",
+      "Zygarde"
+    ]
+  }
 }
