@@ -449,3 +449,8 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
   - Si el inicial es legendario o mega, va primero hasta el Alto Mando casi siempre. Si un combate parece un suicidio, cambiarlo por otro, salvo que sea un jefe de mapa y sea seguro que gana.
   - El despertador de 2 h se actualiza cuando César indique el Pokémon.
   - Todas las demás reglas anteriores de partida quedan ANULADAS mientras se aplique la Regla primigenios, salvo que se acuerde lo contrario.
+- Ajustes aprobados por César (13-dic, "ajusta todo lo que necesites para ganar"):
+  - En los nodos de captura, si no hay shiny/aurora, refrescar (volver a tirar) antes de decidir; rellenar con normales solo tras refrescar.
+  - Se pueden capturar normales de tipo Hada o Lucha (Ralts, Kirlia, Gardevoir, Gallade, Mr. Mime, Mime Jr., Meditite, Medicham, Hatenna…) en cualquier mapa, también antes del mapa 4, si hay hueco.
+  - Ante jefes y Liga, reordenar el equipo según el rival: contra Siniestro/Bicho delante Hada o Lucha; contra Fantasma un Normal (inmune) o Hada; contra Acero un Lucha o Fuego; si no, Mewtwo delante.
+  - Mewtwo sin megapiedra: los nodos de objeto suman un poco en los mapas 2-6 para buscar Campana Concha o Restos.
