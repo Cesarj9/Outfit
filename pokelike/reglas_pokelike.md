@@ -454,3 +454,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
   - Se pueden capturar normales de tipo Hada o Lucha (Ralts, Kirlia, Gardevoir, Gallade, Mr. Mime, Mime Jr., Meditite, Medicham, Hatenna…) en cualquier mapa, también antes del mapa 4, si hay hueco.
   - Ante jefes y Liga, reordenar el equipo según el rival: contra Siniestro/Bicho delante Hada o Lucha; contra Fantasma un Normal (inmune) o Hada; contra Acero un Lucha o Fuego; si no, Mewtwo delante.
   - Mewtwo sin megapiedra: los nodos de objeto suman un poco en los mapas 2-6 para buscar Campana Concha o Restos.
+- (César 13-dic) Prioridad máxima: subir de nivel; objetivo llegar al Alto Mando con Nv90+. Ruta: entrenadores (montañero, Team Rocket, científico, policía, cazabichos) con peso alto; Comefuegos y Caballeros también desde el mapa 5; hierba poco (≈+1 nivel frente a ≈+2 de un entrenador); Pokéball solo mientras haya hueco en el equipo. Reliquias: Repartir Exp y Huevo Suerte primero.
