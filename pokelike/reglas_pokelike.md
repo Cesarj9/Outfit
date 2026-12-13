@@ -441,3 +441,11 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - Procurar tener el equipo lleno de auroras o shinys; si no salen en los nodos de captura, capturar alguno aunque no lo sea.
 - Centrarse en subir de nivel, priorizando siempre llegar al Alto Mando con el máximo nivel posible.
 - Activar el despertador (tarea programada) cada 2 horas.
+- Aclaraciones (César, 13-dic):
+  - Mapas 1-3: sí capturar shiny o aurora; normales nunca antes del mapa 4.
+  - Modo de juego: César lo indica cada vez junto con el Pokémon.
+  - Legendarios solo con Resonancia o reliquias similares.
+  - No buscar objetos en general. Excepción: si el inicial no tiene megapiedra y vamos bien de nivel, buscar un par de objetos y darle el que mejor le venga (preferible Campana Concha, Restos o uno que potencie su ataque un 40%).
+  - Si el inicial es legendario o mega, va primero hasta el Alto Mando casi siempre. Si un combate parece un suicidio, cambiarlo por otro, salvo que sea un jefe de mapa y sea seguro que gana.
+  - El despertador de 2 h se actualiza cuando César indique el Pokémon.
+  - Todas las demás reglas anteriores de partida quedan ANULADAS mientras se aplique la Regla primigenios, salvo que se acuerde lo contrario.
