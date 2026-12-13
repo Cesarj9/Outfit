@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-12-11",
-  "version_juego": "v3.9",
+  "fecha": "2026-12-13",
+  "version_juego": "v3.10",
   "bloqueo": "",
-  "modo_desafio": "Desafío diario Mono-Tierra con Groudon (César, 11-dic)",
+  "modo_desafio": "Parado por César (13-dic). Última misión: diario Mono-Volador con Rayquaza",
   "inicial": "Aron (Mega Aggron)",
-  "objetivo_actual": "11-dic: diario Mono-Tierra con Groudon (siempre primero hasta el Alto Mando). Meta: Groudon Primigenio (18/50 MVP). Primer nodo: 20 intentos de aurora nuevo; si no, el siguiente aurora o shiny. Legendario extra solo con reliquia Resonancia. Objetos: Arena Fina, Campana Concha, Restos.",
+  "objetivo_actual": "Parado por orden de César tras R127 (13-dic). Mega-Rayquaza quedó en 31/50 MVP. No jugar hasta nueva orden.",
   "objetivos_registrados_verificados_por_este_agente": [
     "Charmander aurora (PC+Pokédex)",
     "Tentacool aurora (PC+Pokédex)",
@@ -63,11 +63,7 @@
     "fuente": "Mega Bracelet (botón btn-mega-nav) → Primal Groudon x/50 MVP"
   },
   "nota_diario": "2026-11-23 23:00 UTC: el diario pasó a Mono-Volador; para Groudon se usa el Desafío de Gimnasios normal (Medalla Roca).",
-  "progreso_mega_rayquaza": {
-    "mvp": 18,
-    "meta": 50,
-    "fecha": "2026-11-24"
-  },
+  "progreso_mega_rayquaza": "31/50 MVP (13-dic, misión parada por César)",
   "progreso_mega_alakazam": {
     "mvp": 10,
     "meta": 10,
@@ -107,6 +103,44 @@
       "Stunfisk",
       "Landorus",
       "Zygarde"
+    ]
+  },
+  "refresco_2026_12_13": {
+    "novedad": "v3.10 añade la región Alola (Gen 7, #722-#809): Pokédex pasa de 721 a 809 especies",
+    "pokedex": "749/809 (antes 721/721)",
+    "shiny": "707/809 (antes 694/721)",
+    "aurora": "609/809 (antes 597/721)",
+    "pc": "315 / 347 líneas (antes 311/313 líneas); 371 tarjetas",
+    "auroras_nuevas_dex": [
+      "Kadabra",
+      "Alakazam",
+      "Rhydon",
+      "Gyarados",
+      "Slowking",
+      "Sandile",
+      "Krokorok",
+      "Krookodile",
+      "Sigilyph",
+      "Stunfisk",
+      "Oricorio",
+      "Wishiwashi"
+    ],
+    "pc_mejoras": [
+      "Pidgey shiny->aurora",
+      "Aerodactyl shiny->aurora",
+      "Sandile shiny->aurora",
+      "Cryogonal shiny->aurora"
+    ],
+    "pc_nuevos": [
+      "Litten (shiny)",
+      "Wishiwashi (aurora)",
+      "Mimikyu (shiny)",
+      "Drampa (shiny)",
+      "Ultraentes normales: Buzzwole, Pheromosa, Xurkitree, Celesteela, Guzzlord, Naganadel, Stakataka, Blacephalon"
+    ],
+    "snapshots": [
+      "snapshots/pc_2026-12-13.json",
+      "snapshots/pokedex_2026-12-13.json"
     ]
   }
 }
