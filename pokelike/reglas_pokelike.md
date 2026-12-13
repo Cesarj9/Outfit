@@ -432,3 +432,12 @@ Verificar todo en el PC real antes de usarlo.
 - No ir nunca a por nodos legendarios. Si la ruta obliga a pasar por uno, capturar solo si hay hueco libre en el equipo o si el legendario es shiny/aurora; si el equipo está lleno, no capturar.
 - No capturar el tercer Pokémon hasta el mapa 3, salvo que sea obligatorio. Excepción: si es shiny o aurora, sí se captura.
 - Primer nodo: refrescar siempre hasta conseguir un aurora nuevo.
+
+## Regla primigenios (César, 13-dic)
+Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
+- Jugar con el Pokémon que indique César y ganar el máximo de partidas posibles.
+- Primer nodo: 20 intentos de aurora nuevo; si no sale, el siguiente aurora o shiny que salga.
+- No capturar más Pokémon hasta el mapa 4.
+- Procurar tener el equipo lleno de auroras o shinys; si no salen en los nodos de captura, capturar alguno aunque no lo sea.
+- Centrarse en subir de nivel, priorizando siempre llegar al Alto Mando con el máximo nivel posible.
+- Activar el despertador (tarea programada) cada 2 horas.

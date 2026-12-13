@@ -142,5 +142,6 @@
       "snapshots/pc_2026-12-13.json",
       "snapshots/pokedex_2026-12-13.json"
     ]
-  }
+  },
+  "regla_primigenios": "(César 13-dic) Con el Pokémon que indique César: ganar el máximo de partidas. Primer nodo 20 intentos de aurora nuevo, si no el siguiente aurora o shiny. No capturar más hasta el mapa 4. Equipo lleno de auroras/shinys; si no salen, capturar alguno aunque no lo sea. Subir de nivel, llegar al Alto Mando con el máximo nivel. Despertador cada 2 h. Ver reglas_pokelike.md."
 }
