@@ -198,6 +198,23 @@
       "Golisopod"
     ],
     "limite": "5000 primeros nodos seguidos sin ver objetivo",
-    "despues": "Semanal con Mega-Mewtwo (regla primigenios) hasta nueva orden"
+    "despues": "Semanal con Mega-Mewtwo (regla primigenios) hasta nueva orden",
+    "conseguidos": [
+      "Burmy aurora (Bicho-Heracross-1, intento 177, victoria vs Cynthia)",
+      "Mothim aurora (evolución de Burmy)",
+      "Wimpod y Golisopod shiny (nuevos en Pokédex)"
+    ],
+    "faltan": [
+      "Grubbin",
+      "Charjabug",
+      "Vikavolt",
+      "Cutiefly",
+      "Ribombee",
+      "Dewpider",
+      "Araquanid",
+      "Wimpod",
+      "Golisopod"
+    ],
+    "pokedex_tras_R1": "754/809, shiny 712, aurora 619"
   }
 }
