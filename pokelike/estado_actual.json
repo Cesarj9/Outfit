@@ -202,7 +202,8 @@
     "conseguidos": [
       "Burmy aurora (Bicho-Heracross-1, intento 177, victoria vs Cynthia)",
       "Mothim aurora (evolución de Burmy)",
-      "Wimpod y Golisopod shiny (nuevos en Pokédex)"
+      "Wimpod y Golisopod shiny (nuevos en Pokédex)",
+      "Dewpider aurora (Bicho-Heracross-2, intento 240, victoria vs Blue) y Araquanid aurora (evolución); ambos nuevos en Pokédex"
     ],
     "faltan": [
       "Grubbin",
@@ -210,11 +211,10 @@
       "Vikavolt",
       "Cutiefly",
       "Ribombee",
-      "Dewpider",
-      "Araquanid",
       "Wimpod",
       "Golisopod"
     ],
-    "pokedex_tras_R1": "754/809, shiny 712, aurora 619"
+    "pokedex_tras_R1": "754/809, shiny 712, aurora 619",
+    "pokedex_tras_R2": "756/809, shiny 714, aurora 621"
   }
 }
