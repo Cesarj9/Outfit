@@ -204,17 +204,16 @@
       "Mothim aurora (evolución de Burmy)",
       "Wimpod y Golisopod shiny (nuevos en Pokédex)",
       "Dewpider aurora (Bicho-Heracross-2, intento 240, victoria vs Blue) y Araquanid aurora (evolución); ambos nuevos en Pokédex",
-      "Wimpod aurora (Bicho-Heracross-3, intento 69, victoria vs Alder) y Golisopod aurora (evolución)"
+      "Wimpod aurora (Bicho-Heracross-3, intento 69, victoria vs Alder) y Golisopod aurora (evolución)",
+      "Grubbin aurora (Bicho-Heracross-4, intento 652, victoria vs Alder; reanudada en mapa 5 tras corte de sesión) y Charjabug + Vikavolt aurora (evolución)"
     ],
     "faltan": [
-      "Grubbin",
-      "Charjabug",
-      "Vikavolt",
       "Cutiefly",
       "Ribombee"
     ],
     "pokedex_tras_R1": "754/809, shiny 712, aurora 619",
     "pokedex_tras_R2": "756/809, shiny 714, aurora 621",
-    "pokedex_tras_R3": "aurora 623/809"
+    "pokedex_tras_R3": "aurora 623/809",
+    "pokedex_tras_R4": "aurora 626/809"
   }
 }
