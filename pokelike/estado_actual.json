@@ -4,7 +4,7 @@
   "bloqueo": "",
   "modo_desafio": "Diario Mono-Bicho con Heracross (Cinto Recio), caza de auroras Bicho en primer nodo",
   "inicial": "Aron (Mega Aggron)",
-  "objetivo_actual": "Misión Heracross (14-dic): diario con Heracross buscando en el primer nodo auroras de Bicho que faltan; después semanal con Mega-Mewtwo (regla primigenios).",
+  "objetivo_actual": "Misión Heracross completada (14-dic). Siguiente: desafío semanal con Mega-Mewtwo (regla primigenios) hasta nueva orden.",
   "objetivos_registrados_verificados_por_este_agente": [
     "Charmander aurora (PC+Pokédex)",
     "Tentacool aurora (PC+Pokédex)",
@@ -205,15 +205,15 @@
       "Wimpod y Golisopod shiny (nuevos en Pokédex)",
       "Dewpider aurora (Bicho-Heracross-2, intento 240, victoria vs Blue) y Araquanid aurora (evolución); ambos nuevos en Pokédex",
       "Wimpod aurora (Bicho-Heracross-3, intento 69, victoria vs Alder) y Golisopod aurora (evolución)",
-      "Grubbin aurora (Bicho-Heracross-4, intento 652, victoria vs Alder; reanudada en mapa 5 tras corte de sesión) y Charjabug + Vikavolt aurora (evolución)"
+      "Grubbin aurora (Bicho-Heracross-4, intento 652, victoria vs Alder; reanudada en mapa 5 tras corte de sesión) y Charjabug + Vikavolt aurora (evolución)",
+      "Cutiefly aurora (Bicho-Heracross-5, intento 327, victoria vs Blue) y Ribombee aurora (evolución)"
     ],
-    "faltan": [
-      "Cutiefly",
-      "Ribombee"
-    ],
+    "faltan": [],
     "pokedex_tras_R1": "754/809, shiny 712, aurora 619",
     "pokedex_tras_R2": "756/809, shiny 714, aurora 621",
     "pokedex_tras_R3": "aurora 623/809",
-    "pokedex_tras_R4": "aurora 626/809"
+    "pokedex_tras_R4": "aurora 626/809",
+    "estado": "COMPLETADA 14-dic: 11/11 auroras Bicho objetivo en 5 partidas (5 victorias)",
+    "pokedex_final": "aurora 628/809"
   }
 }
