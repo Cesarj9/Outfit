@@ -2,7 +2,7 @@
   "fecha": "2026-12-14",
   "version_juego": "v3.10",
   "bloqueo": "",
-  "modo_desafio": "Parado por César (13-dic). Última misión: diario Mono-Volador con Rayquaza",
+  "modo_desafio": "Diario Mono-Bicho con Heracross (Cinto Recio), caza de auroras Bicho en primer nodo",
   "inicial": "Aron (Mega Aggron)",
   "objetivo_actual": "Misión Heracross (14-dic): diario con Heracross buscando en el primer nodo auroras de Bicho que faltan; después semanal con Mega-Mewtwo (regla primigenios).",
   "objetivos_registrados_verificados_por_este_agente": [
@@ -181,5 +181,23 @@
       "snapshots/pc_2026-12-14.json",
       "snapshots/pokedex_2026-12-14.json"
     ]
+  },
+  "mision_heracross": {
+    "inicio": "2026-12-14",
+    "objetivos": [
+      "Burmy",
+      "Mothim",
+      "Grubbin",
+      "Charjabug",
+      "Vikavolt",
+      "Cutiefly",
+      "Ribombee",
+      "Dewpider",
+      "Araquanid",
+      "Wimpod",
+      "Golisopod"
+    ],
+    "limite": "5000 primeros nodos seguidos sin ver objetivo",
+    "despues": "Semanal con Mega-Mewtwo (regla primigenios) hasta nueva orden"
   }
 }

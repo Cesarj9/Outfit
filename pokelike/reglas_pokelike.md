@@ -456,3 +456,11 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
   - Mewtwo sin megapiedra: los nodos de objeto suman un poco en los mapas 2-6 para buscar Campana Concha o Restos.
 - (César 13-dic) Prioridad máxima: subir de nivel; objetivo llegar al Alto Mando con Nv90+. Ruta: entrenadores (montañero, Team Rocket, científico, policía, cazabichos) con peso alto; Comefuegos y Caballeros también desde el mapa 5; hierba poco (≈+1 nivel frente a ≈+2 de un entrenador); Pokéball solo mientras haya hueco en el equipo. Reliquias: Repartir Exp y Huevo Suerte primero.
 - (César 13-dic, tras 2 victorias en 20) Tres cambios aprobados: (1) coger Caramelo Raro y dárselo a Mewtwo; (2) equipar a Mewtwo cualquier objeto de ataque o curación (Campana Concha, Restos, Vidasfera, Gafas Elegidas/Especiales, Cuchara Torcida, Incienso Raro, Cinta Experto, Lente Zoom, Periscopio…); nodos de objeto con algo más de peso en mapas 2-8; (3) reservar siempre un hueco para un Hada/Lucha (Gardevoir, Mr. Mime, Medicham…) aunque sea normal, liberando un shiny poco útil si hace falta (nunca un aurora).
+
+## Misión Heracross (César, 14-dic)
+- Desafío diario Mono-Bicho con Heracross (regla primigenios). Primera reliquia siempre **Cinto Recio**; si no aparece, reiniciar la elección hasta que salga.
+- Heracross: gracias a su mega, su ataque debe quedarse en nivel 1 → **nunca MT ni tutor de movimientos** a Heracross. No se le equipan objetos (lleva la megapiedra).
+- Objetivo: auroras de los Pokémon Bicho que faltan (no legendarios): Burmy, Mothim, Grubbin, Charjabug, Vikavolt, Cutiefly, Ribombee, Dewpider, Araquanid, Wimpod, Golisopod. Genesect, Buzzwole y Pheromosa solo cuentan si aparecen.
+- Buscar en el primer nodo (reiniciando) hasta que salga un aurora objetivo; al salir, capturarlo y jugar la partida para ganarla.
+- Si se llevan 5000 primeros nodos seguidos sin ver ningún objetivo (aunque sea normal), fin de la misión. (Comprobado el 14-dic: Grubbin, Cutiefly, Dewpider y Wimpod sí salen en el primer nodo.)
+- Al conseguirlos todos o terminar por el límite: desafío semanal con Mega-Mewtwo, regla primigenios, partidas hasta nueva orden.
