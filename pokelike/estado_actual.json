@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "version_juego": "v3.10",
   "bloqueo": "",
   "modo_desafio": "Parado por César (13-dic). Última misión: diario Mono-Volador con Rayquaza",
   "inicial": "Aron (Mega Aggron)",
-  "objetivo_actual": "Parado por orden de César tras R127 (13-dic). Mega-Rayquaza quedó en 31/50 MVP. No jugar hasta nueva orden.",
+  "objetivo_actual": "Misión Heracross (14-dic): diario con Heracross buscando en el primer nodo auroras de Bicho que faltan; después semanal con Mega-Mewtwo (regla primigenios).",
   "objetivos_registrados_verificados_por_este_agente": [
     "Charmander aurora (PC+Pokédex)",
     "Tentacool aurora (PC+Pokédex)",
@@ -69,10 +69,7 @@
     "meta": 10,
     "estado": "DESBLOQUEADA (confirmado en panel 2026-11-25)"
   },
-  "progreso_mega_mewtwo_y": {
-    "mvp": 11,
-    "meta": 50
-  },
+  "progreso_mega_mewtwo_y": "24/50 MVP (Mewtwo-87 victoria, 13-dic; Mewtwo-88 quedó sin jugar al parar)",
   "tarea_automatica": "trig_011bst5139fCB1AcKfVUVjpe cada 2 h (17 */2 * * * UTC)",
   "ultima_partida": "Psiquico-Mewtwo-87",
   "regla_gastly": "César (2026-11-28): cuando consiga Gastly aurora, subirle el ataque (objetos/vitaminas de ATK esp.), esperar a que evolucione a Gengar y luchar con él (líder del equipo). Después de confirmar Gastly aurora en PC, empezar con Gastly/Gengar aurora en vez de Spiritomb. CUMPLIDA en Fantasma-42 (2026-11-28).",
@@ -143,5 +140,46 @@
       "snapshots/pokedex_2026-12-13.json"
     ]
   },
-  "regla_primigenios": "(César 13-dic) Con el Pokémon que indique César: ganar el máximo de partidas. Primer nodo 20 intentos de aurora nuevo, si no el siguiente aurora o shiny. No capturar más hasta el mapa 4. Equipo lleno de auroras/shinys; si no salen, capturar alguno aunque no lo sea. Subir de nivel, llegar al Alto Mando con el máximo nivel. Despertador cada 2 h. Ver reglas_pokelike.md."
+  "regla_primigenios": "(César 13-dic) Con el Pokémon que indique César: ganar el máximo de partidas. Primer nodo 20 intentos de aurora nuevo, si no el siguiente aurora o shiny. No capturar más hasta el mapa 4. Equipo lleno de auroras/shinys; si no salen, capturar alguno aunque no lo sea. Subir de nivel, llegar al Alto Mando con el máximo nivel. Despertador cada 2 h. Ver reglas_pokelike.md.",
+  "refresco_2026_12_14": {
+    "pokedex": "752/809 (antes 749)",
+    "shiny": "710/809 (antes 707)",
+    "aurora": "617/809 (antes 609)",
+    "pc": "319 / 347 líneas (antes 315/347)",
+    "pokedex_nuevos": [
+      "Cutiefly",
+      "Oranguru",
+      "Lunala"
+    ],
+    "shiny_nuevos_dex": [
+      "Cutiefly",
+      "Ribombee",
+      "Oranguru"
+    ],
+    "auroras_nuevas_dex": [
+      "Abra",
+      "Munna",
+      "Solosis",
+      "Duosion",
+      "Elgyem",
+      "Beheeyem",
+      "Oranguru",
+      "Bruxish"
+    ],
+    "pc_mejoras": [
+      "Abra shiny->aurora",
+      "Wynaut shiny->aurora",
+      "Elgyem shiny->aurora"
+    ],
+    "pc_nuevos": [
+      "Grubbin (normal)",
+      "Cutiefly (shiny)",
+      "Oranguru (shiny)",
+      "Bruxish (aurora)"
+    ],
+    "snapshots": [
+      "snapshots/pc_2026-12-14.json",
+      "snapshots/pokedex_2026-12-14.json"
+    ]
+  }
 }
