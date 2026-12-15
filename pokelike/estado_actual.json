@@ -215,5 +215,22 @@
     "pokedex_tras_R4": "aurora 626/809",
     "estado": "COMPLETADA 14-dic: 11/11 auroras Bicho objetivo en 5 partidas (5 victorias)",
     "pokedex_final": "aurora 628/809"
+  },
+  "mision_diancie": {
+    "inicio": "2026-12-15",
+    "modo": "Diario Mono-Roca, regla primigenios",
+    "resultado_hasta_R49": "7 victorias de 49",
+    "auroras_nuevas": [
+      "Rockruff (R42, primer nodo)",
+      "Lycanroc (evolución de Rockruff)",
+      "Minior (R44, primer nodo)",
+      "Regirock (en alguna partida de Diancie)"
+    ],
+    "shiny_nuevos": [
+      "Regice",
+      "Lycanroc",
+      "Minior"
+    ],
+    "pokedex": "758/809, shiny 720, aurora 632 (15-dic ~20:45 UTC)"
   }
 }
