@@ -464,3 +464,7 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - Buscar en el primer nodo (reiniciando) hasta que salga un aurora objetivo; al salir, capturarlo y jugar la partida para ganarla.
 - Si se llevan 5000 primeros nodos seguidos sin ver ningún objetivo (aunque sea normal), fin de la misión. (Comprobado el 14-dic: Grubbin, Cutiefly, Dewpider y Wimpod sí salen en el primer nodo.)
 - Al conseguirlos todos o terminar por el límite: desafío semanal con Mega-Mewtwo, regla primigenios, partidas hasta nueva orden.
+
+## Diancie (César, 15-dic)
+- Diario Mono-Roca con Diancie, regla primigenios. Sin megapiedra desbloqueada → puede buscar un par de objetos.
+- Ajuste aprobado: desde el mapa 2 se capturan también Pokémon Roca normales para rellenar el equipo (había derrotas tempranas en mapas 2-3 con 2-3 Pokémon).
