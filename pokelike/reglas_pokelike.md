@@ -468,3 +468,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 ## Diancie (César, 15-dic)
 - Diario Mono-Roca con Diancie, regla primigenios. Sin megapiedra desbloqueada → puede buscar un par de objetos.
 - Ajuste aprobado: desde el mapa 2 se capturan también Pokémon Roca normales para rellenar el equipo (había derrotas tempranas en mapas 2-3 con 2-3 Pokémon). Revertido el 15-dic tras 0/7 victorias con el ajuste (antes 6/20): se vuelve a rellenar desde el mapa 4.
+- (César, 15-dic) Los auroras que importan son los del **PC**, no los de la Pokédex. La búsqueda del primer nodo considera "aurora nuevo" a la especie que no está como aurora en el PC (los auroras solo se guardan en el PC al ganar la partida).

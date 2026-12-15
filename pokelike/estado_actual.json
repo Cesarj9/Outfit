@@ -221,16 +221,16 @@
     "modo": "Diario Mono-Roca, regla primigenios",
     "resultado_hasta_R49": "7 victorias de 49",
     "auroras_nuevas": [
-      "Rockruff (R42, primer nodo)",
-      "Lycanroc (evolución de Rockruff)",
-      "Minior (R44, primer nodo)",
-      "Regirock (en alguna partida de Diancie)"
+      "Solo en Pokédex (no en PC, partidas perdidas): Rockruff (R42), Lycanroc, Minior (R44); Regirock aurora en Pokédex pero normal en PC"
     ],
     "shiny_nuevos": [
       "Regice",
       "Lycanroc",
       "Minior"
     ],
-    "pokedex": "758/809, shiny 720, aurora 632 (15-dic ~20:45 UTC)"
+    "pokedex": "758/809, shiny 720, aurora 632 (15-dic ~20:45 UTC)",
+    "aclaracion_cesar": "Los auroras que cuentan son los del PC, no los de la Pokédex. Un aurora solo entra en el PC si se gana la partida.",
+    "pc_2026_12_15": "322/347 líneas; Rockruff shiny en PC; Minior no está en PC; Regirock normal; Regice shiny; Cobalion y Lunala normales nuevos",
+    "resultado_hasta_R53": "7 victorias de 53"
   }
 }
