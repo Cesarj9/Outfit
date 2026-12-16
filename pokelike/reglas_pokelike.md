@@ -474,3 +474,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - Diario Mono-Fantasma con Sableye (aurora) y regla primigenios hasta desbloquear Mega-Sableye (1 victoria MVP).
 - Después: jugar con quien sea para conseguir los auroras Fantasma que faltan en el PC (Misdreavus, Sandygast, Mimikyu, Dhelmise). Solo cuentan si se gana la partida.
 - PROHIBIDO usar la Ficha Mega bajo ningún concepto (César 16-dic). No volver a proponerlo.
+- 16-dic tras 0/44: César pide mucho más nivel para Sableye (sin MVP de Sableye no vale). Cambios: rellenar equipo desde mapa 2 (autorizado), objeto de Sableye reservado para Huevo Suerte hasta mapa 5, Caramelos Raros a Sableye, rutas mapas 1-2 con más hierba/Centro.
