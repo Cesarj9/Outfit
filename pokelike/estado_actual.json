@@ -237,7 +237,6 @@
     "mega_sableye": "DESBLOQUEADA (Fantasma-Sableye-55, victoria vs Diantha, Sableye Verdugo 54.841 daño, Nv107; 16-dic)",
     "fichas_mega_disponibles": 1,
     "auroras_fantasma_faltan_pc_no_legendarios": [
-      "Misdreavus (shiny en PC)",
       "Mimikyu (shiny en PC)",
       "Dhelmise (no en PC)"
     ],
@@ -249,9 +248,10 @@
     ],
     "nota": "Froslass (línea Snorunt, Hielo) y Decidueye (línea Rowlet, Planta) no salen como base Fantasma.",
     "auroras_conseguidas": [
-      "Sandygast (Fantasma-Sableye-55)"
+      "Sandygast (Fantasma-Sableye-55)",
+      "Misdreavus (Fantasma-Sableye-62, victoria vs Cynthia)"
     ],
-    "partidas": "55 (1 victoria)"
+    "partidas": "62 (2 victorias)"
   },
   "refresco_2026_12_16": {
     "pokedex": "761/809",
