@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-16",
   "version_juego": "v3.10",
   "bloqueo": "",
   "modo_desafio": "Diario Mono-Bicho con Heracross (Cinto Recio), caza de auroras Bicho en primer nodo",
   "inicial": "Aron (Mega Aggron)",
-  "objetivo_actual": "Misión Heracross completada (14-dic). Siguiente: desafío semanal con Mega-Mewtwo (regla primigenios) hasta nueva orden.",
+  "objetivo_actual": "Misión Sableye (16-dic): diario Mono-Fantasma con Sableye (regla primigenios) hasta desbloquear Mega-Sableye (0/1 MVP); después buscar auroras Fantasma que faltan en el PC.",
   "objetivos_registrados_verificados_por_este_agente": [
     "Charmander aurora (PC+Pokédex)",
     "Tentacool aurora (PC+Pokédex)",
@@ -232,5 +232,45 @@
     "aclaracion_cesar": "Los auroras que cuentan son los del PC, no los de la Pokédex. Un aurora solo entra en el PC si se gana la partida.",
     "pc_2026_12_15": "322/347 líneas; Rockruff shiny en PC; Minior no está en PC; Regirock normal; Regice shiny; Cobalion y Lunala normales nuevos",
     "resultado_hasta_R53": "7 victorias de 53"
+  },
+  "mision_sableye": {
+    "mega_sableye": "0/1 MVP",
+    "fichas_mega_disponibles": 1,
+    "auroras_fantasma_faltan_pc_no_legendarios": [
+      "Misdreavus (shiny en PC)",
+      "Sandygast (shiny en PC)",
+      "Mimikyu (shiny en PC)",
+      "Dhelmise (no en PC)"
+    ],
+    "legendarios_fantasma_sin_aurora_pc": [
+      "Giratina",
+      "Lunala",
+      "Blacephalon",
+      "Hoopa (no en PC)"
+    ],
+    "nota": "Froslass (línea Snorunt, Hielo) y Decidueye (línea Rowlet, Planta) no salen como base Fantasma."
+  },
+  "refresco_2026_12_16": {
+    "pokedex": "761/809",
+    "shiny": "723/809",
+    "aurora": "632/809",
+    "pc": "323 / 347 líneas",
+    "pokedex_nuevos": [
+      "Sandygast",
+      "Palossand",
+      "Dhelmise"
+    ],
+    "shiny_nuevos_dex": [
+      "Sandygast",
+      "Palossand",
+      "Dhelmise"
+    ],
+    "pc_nuevos": [
+      "Sandygast (shiny)"
+    ],
+    "snapshots": [
+      "snapshots/pc_2026-12-16.json",
+      "snapshots/pokedex_2026-12-16.json"
+    ]
   }
 }
