@@ -478,3 +478,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - ★ 16-dic: MEGA-SABLEYE DESBLOQUEADA en Fantasma-Sableye-55 (victoria vs Diantha, Sableye Verdugo 54.841 daño, Nv107; 1/55). Claves: Teralito Siniestro inicial (reroll), relleno desde mapa 2, Caramelos a Sableye. Sandygast aurora al PC.
 - Fase 2: seguir con Mega-Sableye (lidera, lleva la megapiedra) buscando Misdreavus, Mimikyu y Dhelmise aurora en el primer nodo.
 - 16-dic: Fantasma-Sableye-62 VICTORIA vs Cynthia con Mega-Sableye (Verdugo). Misdreavus aurora al PC. Faltan Mimikyu y Dhelmise.
+- 16-dic noche: Mega-Gengar (Gastly) con NEWONLY (primer nodo solo aurora nuevo). Gastly-1: Dhelmise aurora, derrota vs Archie m8. Diario 17-dic = Mono-Dragón: parado a la espera de César.

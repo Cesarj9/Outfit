@@ -1,0 +1,2 @@
+// node userow.js <Poke> -- click equip-pokemon-row for a usable item (candy etc.)
+require('./lib')(async p=>{ const n=process.argv[2]; console.log(await p.evaluate(n=>{const r=[...document.querySelectorAll('.equip-pokemon-row')].filter(e=>e.offsetParent&&n.split('|').some(x=>e.textContent.includes(x)));if(!r[0])return 'none';const b=r[0].querySelector('button')||r[0];b.click();return 'clicked '+(b.innerText||'').trim();},n)); await p.waitForTimeout(1500); console.log((await p.innerText('body')).replace(/\s+/g,' ').replace(/.*DISCORD/,'').slice(0,300)); });
