@@ -479,3 +479,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - Fase 2: seguir con Mega-Sableye (lidera, lleva la megapiedra) buscando Misdreavus, Mimikyu y Dhelmise aurora en el primer nodo.
 - 16-dic: Fantasma-Sableye-62 VICTORIA vs Cynthia con Mega-Sableye (Verdugo). Misdreavus aurora al PC. Faltan Mimikyu y Dhelmise.
 - 16-dic noche: Mega-Gengar (Gastly) con NEWONLY (primer nodo solo aurora nuevo). Gastly-1: Dhelmise aurora, derrota vs Archie m8. Diario 17-dic = Mono-Dragón: parado a la espera de César.
+- 17-dic: César: diario Mono-Dragón con Rayquaza (primigenios) hasta Mega-Rayquaza (31/50 MVP al empezar); después Latias (Mega-Latias 12/50). Reliquias iniciales Dragón: Cráneo Dragón, Gema Dragón, Disco Volador.
