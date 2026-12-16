@@ -475,3 +475,5 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - Después: jugar con quien sea para conseguir los auroras Fantasma que faltan en el PC (Misdreavus, Sandygast, Mimikyu, Dhelmise). Solo cuentan si se gana la partida.
 - PROHIBIDO usar la Ficha Mega bajo ningún concepto (César 16-dic). No volver a proponerlo.
 - 16-dic tras 0/44: César pide mucho más nivel para Sableye (sin MVP de Sableye no vale). Cambios: rellenar equipo desde mapa 2 (autorizado), objeto de Sableye reservado para Huevo Suerte hasta mapa 5, Caramelos Raros a Sableye, rutas mapas 1-2 con más hierba/Centro.
+- ★ 16-dic: MEGA-SABLEYE DESBLOQUEADA en Fantasma-Sableye-55 (victoria vs Diantha, Sableye Verdugo 54.841 daño, Nv107; 1/55). Claves: Teralito Siniestro inicial (reroll), relleno desde mapa 2, Caramelos a Sableye. Sandygast aurora al PC.
+- Fase 2: seguir con Mega-Sableye (lidera, lleva la megapiedra) buscando Misdreavus, Mimikyu y Dhelmise aurora en el primer nodo.

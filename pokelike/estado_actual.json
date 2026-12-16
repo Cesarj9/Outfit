@@ -234,11 +234,10 @@
     "resultado_hasta_R53": "7 victorias de 53"
   },
   "mision_sableye": {
-    "mega_sableye": "0/1 MVP",
+    "mega_sableye": "DESBLOQUEADA (Fantasma-Sableye-55, victoria vs Diantha, Sableye Verdugo 54.841 daño, Nv107; 16-dic)",
     "fichas_mega_disponibles": 1,
     "auroras_fantasma_faltan_pc_no_legendarios": [
       "Misdreavus (shiny en PC)",
-      "Sandygast (shiny en PC)",
       "Mimikyu (shiny en PC)",
       "Dhelmise (no en PC)"
     ],
@@ -248,7 +247,11 @@
       "Blacephalon",
       "Hoopa (no en PC)"
     ],
-    "nota": "Froslass (línea Snorunt, Hielo) y Decidueye (línea Rowlet, Planta) no salen como base Fantasma."
+    "nota": "Froslass (línea Snorunt, Hielo) y Decidueye (línea Rowlet, Planta) no salen como base Fantasma.",
+    "auroras_conseguidas": [
+      "Sandygast (Fantasma-Sableye-55)"
+    ],
+    "partidas": "55 (1 victoria)"
   },
   "refresco_2026_12_16": {
     "pokedex": "761/809",
