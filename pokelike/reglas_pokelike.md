@@ -473,4 +473,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 ## Mono-Fantasma con Sableye (César 2026-12-16)
 - Diario Mono-Fantasma con Sableye (aurora) y regla primigenios hasta desbloquear Mega-Sableye (1 victoria MVP).
 - Después: jugar con quien sea para conseguir los auroras Fantasma que faltan en el PC (Misdreavus, Sandygast, Mimikyu, Dhelmise). Solo cuentan si se gana la partida.
-- No usar la Ficha Mega sin permiso de César.
+- PROHIBIDO usar la Ficha Mega bajo ningún concepto (César 16-dic). No volver a proponerlo.
