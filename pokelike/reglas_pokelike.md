@@ -483,3 +483,6 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 17-dic: Dragon-Rayquaza-6 VICTORIA (Diantha). Auroras al PC: Jangmo-o (primer nodo) y Turtonator (shiny-screen mapa 8). Mega-Rayquaza 34/50.
 - 17-dic: Dragon-Rayquaza-40 VICTORIA (Alder). Hydreigon aurora al PC (shiny-screen). Mega-Rayquaza 40/50 (victorias 37, 38, 40).
 - 17-dic: Dragon-Rayquaza-41 VICTORIA (Diantha). Hakamo-o aurora al PC (shiny-screen). Mega-Rayquaza 41/50.
+- 17-dic 13:00 REFRESCO: PC 386 cartas (326/347 líneas), 261 líneas aurora; Pokédex 767/809, shiny 727, aurora 641. Mega-Rayquaza 45/50 confirmado en el juego (Mega-Latias 12/50). Líneas nuevas en PC: Turtonator y Jangmo-o (aurora), Dhelmise, Nihilego, Kartana (normal).
+- CORRECCIÓN: el PC guarda LÍNEAS (forma base). Hydreigon (línea Deino) y Hakamo-o (línea Jangmo-o) NO fueron auroras nuevos en el PC (ya lo eran); solo nuevos en la Pokédex. Desde ahora dgloop lee el PC real tras cada victoria (herramientas/pcaur.sh).
+- Dragón no legendario sin aurora en el PC: solo Drampa. Fantasma: Mimikyu y Dhelmise.
