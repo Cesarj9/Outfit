@@ -482,3 +482,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 17-dic: César: diario Mono-Dragón con Rayquaza (primigenios) hasta Mega-Rayquaza (31/50 MVP al empezar); después Latias (Mega-Latias 12/50). Reliquias iniciales Dragón: Cráneo Dragón, Gema Dragón, Disco Volador.
 - 17-dic: Dragon-Rayquaza-6 VICTORIA (Diantha). Auroras al PC: Jangmo-o (primer nodo) y Turtonator (shiny-screen mapa 8). Mega-Rayquaza 34/50.
 - 17-dic: Dragon-Rayquaza-40 VICTORIA (Alder). Hydreigon aurora al PC (shiny-screen). Mega-Rayquaza 40/50 (victorias 37, 38, 40).
+- 17-dic: Dragon-Rayquaza-41 VICTORIA (Diantha). Hakamo-o aurora al PC (shiny-screen). Mega-Rayquaza 41/50.
