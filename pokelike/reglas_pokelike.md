@@ -487,3 +487,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - CORRECCIÓN: el PC guarda LÍNEAS (forma base). Hydreigon (línea Deino) y Hakamo-o (línea Jangmo-o) NO fueron auroras nuevos en el PC (ya lo eran); solo nuevos en la Pokédex. Desde ahora dgloop lee el PC real tras cada victoria (herramientas/pcaur.sh).
 - Dragón no legendario sin aurora en el PC: solo Drampa. Fantasma: Mimikyu y Dhelmise.
 - 17-dic: Dragon-Rayquaza-64 VICTORIA (Lance). Drampa aurora al PC (confirmado leyendo el PC: 262 líneas aurora). Completados todos los auroras Dragón no legendarios del PC. Mega-Rayquaza 48/50.
+- 17-dic 20:24: Dragon-Rayquaza-71 VICTORIA (Lance). MEGA-RAYQUAZA DESBLOQUEADA (50/50). Rayquaza: 19 victorias en 71 partidas. Ahora Latias en el diario Mono-Dragón (Mega-Latias 12/50).
