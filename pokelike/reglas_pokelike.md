@@ -488,3 +488,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - Dragón no legendario sin aurora en el PC: solo Drampa. Fantasma: Mimikyu y Dhelmise.
 - 17-dic: Dragon-Rayquaza-64 VICTORIA (Lance). Drampa aurora al PC (confirmado leyendo el PC: 262 líneas aurora). Completados todos los auroras Dragón no legendarios del PC. Mega-Rayquaza 48/50.
 - 17-dic 20:24: Dragon-Rayquaza-71 VICTORIA (Lance). MEGA-RAYQUAZA DESBLOQUEADA (50/50). Rayquaza: 19 victorias en 71 partidas. Ahora Latias en el diario Mono-Dragón (Mega-Latias 12/50).
+- 17-dic 22:15: parado por César tras Dragon-Latias-7 (VICTORIA vs Diantha). Latias: 2 victorias en 7 (Latias-4 y Latias-7). Mega-Latias 14/50. Despertador pausado.
