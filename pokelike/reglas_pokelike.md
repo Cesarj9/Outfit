@@ -494,3 +494,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 18-dic: César: jugar con Carvanha (Mega-Sharpedo). Ojo: tras cerrar y abrir sesión, la nube sigue mostrando Mega-Sharpedo 0/1, aunque César dice que ya está desbloqueada. Scripts sk*.sh. Siniestro-Carvanha-1: Sneasel aurora en el primer nodo.
 - 18-dic: Siniestro-Carvanha-5 VICTORIA (Cynthia), Carvanha MVP (77.367 daño) -> Mega-Sharpedo DESBLOQUEADA en el juego. Sin aurora nuevo en el PC (Pawniard ya lo era).
 - 18-dic: Siniestro-Carvanha-11 VICTORIA (Diantha, Sneasel aurora en la pantalla de shiny/aurora) y Siniestro-Carvanha-16 VICTORIA (Blue). Sneasel aurora CONFIRMADO en el PC (263 líneas aurora). Faltan Cacnea y Litten (más legendarios Darkrai, Yveltal, Guzzlord).
+- 18-dic: César: no avanzar del primer nodo hasta tener un aurora nuevo (NEWONLY=1 en skrun.sh). Ojo: en Mono-Siniestro el primer nodo solo ha dado bases Siniestro que ya están en aurora en el PC; Cacnea y Litten no salen ahí.
