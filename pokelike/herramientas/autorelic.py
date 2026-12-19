@@ -35,6 +35,11 @@ owned_es=[EN.get(o,o) for o in owned if o!="Shiny Hunter"]
 rank=lambda n: P.index(n) if n in P else 99
 offers=[n for n in P if re.search(r'\| '+re.escape(n)+r' \|',txt)]
 # guardia shiny only useful with shinies; fine
+if not offers and len(owned)<6 and os.environ.get("ANYRELIC"):
+    T={"NEUTRAL","NORMAL","FUEGO","AGUA","PLANTA","ELÉCTRICO","HIELO","LUCHA","VENENO","TIERRA","VOLADOR","PSÍQUICO","BICHO","ROCA","FANTASMA","DRAGÓN","SINIESTRO","ACERO","HADA"}
+    sg=[x.strip() for x in txt[txt.find("Reliquia"):].split("|")]
+    nm=next((sg[k+1] for k in range(len(sg)-1) if sg[k] in T and sg[k+1] not in T and sg[k+1]), None)
+    if nm and nm!="SALTAR": print("TAKE (cualquiera)",nm); run('node relic.js "%s" "x"'%nm); sys.exit()
 if not offers: i=txt.find("Reliquia"); print("SKIP none ::",txt[i:i+600].replace("\n"," ")); run("node rskip.js"); sys.exit()
 best=min(offers,key=rank)
 full=len(owned)>=6
