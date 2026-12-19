@@ -1,0 +1,1 @@
+^(Dratini|Dragonair|Dragonite|Bagon|Shelgon|Salamence|Gible|Gabite|Garchomp|Axew|Fraxure|Haxorus|Deino|Zweilous|Hydreigon|Goomy|Sliggoo|Goodra|Jangmo-o|Hakamo-o|Kommo-o|Tyrunt|Tyrantrum|Noibat|Noivern|Druddigon|Turtonator|Drampa|Swablu|Altaria|Latias|Latios|Kingdra|Trapinch|Vibrava|Flygon|Dialga|Palkia|Giratina|Reshiram|Zekrom|Kyurem)$
