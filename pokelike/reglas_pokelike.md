@@ -511,3 +511,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
   - Volcán: los entrenadores tienen +5 niveles más. Su primera victoria da 2 Fichas Mega; NO usarlas.
   - Tierra: tras el primer Campeón hay un segundo Campeón de otra región.
 - 2026-12-19 Pantano: 18 derrotas con Rayquaza, la mayoría en los gimnasios 5-6. Rayquaza Nv40 contra el líder Nv61-64. Prueba: FILLMAP=4 (no rellenar el equipo hasta el mapa 4) para que la experiencia se concentre.
+- 2026-12-19: Gym-Rayquaza-30 ★ VICTORIA: Medalla Pantano (Diantha, Kalos), con FILLMAP=4 (Rayquaza Nv81 al acabar el mapa 8). Cacnea aurora entra en el PC (269 líneas aurora).
