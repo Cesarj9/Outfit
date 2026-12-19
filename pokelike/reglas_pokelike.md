@@ -501,3 +501,13 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 2026-12-19: Acero-Beldum-31 ★ VICTORIA con Togedemaru aurora (primer nodo, tras unos 500 refrescos). AURORA PC NUEVO Togedemaru; el PC tiene ahora 264 líneas aurora. Ya están en el PC todos los auroras Acero no legendarios que salen en el primer nodo.
 - 2026-12-19: Gym-Beldum-1 ★ VICTORIA. Desafío de Gimnasios, Medalla Cascada (Steven, Hoenn): primera victoria en este modo. Receta: Beldum, Energía Potenciadora, Gema Acero, Lente Recia, Repartir Exp, Polvo Metálico, Ekans aurora (primer nodo, PC nuevo). Prioridad de capturas Acero (FFRE) y FILLMAP=1.
 - 2026-12-19: Medalla Trueno con Beldum: 4 derrotas seguidas en el mapa 1 (Misty, Viola, Paras salvaje). Beldum es muy flojo al principio sin el rasgo Acero del Mono-Acero. Cambio a Rayquaza, con prioridad de capturas de tipo Dragón.
+- Reglas del Desafío de Gimnasios (acumulativas, una por medalla):
+  - Roca: estándar.
+  - Cascada: los entrenadores tienen rasgos de tipo.
+  - Trueno: los salvajes tienen +3 niveles.
+  - Arcoíris: los líderes tienen 2 shiny (cuentan doble para los rasgos).
+  - Alma: Bola Férrea maldita (el primer Pokémon empieza cada combate con −2 de Velocidad).
+  - Pantano: los rivales tienen +10 % de nivel.
+  - Volcán: los entrenadores tienen +5 niveles más. Su primera victoria da 2 Fichas Mega; NO usarlas.
+  - Tierra: tras el primer Campeón hay un segundo Campeón de otra región.
+- 2026-12-19 Pantano: 18 derrotas con Rayquaza, la mayoría en los gimnasios 5-6. Rayquaza Nv40 contra el líder Nv61-64. Prueba: FILLMAP=4 (no rellenar el equipo hasta el mapa 4) para que la experiencia se concentre.
