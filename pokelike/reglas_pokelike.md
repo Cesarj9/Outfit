@@ -512,3 +512,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
   - Tierra: tras el primer Campeón hay un segundo Campeón de otra región.
 - 2026-12-19 Pantano: 18 derrotas con Rayquaza, la mayoría en los gimnasios 5-6. Rayquaza Nv40 contra el líder Nv61-64. Prueba: FILLMAP=4 (no rellenar el equipo hasta el mapa 4) para que la experiencia se concentre.
 - 2026-12-19: Gym-Rayquaza-30 ★ VICTORIA: Medalla Pantano (Diantha, Kalos), con FILLMAP=4 (Rayquaza Nv81 al acabar el mapa 8). Cacnea aurora entra en el PC (269 líneas aurora).
+- 2026-12-19 23:20 UTC REFRESCO (tras jugar César): dinero 293.195; PC 270 líneas aurora (nuevo Sigilyph aurora). Gimnasios en pausa (6/8: faltan Volcán y Tierra). Diario del 20-dic: Mono-Hada. Auroras Hada no legendarios que faltan en el PC: Cleffa, Snubbull, Azurill, Mime Jr., Flabébé, Mimikyu. Juego con Diancie (herramientas/hdrun.sh, FILLMAP=4, reliquias de la lista Roca/Hada).
