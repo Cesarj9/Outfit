@@ -14,6 +14,9 @@ elif [ -n "$NEWONLY" ]; then
     if [ -z "$h" ]; then s=$(node scr.js 2>&1 | grep -v agent-proxy | head -c 40); echo "$s" | grep -q "catch-screen\|map-screen" || bash newrun.sh > nr.out 2>&1; h=$(grep HIT nr.out | tail -1); fi
   done
   echo "NEW AURORA HIT: $h" | cut -c1-250 | tee -a $LOG
+elif [ -n "$AUR10" ]; then
+  h=$(TEAMRE="${STARTER:-Groudon} Nv5$" timeout 900 node loop.js ${AUR10} 2>&1 | grep -v agent-proxy | grep HIT | tail -1)
+  [ -z "$h" ] && h=$(TEAMRE="${STARTER:-Groudon} Nv5$" timeout 1500 node loop.js 200 any 2>&1 | grep -v agent-proxy | grep HIT | tail -1)
 else
   h=$(TEAMRE="${STARTER:-Groudon} Nv5$" timeout 1500 node loop.js 200 any 2>&1 | grep -v agent-proxy | grep HIT | tail -1)
 fi
