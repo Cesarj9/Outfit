@@ -2,7 +2,7 @@
 # usage: fullrun.sh RUNID
 ID=$1; LOG=run_$ID.log
 if [ -z "$CONT" ]; then : > $LOG
-bash newrun.sh > /tmp/claude-0/-home-user-Outfit/bac26459-8273-5c91-8ad8-2db81d3dfcf3/scratchpad/nr.out 2>&1
+bash newrun.sh > nr.out 2>&1
 h=$(grep HIT nr.out | tail -1)
 if [ -n "$h" ]; then echo "NEW AURORA HIT: $h" | cut -c1-250 | tee -a $LOG
   echo "$h" | grep -qE '"name":"(Bulbasaur|Ivysaur|Venusaur)"' && { echo "BULBA - STOP" | tee -a $LOG; exit 9; }
