@@ -1,0 +1,1 @@
+require('./lib')(async p => { console.log(await p.evaluate(()=>{const b=[...document.querySelectorAll('.screen.active button, .screen.active .item-card, .screen.active *')].filter(x=>x.offsetParent&&x.children.length<=1&&/^SALTAR|^SKIP/i.test(x.innerText.trim()));if(!b.length)return 'noskip';b[b.length-1].click();return 'skipped'})); await p.waitForTimeout(1500); });
