@@ -519,3 +519,5 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 2026-12-21: Diario Mono-Normal con Mega Kangaskhan + reliquia inicial Poké Muñeco. Auroras Normal no legendarios que faltan en el PC: Ditto, Teddiursa, Zangoose, Castform, Bidoof, Helioptile, Yungoos, Oranguru, Komala (todos salen en el primer nodo). Prueba del motor: derrota ante Blue (Campeón Kanto) con Kangaskhan Nv103.
 
 - 21-dic: Mono-Normal con Mega Kangaskhan + Poké Muñeco. Nuevos auroras en el PC: Bidoof, Komala, Yungoos, Zangoose (PC 282). El diario rotó a Mono-Fuego ~23:00 UTC; sesión parada y despertador pausado. Faltan Normal: Ditto, Teddiursa, Castform, Helioptile, Oranguru, Stufful.
+
+- 22-dic: Mono-Fuego con Mega Charizard Y (inicial Charmander), regla primigenios. Fuego sin aurora en el PC (no legendarios): Litten + líneas no capturadas. Scripts fmrun/fmloop/fmsession; login5 adaptado a la interfaz en español (campo Usuario).
