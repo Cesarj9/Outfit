@@ -57,7 +57,7 @@ require('./lib')(async p => {
     if (s === 'item-screen' || s === 'passive-screen') { await doItem(); continue; }
     if (s === 'gameover-screen') { const t = await text(); const lp = global.LASTPREP || ''; const lg = lp.match(/(\S+) (Liga de [^:]+: [^)]+\))/);
       if (lg && global.MAP >= 10) log(`${lg[1]} | ${lg[2]}`); else log(`LOST at map ${global.MAP}: ${(lp.match(/^(.*?) Desafío/) || ['', ''])[1]}`); log('RESULT DERROTA'); await summary(t); break; }
-    if (s === 'win-screen') { const t = await text(); log('RESULT VICTORIA'); await summary(t); break; }
+    if (s === 'win-screen' || s === 'endless-stage-complete') { const lp = global.LASTPREP || ''; const lg = lp.match(/(\S+) (Liga de [^:]+: [^)]+\))/); if (lg) log(`${lg[1]} | ${lg[2]}`); const t = await text(); log('RESULT VICTORIA'); await summary(t); break; }
     // otros: volcar y probar botón de continuar
     await dump(s);
     const b = await clickBtn('^(CONTINUAR|CONTINUE|SIGUIENTE|ACEPTAR|OK|¡VAMOS|EMPEZAR|¡?LUCHAR|COMBATIR|¡VAMOS)');
