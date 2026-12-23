@@ -527,3 +527,5 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 23-dic: Mono-Agua con Kyogre (regla primigenios; Kyogre Primigenio 16/50 MVP, no desbloqueado). PC 284 auroras. Agua sin aurora (no legendarios): Squirtle, Seel, Shellder, Magikarp, Wailmer, Piplup, Finneon. Scripts wmrun/wmloop/wmsession, megacount2.js genérico (env MEGA).
 
 - 23-dic Mono-Agua (Kyogre) resumen: 15 partidas terminadas, 4 victorias (Agua-Kyogre-4, -7, -9, -13). Auroras nuevos en el PC: Pyukumuku, Finneon, Mareanie, Popplio. PC 288 auroras. Kyogre Primigenio 20/50 MVP. Agua-Kyogre-16 cazó ~5 h en el primer nodo sin aurora nuevo. Parado al rotar el diario a Mono-Eléctrico (~23:00 UTC); despertador pausado.
+
+- 24-dic: Mono-Eléctrico con Mareep / Mega-Ampharos (regla primigenios; reliquia Teralito Eléctrico). PC 289 (Elekid nuevo, de César). Eléctrico sin aurora (no legendarios): Mareep, Electrike, Pachirisu, Blitzle, Emolga, Tynamo, Stunfisk, Helioptile. Scripts emrun/emloop/emsession.
