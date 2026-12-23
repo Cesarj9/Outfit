@@ -523,3 +523,5 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 22-dic: Mono-Fuego con Mega Charizard Y (inicial Charmander), regla primigenios. Fuego sin aurora en el PC (no legendarios): Litten + líneas no capturadas. Scripts fmrun/fmloop/fmsession; login5 adaptado a la interfaz en español (campo Usuario).
 
 - 22-dic: Mono-Fuego con Mega Charizard Y: victorias en Fuego-Charizard-1 (Salandit aurora) y -4 (Litten aurora); derrotas en -2 y -3. PC 284. Oricorio aurora no salió en ~17 h de caza (Oricorio sí aparece en el primer nodo). El diario rotó a Mono-Agua ~23:00 UTC; sesión parada y despertador pausado.
+
+- 23-dic: Mono-Agua con Kyogre (regla primigenios; Kyogre Primigenio 16/50 MVP, no desbloqueado). PC 284 auroras. Agua sin aurora (no legendarios): Squirtle, Seel, Shellder, Magikarp, Wailmer, Piplup, Finneon. Scripts wmrun/wmloop/wmsession, megacount2.js genérico (env MEGA).
