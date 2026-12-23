@@ -525,3 +525,5 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 22-dic: Mono-Fuego con Mega Charizard Y: victorias en Fuego-Charizard-1 (Salandit aurora) y -4 (Litten aurora); derrotas en -2 y -3. PC 284. Oricorio aurora no salió en ~17 h de caza (Oricorio sí aparece en el primer nodo). El diario rotó a Mono-Agua ~23:00 UTC; sesión parada y despertador pausado.
 
 - 23-dic: Mono-Agua con Kyogre (regla primigenios; Kyogre Primigenio 16/50 MVP, no desbloqueado). PC 284 auroras. Agua sin aurora (no legendarios): Squirtle, Seel, Shellder, Magikarp, Wailmer, Piplup, Finneon. Scripts wmrun/wmloop/wmsession, megacount2.js genérico (env MEGA).
+
+- 23-dic Mono-Agua (Kyogre) resumen: 15 partidas terminadas, 4 victorias (Agua-Kyogre-4, -7, -9, -13). Auroras nuevos en el PC: Pyukumuku, Finneon, Mareanie, Popplio. PC 288 auroras. Kyogre Primigenio 20/50 MVP. Agua-Kyogre-16 cazó ~5 h en el primer nodo sin aurora nuevo. Parado al rotar el diario a Mono-Eléctrico (~23:00 UTC); despertador pausado.
