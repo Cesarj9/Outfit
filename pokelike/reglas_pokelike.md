@@ -529,3 +529,10 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 23-dic Mono-Agua (Kyogre) resumen: 15 partidas terminadas, 4 victorias (Agua-Kyogre-4, -7, -9, -13). Auroras nuevos en el PC: Pyukumuku, Finneon, Mareanie, Popplio. PC 288 auroras. Kyogre Primigenio 20/50 MVP. Agua-Kyogre-16 cazó ~5 h en el primer nodo sin aurora nuevo. Parado al rotar el diario a Mono-Eléctrico (~23:00 UTC); despertador pausado.
 
 - 24-dic: Mono-Eléctrico con Mareep / Mega-Ampharos (regla primigenios; reliquia Teralito Eléctrico). PC 289 (Elekid nuevo, de César). Eléctrico sin aurora (no legendarios): Mareep, Electrike, Pachirisu, Blitzle, Emolga, Tynamo, Stunfisk, Helioptile. Scripts emrun/emloop/emsession.
+
+## 24-dic — Resumen Mono-Eléctrico
+- Mareep (Electrico-Ampharos 1-10): 1 victoria (→ Pachirisu aurora al PC). Raikou (1-15): 0. Magnemite (Electrico-Magnezone 1-30): 1 victoria (28, vs Alder → Mareep aurora al PC).
+- PC: 291 auroras. Faltan Eléctrico (no legendarios): Electrike, Blitzle, Emolga, Tynamo, Stunfisk, Helioptile.
+- Arreglos: autorelic traduce "X Speed"→Velocidad X (bucle infinito con bolsa llena); Polvo Estelar en prioridades; resume.js para reanudar desafío.
+- Derrotas típicas: mapas 2-3 con 2 Pokémon (regla primigenios), mapa 8 Maxie/Archie (Tierra), mapa 9 Liga.
+- 23:09 UTC: el diario rotó a Mono-Planta; parado y despertador pausado, a la espera de César.
