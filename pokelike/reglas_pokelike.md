@@ -536,3 +536,7 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - Arreglos: autorelic traduce "X Speed"→Velocidad X (bucle infinito con bolsa llena); Polvo Estelar en prioridades; resume.js para reanudar desafío.
 - Derrotas típicas: mapas 2-3 con 2 Pokémon (regla primigenios), mapa 8 Maxie/Archie (Tierra), mapa 9 Liga.
 - 23:09 UTC: el diario rotó a Mono-Planta; parado y despertador pausado, a la espera de César.
+
+## 25-dic — Mono-Planta con Bulbasaur (orden de César 24-dic 23:15 UTC)
+- Jugar hasta tener todos los auroras de Planta en el PC. Scripts pmrun/pmloop/pmsession (ID Planta-Venusaur-N), TIPO=Planta, bloque Planta en autorelic.
+- Comprobación BULBA-STOP de fullrun.sh solo con BULBASTOP=1 (Bulbasaur aurora ya está en el PC).

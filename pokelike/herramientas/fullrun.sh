@@ -5,7 +5,7 @@ if [ -z "$CONT" ]; then : > $LOG
 bash newrun.sh > nr.out 2>&1
 h=$(grep HIT nr.out | tail -1)
 if [ -n "$h" ]; then echo "NEW AURORA HIT: $h" | cut -c1-250 | tee -a $LOG
-  echo "$h" | grep -qE '"name":"(Bulbasaur|Ivysaur|Venusaur)"' && { echo "BULBA - STOP" | tee -a $LOG; exit 9; }
+  [ -n "$BULBASTOP" ] && echo "$h" | grep -qE '"name":"(Bulbasaur|Ivysaur|Venusaur)"' && { echo "BULBA - STOP" | tee -a $LOG; exit 9; }
 elif [ -n "$NEWONLY" ]; then
   while [ -z "$h" ]; do
     [ -f STOP_M ] && { echo "UNFINISHED caza (STOP_M)"; exit 8; }
