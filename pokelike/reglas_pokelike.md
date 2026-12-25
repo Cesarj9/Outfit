@@ -540,3 +540,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 ## 25-dic — Mono-Planta con Bulbasaur (orden de César 24-dic 23:15 UTC)
 - Jugar hasta tener todos los auroras de Planta en el PC. Scripts pmrun/pmloop/pmsession (ID Planta-Venusaur-N), TIPO=Planta, bloque Planta en autorelic.
 - Comprobación BULBA-STOP de fullrun.sh solo con BULBASTOP=1 (Bulbasaur aurora ya está en el PC).
+- 25-dic ~07:00 (César): "el fallo es que no subes suficiente de nivel y vas a los centros innecesariamente"; permiso para capturar más en este desafío, "pero gana". Cambios: Planta FILLMAP=1 (rellenar desde el mapa 1); plan.py (Planta/Eléctrico): Centro Pokémon según PS medios del equipo (<45% muy prioritario, <70% neutro, si no se evita; bonus pre-jefe solo con <60%), hierba 4, tutor 4.
