@@ -109,7 +109,7 @@ require('./lib')(async p => {
       let f = cards.findIndex(c => FF.test(c.name));
       if (f < 0) { // el más fuerte: etapa evolutiva más alta y luego nivel
         let ST = {}; try { ST = JSON.parse(require('fs').readFileSync('stage.json', 'utf8')); } catch (e) {}
-        const sc = c => (ST[c.name] || 0) * 100 + (parseInt(String(c.lv || '').replace(/\D/g, '')) || 0);
+        const sc = c => (ST[c.name] || 0) * 100 + (/VENENO|ACERO|POISON|STEEL/i.test(c.types || '') ? 60 : 0) + (parseInt(String(c.lv || '').replace(/\D/g, '')) || 0);
         f = 0; cards.forEach((c, i) => { if (sc(c) > sc(cards[f])) f = i; });
       }
       return pick(f, 'relleno');
