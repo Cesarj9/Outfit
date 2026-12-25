@@ -541,3 +541,5 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - Jugar hasta tener todos los auroras de Planta en el PC. Scripts pmrun/pmloop/pmsession (ID Planta-Venusaur-N), TIPO=Planta, bloque Planta en autorelic.
 - Comprobación BULBA-STOP de fullrun.sh solo con BULBASTOP=1 (Bulbasaur aurora ya está en el PC).
 - 25-dic ~07:00 (César): "el fallo es que no subes suficiente de nivel y vas a los centros innecesariamente"; permiso para capturar más en este desafío, "pero gana". Cambios: Planta FILLMAP=1 (rellenar desde el mapa 1); plan.py (Planta/Eléctrico): Centro Pokémon según PS medios del equipo (<45% muy prioritario, <70% neutro, si no se evita; bonus pre-jefe solo con <60%), hierba 4, tutor 4.
+
+- 25-dic 19:05 UTC: **VICTORIA Planta-Venusaur-27** (Campeón Steven, Liga de Hoenn, Nv106). Fomantis aurora al PC (total 292). Mejoras previas: reliquias defensivas en prioridad, autorelic lee de la pantalla las reliquias a sustituir.
