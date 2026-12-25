@@ -31,9 +31,9 @@ if os.environ.get('PRIM') and os.environ.get('TIPO') in ('Planta','Electrico'):
     hp=subprocess.run(['node','-e',"require('./lib')(async p=>{console.log(await p.evaluate(()=>[...document.querySelectorAll('.team-slot .hp-bar-fill')].filter(e=>e.offsetParent).map(e=>parseFloat(e.style.width)||0).join(',')))})"],capture_output=True,text=True).stdout.strip()
     v=[float(x) for x in hp.split(',') if x.strip()]
     HPAVG=sum(v)/len(v) if v else 100
-    S.update({'grass':4,'move-tutor':4,'question-mark':0,'pokeball':(5 if tn<4 else (3 if tn<6 else -3)),
+    S.update({'grass':2,'hiker':6,'scientist':6,'policeman':6,'team-rocket':6,'ace-trainer':6,'old-guy':3,'bug-catcher':3,'move-tutor':4,'question-mark':0,'pokeball':(5 if tn<4 else (3 if tn<6 else -3)),
               'poke-center':(6 if HPAVG<45 else (1 if HPAVG<70 else -3))})
-    if HPAVG<40:
+    if HPAVG<25:
         for k in ['grass','hiker','fisher','bug-catcher','team-rocket','scientist','fire-spitter','ace-trainer','policeman','old-guy']: S[k]=-3
         S.update({'poke-center':10,'question-mark':1,'item-icon':1,'pokeball':1})
 if os.environ.get('LOWHP')=='1':
@@ -58,5 +58,6 @@ b=max(cands,key=lambda o:o[0])
 print(' '.join(b[1]))
 print(' '.join(N[x] for x in b[1]),file=sys.stderr)
 try:
-    open('plan_hp.log','a').write('%s MAP%s HP%.0f %s\n'%(__import__('time').strftime('%H:%M:%S'),os.environ.get('MAP'),HPAVG,' '.join(N[x] for x in b[1])))
+    lv=subprocess.run(['node','-e',"require('./lib')(async p=>{console.log(await p.evaluate(()=>[...document.querySelectorAll('.team-slot-lv')].filter(e=>e.offsetParent).map(e=>e.innerText.trim()).join(',')))})"],capture_output=True,text=True).stdout.strip()
+    open('plan_hp.log','a').write('%s MAP%s HP%.0f [%s] %s\n'%(__import__('time').strftime('%H:%M:%S'),os.environ.get('MAP'),HPAVG,lv,' '.join(N[x] for x in b[1])))
 except Exception: pass
