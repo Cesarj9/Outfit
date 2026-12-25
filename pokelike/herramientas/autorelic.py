@@ -63,7 +63,16 @@ best=min(offers,key=rank)
 full=len(owned)>=6
 if not full:
     print("TAKE",best); run('node relic.js "%s" "x"'%best); sys.exit()
-worst=max(owned_es,key=lambda n: rank(n) if n in P else (12 if not re.match(r"^[A-Za-z .]+$",n) else -1))
+TT={"NEUTRAL","NORMAL","FUEGO","AGUA","PLANTA","ELÉCTRICO","HIELO","LUCHA","VENENO","TIERRA","VOLADOR","PSÍQUICO","BICHO","ROCA","FANTASMA","DRAGÓN","SINIESTRO","ACERO","HADA","VARIOCOLOR"}
+sg=[x.strip() for x in txt.split("|")]
+scr=[]
+for k,t in enumerate(sg):
+    if t=="SUSTITUIR":
+        j=k-1
+        while j>0 and sg[j-1] not in TT: j-=1
+        if j>0 and sg[j] not in TT: scr.append(sg[j])
+if scr: owned_es=[x for x in scr if x not in ("Cazador Shiny","Poder Shiny")] or scr
+worst=max(owned_es,key=lambda n: rank(n) if n in P else 50)
 if rank(best)<rank(worst):
     o=run('node relic.js "%s" "%s"'%(best,worst))
     if 'replaced' not in o and 'no replace needed' not in o:
