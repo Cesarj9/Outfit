@@ -33,7 +33,7 @@ if os.environ.get('PRIM') and os.environ.get('TIPO') in ('Planta','Electrico'):
     HPAVG=sum(v)/len(v) if v else 100
     S.update({'grass':2,'hiker':6,'scientist':6,'policeman':6,'team-rocket':6,'ace-trainer':6,'old-guy':3,'bug-catcher':3,'move-tutor':4,'question-mark':0,'pokeball':(5 if tn<4 else (3 if tn<6 else -3)),
               'poke-center':(6 if HPAVG<45 else (1 if HPAVG<70 else -3))})
-    if HPAVG<25:
+    if HPAVG<36:
         for k in ['grass','hiker','fisher','bug-catcher','team-rocket','scientist','fire-spitter','ace-trainer','policeman','old-guy']: S[k]=-3
         S.update({'poke-center':10,'question-mark':1,'item-icon':1,'pokeball':1})
 if os.environ.get('LOWHP')=='1':
