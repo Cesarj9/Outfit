@@ -107,7 +107,11 @@ require('./lib')(async p => {
     if (hit >= 0) return pick(hit, 'shiny/aurora');
     if (tm.length < 6 && global.MAP >= FILLMAP) {
       let f = cards.findIndex(c => FF.test(c.name));
-      if (f < 0) f = 0;
+      if (f < 0) { // el más fuerte: etapa evolutiva más alta y luego nivel
+        let ST = {}; try { ST = JSON.parse(require('fs').readFileSync('stage.json', 'utf8')); } catch (e) {}
+        const sc = c => (ST[c.name] || 0) * 100 + (parseInt(String(c.lv || '').replace(/\D/g, '')) || 0);
+        f = 0; cards.forEach((c, i) => { if (sc(c) > sc(cards[f])) f = i; });
+      }
       return pick(f, 'relleno');
     }
     log('  catch flee'); await clickBtn('SALTAR|HUIR|SKIP'); await sleep(1500);
