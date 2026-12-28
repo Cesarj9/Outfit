@@ -77,9 +77,9 @@ for k,t in enumerate(sg):
 if scr: owned_es=[x for x in scr if x not in ("Cazador Shiny","Poder Shiny")] or scr
 worst=max(owned_es,key=lambda n: rank(n) if n in P else 50)
 if rank(best)<rank(worst):
-    o=run('node relic.js "%s" "%s"'%(best,worst))
+    o=run('PRI="%s" node relic.js "%s" "%s"'%("|".join(P),best,worst))
     if 'replaced' not in o and 'no replace needed' not in o:
         print("SKIP (no encuentro",worst,"en pantalla)"); run("node rskip.js")
-    else: print("TAKE",best,"replacing",worst)
+    else: print("TAKE",best,"replacing",(o.split("replaced (fallback)")[1].strip()[:40]+" (fallback)") if "fallback" in o else worst)
 else:
     print("SKIP (full)",best); run("node rskip.js")
