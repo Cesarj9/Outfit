@@ -544,3 +544,6 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 
 - 25-dic 19:05 UTC: **VICTORIA Planta-Venusaur-27** (Campeón Steven, Liga de Hoenn, Nv106). Fomantis aurora al PC (total 292). Mejoras previas: reliquias defensivas en prioridad, autorelic lee de la pantalla las reliquias a sustituir.
 - 25-dic 20:45 UTC: César ordena "Para todo". Parado en la caza del primer nodo de Planta-Venusaur-28. Balance Mono-Planta: 1 victoria (run 27, Fomantis aurora al PC, 292). Despertador pausado.
+
+- 28-dic 00:10 UTC REFRESCO (tras jugar César; juego v3.12): dinero 312.930; PC 405 cartas, 293 líneas aurora (nuevo Makuhita aurora), 340 shiny. Mega-Gengar desbloqueado. Diario: Mono-Veneno.
+- 28-dic: orden de César: Mono-Veneno con Mega-Gengar (Gastly/Haunter/Gengar) hasta tener todos los auroras; primer nodo: refrescar sin parar hasta aurora nuevo. Auroras Veneno (forma base) que faltan en el PC: Nidoran♀, Nidoran♂, Bellsprout, Budew/Roselia, Gulpin, Seviper. Herramientas: vmrun/vmloop/vmsession.sh (FILLMAP=1, ruta de nivel de Planta, reliquias Veneno).
