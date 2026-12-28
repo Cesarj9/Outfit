@@ -551,3 +551,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 28-dic 05:40 UTC: **VICTORIA Veneno-Gengar-2** (Campeón Alder, Liga de Teselia, Nv119). Auroras nuevos al PC: Bellsprout (primer nodo) y Budew (capturado como Roselia). PC 295 auroras. Faltan Veneno: Nidoran♀, Nidoran♂, Gulpin, Seviper.
 - 28-dic 05:15 UTC: **VICTORIA Veneno-Gengar-4** (Campeón Steven, Liga de Hoenn, Nv130). Gulpin aurora al PC (296). Faltan Veneno: Nidoran♀, Nidoran♂, Seviper.
 - 28-dic 09:00 UTC: **VICTORIA Veneno-Gengar-9** (Campeón Steven, Liga de Hoenn, Nv130). Nidoran♂ aurora al PC (297). Faltan Veneno: Nidoran♀, Seviper.
+- 28-dic 16:15 UTC: **VICTORIA Veneno-Gengar-15** (Campeona Diantha, Liga de Kalos, Nv125). Nidoran♀ aurora al PC (298). Falta Veneno (forma base): Seviper. relic.js: si no encuentra la reliquia a sustituir, cambia la de menor prioridad visible (nunca shiny ni mejores que la nueva).
