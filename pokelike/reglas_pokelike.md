@@ -553,3 +553,6 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 28-dic 09:00 UTC: **VICTORIA Veneno-Gengar-9** (Campeón Steven, Liga de Hoenn, Nv130). Nidoran♂ aurora al PC (297). Faltan Veneno: Nidoran♀, Seviper.
 - 28-dic 16:15 UTC: **VICTORIA Veneno-Gengar-15** (Campeona Diantha, Liga de Kalos, Nv125). Nidoran♀ aurora al PC (298). Falta Veneno (forma base): Seviper. relic.js: si no encuentra la reliquia a sustituir, cambia la de menor prioridad visible (nunca shiny ni mejores que la nueva).
 - 28-dic 20:32 UTC: **VICTORIA Veneno-Gengar-19** (Campeón Steven, Nv107). Seviper aurora al PC (299). ✅ Todas las formas base Veneno tienen ya su aurora en el PC. Mono-Veneno completado: 5 victorias en 19 partidas; auroras nuevos al PC hoy: Bellsprout, Budew, Gulpin, Nidoran♂, Nidoran♀, Seviper. Parado y despertador pausado.
+
+- 29-dic 00:30 UTC REFRESCO (tras jugar César; v3.12): dinero 321.350; PC 299 auroras (sin cambios). Diario: Mono-Tierra.
+- 29-dic: orden de César: Mono-Tierra con Groudon, Regla primigenios. Auroras Tierra (forma base) que faltan en el PC: Drilbur, Stunfisk (y legendarios Groudon, Landorus, Zygarde). Herramientas tmrun/tmloop/tmsession.sh (NEWONLY, FILLMAP=1, ruta de nivel, reliquias Tierra + exp).
