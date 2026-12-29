@@ -559,3 +559,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 29-dic 00:48 UTC: **VICTORIA Tierra-Groudon-2** (Campeona Cynthia, Liga de Sinnoh, Nv113). Drilbur aurora al PC (300). Faltan Tierra (no legendarios): Stunfisk.
 - 29-dic 03:42 UTC: **VICTORIA Tierra-Groudon-7** (Campeón Kukui, Liga de Alola, Nv119). Mudbray aurora al PC (301). Falta Tierra (no legendarios): Stunfisk. Mono-Tierra: 2 victorias en 7.
 - 29-dic 05:24 UTC: **VICTORIA Tierra-Groudon-8** (Campeona Cynthia, Nv118). Stunfisk aurora al PC (302). ✅ Todas las especies del primer nodo Mono-Tierra tienen ya aurora en el PC (solo faltan legendarios Groudon/Landorus/Zygarde, que no salen en el primer nodo). Mono-Tierra: 3 victorias en 8; auroras nuevos: Drilbur, Mudbray, Stunfisk. Parado y despertador pausado.
+- 29-dic 05:30 UTC: Groudon Primigenio 44/50 victorias MVP (faltan 6). Otros: Kyogre Primigenio 20/50, Mega-Diancie 34/50, Mega-Mewtwo Y 30/50, Mega-Latias 14/50.
