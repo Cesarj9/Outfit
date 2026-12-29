@@ -556,3 +556,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 
 - 29-dic 00:30 UTC REFRESCO (tras jugar César; v3.12): dinero 321.350; PC 299 auroras (sin cambios). Diario: Mono-Tierra.
 - 29-dic: orden de César: Mono-Tierra con Groudon, Regla primigenios. Auroras Tierra (forma base) que faltan en el PC: Drilbur, Stunfisk (y legendarios Groudon, Landorus, Zygarde). Herramientas tmrun/tmloop/tmsession.sh (NEWONLY, FILLMAP=1, ruta de nivel, reliquias Tierra + exp).
+- 29-dic 00:48 UTC: **VICTORIA Tierra-Groudon-2** (Campeona Cynthia, Liga de Sinnoh, Nv113). Drilbur aurora al PC (300). Faltan Tierra (no legendarios): Stunfisk.
