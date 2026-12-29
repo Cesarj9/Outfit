@@ -26,7 +26,7 @@ if os.environ.get('PRIM'):
         # Sableye flojo al principio: más hierba (XP segura) y Centro
         S.update({'grass':5,'poke-center':4,'bug-catcher':2,'hiker':3,'team-rocket':3,'scientist':3,'policeman':3,'ace-trainer':1})
 HPAVG=100
-if os.environ.get('PRIM') and os.environ.get('TIPO') in ('Planta','Electrico','Veneno','Tierra'):
+if os.environ.get('PRIM') and os.environ.get('TIPO') in ('Planta','Electrico','Veneno','Tierra','Volador'):
     # orden de César 25-dic: subir más de nivel, Centro Pokémon solo si hace falta, tutores para mejorar ataques
     hp=subprocess.run(['node','-e',"require('./lib')(async p=>{console.log(await p.evaluate(()=>[...document.querySelectorAll('.team-slot .hp-bar-fill')].filter(e=>e.offsetParent).map(e=>parseFloat(e.style.width)||0).join(',')))})"],capture_output=True,text=True).stdout.strip()
     v=[float(x) for x in hp.split(',') if x.strip()]
