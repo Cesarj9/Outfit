@@ -565,3 +565,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - Orden de César: diario con Rayquaza (Mega Rayquaza, primigenios) hasta tener todos los auroras. Faltan Volador (forma base, BD hasta gen6): Farfetch'd, Delibird, Emolga (+ legendarios). Herramientas fvrun/fvloop/fvsession.sh.
 - 30-dic: **VICTORIA Volador-Rayquaza-1** (Campeón Alder, Liga de Teselia, Nv114). Delibird aurora al PC. Faltan Volador del primer nodo: Emolga, Oricorio, Minior.
 - 30-dic: **VICTORIA Volador-Rayquaza-2** (Campeón Lance, Liga de Johto, Nv107). Emolga aurora al PC. Faltan Volador del primer nodo: Oricorio, Minior.
+- 30-dic: **VICTORIA Volador-Rayquaza-3** (Campeón Alder, Nv118). Oricorio aurora al PC. Falta Volador del primer nodo: Minior. Mono-Volador 3/3.
