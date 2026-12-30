@@ -566,3 +566,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 30-dic: **VICTORIA Volador-Rayquaza-1** (Campeón Alder, Liga de Teselia, Nv114). Delibird aurora al PC. Faltan Volador del primer nodo: Emolga, Oricorio, Minior.
 - 30-dic: **VICTORIA Volador-Rayquaza-2** (Campeón Lance, Liga de Johto, Nv107). Emolga aurora al PC. Faltan Volador del primer nodo: Oricorio, Minior.
 - 30-dic: **VICTORIA Volador-Rayquaza-3** (Campeón Alder, Nv118). Oricorio aurora al PC. Falta Volador del primer nodo: Minior. Mono-Volador 3/3.
+- 30-dic 05:20 UTC: **VICTORIA Volador-Rayquaza-4** (Campeón Lance, Nv92). Minior aurora al PC (306). ✅ Todas las especies del primer nodo Mono-Volador tienen aurora en el PC (faltan solo legendarios y Farfetch'd, que no sale en el primer nodo). Mono-Volador: 4 victorias en 4; auroras nuevos: Delibird, Emolga, Oricorio, Minior. Parado y despertador pausado.
