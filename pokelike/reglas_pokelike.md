@@ -563,3 +563,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 
 - 29-dic 23:16 UTC REFRESCO (tras jugar César): dinero 331.554; PC 302 auroras; **Groudon Primigenio ✓ Desbloqueado**. Diario nuevo: Mono-Volador.
 - Orden de César: diario con Rayquaza (Mega Rayquaza, primigenios) hasta tener todos los auroras. Faltan Volador (forma base, BD hasta gen6): Farfetch'd, Delibird, Emolga (+ legendarios). Herramientas fvrun/fvloop/fvsession.sh.
+- 30-dic: **VICTORIA Volador-Rayquaza-1** (Campeón Alder, Liga de Teselia, Nv114). Delibird aurora al PC. Faltan Volador del primer nodo: Emolga, Oricorio, Minior.
