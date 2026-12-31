@@ -573,3 +573,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 31-dic 01:14 UTC: **VICTORIA Psiquico-Mewtwo-5** (Campeón Kukui, Liga de Alola, Nv105; Inkay shiny del primer nodo). Mega-Mewtwo Y 31/50. (pqloop: MEGASTATUS ahora con megacount2.js)
 - 31-dic 01:26 UTC: **VICTORIA Psiquico-Mewtwo-6** (Campeona Cynthia, Nv110). Munna aurora al PC (307, era nuevo). Mega-Mewtwo Y ~32/50.
 - 31-dic: **VICTORIA Psiquico-Mewtwo-8** (Campeona Cynthia, Nv110; Gothita shiny).
+- 31-dic: **VICTORIA Psiquico-Mewtwo-9** (Campeona Diantha, Nv112; Inkay aurora).
