@@ -580,3 +580,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 31-dic: **VICTORIA Psiquico-Mewtwo-31** (Campeona Diantha, Nv106; Munna shiny). Mono-Psíquico 6 en 31.
 - 31-dic: **VICTORIA Psiquico-Mewtwo-33** (Campeona Cynthia, Nv113; Elgyem aurora). Mono-Psíquico 7 en 33.
 - 31-dic: **VICTORIA Psiquico-Mewtwo-37** (Campeona Cynthia, Nv98; Slowpoke shiny). Mono-Psíquico 8 en 37.
+- 31-dic: Oranguru aurora al PC (309) en Psiquico-Mewtwo-37 (capturado en el mapa 1). Mega-Mewtwo Y 38/50.
