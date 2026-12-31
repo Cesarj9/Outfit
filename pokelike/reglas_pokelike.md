@@ -593,3 +593,5 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 31-dic: Smoochum aurora al PC (310).
 - 31-dic: **VICTORIA Psiquico-Mewtwo-102** (Campeona Diantha, Nv108; Oranguru shiny). Mono-Psíquico 18 en 102.
 - 31-dic: **VICTORIA Psiquico-Mewtwo-110** (Campeona Diantha, Nv107; Unown shiny). Mono-Psíquico 19 en 110.
+- 31-dic: **VICTORIA Psiquico-Mewtwo-112** (Campeón Blue, Nv113; Sigilyph shiny). Mono-Psíquico 20 en 112.
+- 31-dic 23:00: **Mega-Mewtwo Y DESBLOQUEADO** (50/50). Resumen del día Mono-Psíquico: 20 victorias en 112 partidas; auroras nuevos al PC: Munna, Espurr, Oranguru, Smoochum (PC 310). Pausado en la rotación del diario, pendiente de César para seguir con Latias.
