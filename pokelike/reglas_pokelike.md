@@ -572,3 +572,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - Orden de César (31-dic): diario con Mewtwo hasta Mega-Mewtwo; luego Latias. Primer nodo: 20 intentos buscando aurora nuevo para el PC; si no sale, coger el siguiente shiny o aurora (AUR10=20, NOLOOP=1, sin NEWONLY). Herramientas pqrun/pqloop/pqsession.sh.
 - 31-dic 01:14 UTC: **VICTORIA Psiquico-Mewtwo-5** (Campeón Kukui, Liga de Alola, Nv105; Inkay shiny del primer nodo). Mega-Mewtwo Y 31/50. (pqloop: MEGASTATUS ahora con megacount2.js)
 - 31-dic 01:26 UTC: **VICTORIA Psiquico-Mewtwo-6** (Campeona Cynthia, Nv110). Munna aurora al PC (307, era nuevo). Mega-Mewtwo Y ~32/50.
+- 31-dic: **VICTORIA Psiquico-Mewtwo-8** (Campeona Cynthia, Nv110; Gothita shiny).
