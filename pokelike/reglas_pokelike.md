@@ -592,3 +592,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 31-dic: **VICTORIA Psiquico-Mewtwo-101** (Campeón Blue, Nv111; Smoochum aurora). Mono-Psíquico 17 en 101.
 - 31-dic: Smoochum aurora al PC (310).
 - 31-dic: **VICTORIA Psiquico-Mewtwo-102** (Campeona Diantha, Nv108; Oranguru shiny). Mono-Psíquico 18 en 102.
+- 31-dic: **VICTORIA Psiquico-Mewtwo-110** (Campeona Diantha, Nv107; Unown shiny). Mono-Psíquico 19 en 110.
