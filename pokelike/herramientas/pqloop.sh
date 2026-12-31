@@ -7,7 +7,7 @@ while [ ! -f STOP_M ] && [ $(( $(date +%s) - T0 )) -lt ${MAXSEC:-4500} ]; do
   if [ ! -s first_$ID.txt ]; then if grep -q "NO HIT" run_$ID.log && [ "${NH:-0}" -lt 2 ]; then NH=$(( ${NH:-0}+1 )); echo "NO HIT -> reintento $NH"; continue; fi; echo "LOOPSTOP sin primer nodo (¿diario rotado?)"; exit 7; fi; NH=0
   if grep -q "^== $ID victoria" mrun_last.out; then
     bash pcaur.sh
-    mc=Mega-${MEGAN:-Ampharos}; m=$(MEGA=$mc node megacount.js 2>&1 | grep -oE "$mc [^M]{0,20}"); echo "MEGASTATUS $m"
+    mc=Mega-${MEGAN:-Ampharos}; m=$(MEGA=$mc node megacount2.js 2>&1 | grep -oE "$mc [^M]{0,20}"); echo "MEGASTATUS $m"
   fi
   N=$((N+1))
 done
