@@ -575,3 +575,4 @@ Se aplica cuando César diga "Regla primigenios" e indique un Pokémon:
 - 31-dic: **VICTORIA Psiquico-Mewtwo-8** (Campeona Cynthia, Nv110; Gothita shiny).
 - 31-dic: **VICTORIA Psiquico-Mewtwo-9** (Campeona Diantha, Nv112; Inkay aurora).
 - 31-dic 04:05 UTC: Mono-Psíquico 4 victorias en 19 (todas las derrotas en Liga contra el Campeón 5/5; 2 derrotas tempranas con equipo lleno en mapa 2). Cambio: FILLMAP=4 (rellenar equipo desde el mapa 4) desde Psiquico-Mewtwo-20. Mega-Mewtwo Y 34/50.
+- 31-dic: **VICTORIA Psiquico-Mewtwo-24** (Campeona Diantha, Nv109; Meditite shiny). Mono-Psíquico 5 en 24.
